@@ -1,6 +1,6 @@
 import os
 import json
-from src.models import MorningDigest, NewsItem, MarketQuote, SourceHealth
+from src.models import MorningDigest, NewsItem, MarketQuote, SourceHealth, PredictionMarketItem
 from src.renderer import render_email_html, render_web_html, save_web_artifacts, get_archive_dates
 from src.timezone_utils import get_helsinki_now
 
@@ -14,12 +14,24 @@ def make_sample_digest(with_extras: bool = False):
     )
     market_snapshot = []
     source_health = None
+    prediction_markets = []
     if with_extras:
         market_snapshot = [
             MarketQuote(name="S&P 500", symbol="^GSPC", price_str="6,050.25", change_pct=0.84, change_str="+0.84%"),
             MarketQuote(name="EUR/USD", symbol="EURUSD=X", price_str="1.0562", change_pct=-0.36, change_str="-0.36%"),
         ]
         source_health = SourceHealth(total=12, succeeded=11, failed_sources=["Helsinki Times"])
+        prediction_markets = [
+            PredictionMarketItem(
+                title="12月美联储利率决议",
+                original_title="Fed Decision in December?",
+                outcome_summary="维持不变 62%",
+                change_24h_str="+1.2%",
+                change_24h_pct=1.2,
+                volume_24h_str="$2.5M",
+                url="https://polymarket.com/event/fed-dec"
+            )
+        ]
 
     return MorningDigest(
         date_str="2026年11月03日 星期二",
@@ -29,7 +41,8 @@ def make_sample_digest(with_extras: bool = False):
         finland_nordic=[item],
         quick_bites=["快讯1：测试条目"],
         market_snapshot=market_snapshot,
-        source_health=source_health
+        source_health=source_health,
+        prediction_markets=prediction_markets
     )
 
 def test_render_email_html():
@@ -42,7 +55,11 @@ def test_render_email_html():
     assert "S&amp;P 500" in html or "S&P 500" in html
     assert "6,050.25" in html
     assert "11/12 正常" in html
+    assert "12月美联储利率决议" in html
+    assert "维持不变 62%" in html
     assert "Helsinki Times" in html
+    assert "12月美联储利率决议" in html
+    assert "维持不变 62%" in html
     assert "style=" in html
 
 def test_render_web_html():
@@ -55,6 +72,8 @@ def test_render_web_html():
     assert "← 返回最新一期" not in html
     assert "6,050.25" in html
     assert "11/12 正常" in html
+    assert "12月美联储利率决议" in html
+    assert "维持不变 62%" in html
 
 def test_get_archive_dates_merges_local_and_remote(tmp_path):
     arch_dir = tmp_path / "archive"

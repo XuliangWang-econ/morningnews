@@ -50,6 +50,15 @@
     .market-chg { font-size: 12px; font-weight: 600; }
     .chg-up { color: var(--up); }
     .chg-down { color: var(--down); }
+    .pm-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 0 0 16px; }
+    .pm-header { font-size: 12px; font-weight: 700; color: var(--primary); letter-spacing: 0.4px; margin-bottom: 8px; }
+    .pm-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .pm-row:first-of-type { border-top: none; padding-top: 2px; }
+    .pm-title a { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .pm-title a:hover { color: var(--primary); text-decoration: underline; }
+    .pm-right { display: flex; align-items: center; gap: 8px; font-size: 12px; flex-wrap: wrap; }
+    .pm-odds { font-weight: 700; color: var(--primary); }
+    .pm-vol { color: var(--text-muted); font-size: 11px; }
     .quick-nav { display: flex; gap: 8px; flex-wrap: wrap; }
     .quick-nav a { font-size: 13px; text-decoration: none; background: var(--nav-bg); color: var(--text); padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); transition: background 0.15s; }
     .quick-nav a:hover { background: var(--badge-bg); color: var(--primary); }
@@ -99,6 +108,25 @@
           <div class="market-name">{{ q.name }}</div>
           <div class="market-val">{{ q.price_str }}</div>
           <div class="market-chg {{ 'chg-up' if q.change_pct >= 0 else 'chg-down' }}">{{ q.change_str }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if digest.prediction_markets %}
+      <div class="pm-box">
+        <div class="pm-header">🔮 预测市场风向 · Polymarket 24h 热门盘口</div>
+        {% for pm in digest.prediction_markets %}
+        <div class="pm-row">
+          <div class="pm-title"><a href="{{ pm.url }}" target="_blank" rel="noopener">{{ pm.title }} ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">{{ pm.outcome_summary }}</span>
+            {% if pm.change_24h_str %}
+            <span class="{{ 'chg-up' if pm.change_24h_pct >= 0 else 'chg-down' }}">{{ pm.change_24h_str }}</span>
+            {% endif %}
+            {% if pm.volume_24h_str %}
+            <span class="pm-vol">成交 {{ pm.volume_24h_str }}</span>
+            {% endif %}
+          </div>
         </div>
         {% endfor %}
       </div>

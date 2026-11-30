@@ -11,13 +11,14 @@ from src.main import (
 
 @patch("src.main.fetch_latest_metadata", return_value=None)
 @patch("src.main.fetch_remote_archive_dates", return_value=[])
+@patch("src.main.fetch_polymarket_highlights", return_value=[])
 @patch("src.main.fetch_market_snapshot")
 @patch("src.main.fetch_all_categories_with_health")
 @patch("src.main.generate_morning_digest")
 @patch("src.main.save_web_artifacts")
 @patch("src.main.send_email")
 def test_run_pipeline_dry_run(
-    mock_send, mock_save, mock_digest, mock_fetch, mock_market, mock_remote_arch, mock_latest
+    mock_send, mock_save, mock_digest, mock_fetch, mock_market, mock_pm, mock_remote_arch, mock_latest
 ):
     mock_fetch.return_value = (
         {"finance_markets": [RawArticle(title="News", summary="S", url="https://wsj.com/1", source_name="WSJ")]},

@@ -28,6 +28,15 @@ class SourceHealth(BaseModel):
     succeeded: int = 0
     failed_sources: List[str] = Field(default_factory=list)
 
+class PredictionMarketItem(BaseModel):
+    title: str
+    original_title: str = ""
+    outcome_summary: str
+    change_24h_str: str = ""
+    change_24h_pct: float = 0.0
+    volume_24h_str: str = ""
+    url: str
+
 class MorningDigest(BaseModel):
     date_str: str = Field(description="格式：YYYY年MM月DD日 星期X")
     headline_quote: str = Field(description="今日晨报宏观脉搏一句话金句")
@@ -38,3 +47,4 @@ class MorningDigest(BaseModel):
     email_sent: bool = Field(default=False, description="是否已成功通过邮件推送")
     market_snapshot: List[MarketQuote] = Field(default_factory=list, description="隔夜核心市场行情快照")
     source_health: Optional[SourceHealth] = Field(default=None, description="本次信源抓取健康统计")
+    prediction_markets: List[PredictionMarketItem] = Field(default_factory=list, description="Polymarket 热门时政与宏观预测赔率")

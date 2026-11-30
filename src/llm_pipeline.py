@@ -4,7 +4,7 @@ import re
 import time
 from typing import Dict, List, Optional
 from openai import OpenAI
-from src.models import RawArticle, MorningDigest
+from src.models import RawArticle, MorningDigest, PredictionMarketItem
 
 SYSTEM_PROMPT = """你是一位顶尖的国际宏观经济、全球要闻与北欧商业晨报总编。
 你的任务是将提供的最新一手英文和国际新闻素材，精炼整理成一份高质量、高信息密度的中文早间晨报。
@@ -92,13 +92,75 @@ def build_llm_prompt(
 """)
     return "\n".join(lines)
 
-def parse_llm_response(raw_text: str) -> MorningDigest:
+def _strip_json_fences(raw_text: str) -> str:
     cleaned = raw_text.strip()
     if cleaned.startswith("```"):
         cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
         cleaned = re.sub(r"\s*```$", "", cleaned)
-    data = json.loads(cleaned)
+    return cleaned
+
+def parse_llm_response(raw_text: str) -> MorningDigest:
+    data = json.loads(_strip_json_fences(raw_text))
     return MorningDigest.model_validate(data)
+
+def translate_prediction_markets(
+    items: List[PredictionMarketItem],
+    client: Optional[OpenAI] = None
+) -> List[PredictionMarketItem]:
+    """Translate Polymarket titles and outcome summaries into concise Chinese; falls back to English on any error."""
+    if not items:
+        return []
+
+    try:
+        model = os.getenv("LLM_MODEL", "deepseek-chat")
+        if client is None:
+            api_key = os.getenv("LLM_API_KEY", "")
+            base_url = os.getenv("LLM_BASE_URL", "https://api.deepseek.com")
+            client = OpenAI(api_key=api_key, base_url=base_url, timeout=25.0)
+
+        payload = [
+            {"idx": i, "title": item.title, "outcome_summary": item.outcome_summary}
+            for i, item in enumerate(items)
+        ]
+        prompt = (
+            "请将以下 Polymarket 预测市场事件标题和结果概率翻译为简洁、地道、专业的财经时政中文。\n"
+            "要求：\n"
+            "1. 严格保留原有百分比数字与选项分隔符“·”（例如 \"No change 62% · 25 bps decrease 35%\" -> \"维持不变 62% · 降息25bp 35%\"，\"Yes 68%\" -> \"是 68%\"）。\n"
+            "2. 仅返回纯 JSON 对象：{\"items\": [{\"idx\": 0, \"title\": \"...\", \"outcome_summary\": \"...\"}, ...]}\n\n"
+            f"输入数据：\n{json.dumps(payload, ensure_ascii=False)}"
+        )
+
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": "你是一位严谨的财经与国际时政翻译编辑，只返回合法 JSON。"},
+                {"role": "user", "content": prompt}
+            ],
+            temperature=0.1,
+            response_format={"type": "json_object"}
+        )
+        raw_content = response.choices[0].message.content or "{}"
+        parsed = json.loads(_strip_json_fences(raw_content))
+        translated_map = {
+            int(entry["idx"]): entry
+            for entry in (parsed.get("items") or [])
+            if isinstance(entry, dict) and "idx" in entry
+        }
+
+        result: List[PredictionMarketItem] = []
+        for idx, item in enumerate(items):
+            tr = translated_map.get(idx)
+            if tr and tr.get("title") and tr.get("outcome_summary"):
+                result.append(item.model_copy(update={
+                    "title": str(tr["title"]).strip(),
+                    "outcome_summary": str(tr["outcome_summary"]).strip(),
+                }))
+            else:
+                result.append(item)
+        return result
+    except Exception as exc:
+        print(f"[WARN] Polymarket translation failed, falling back to English: {exc}")
+        return items
 
 def generate_morning_digest(
     articles_by_cat: Dict[str, List[RawArticle]],

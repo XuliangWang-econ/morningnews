@@ -16,6 +16,14 @@
     .market-price { font-size: 13px; font-weight: 700; color: #111827; }
     .market-up { font-size: 11px; font-weight: 600; color: #15803d; }
     .market-down { font-size: 11px; font-weight: 600; color: #b91c1c; }
+    .pm-bar { background: #fdfcff; border-bottom: 1px solid #e5e7eb; padding: 12px 24px; }
+    .pm-bar-title { font-size: 12px; font-weight: 700; color: #1e40af; margin-bottom: 6px; }
+    .pm-table { width: 100%; border-collapse: collapse; }
+    .pm-cell-left { padding: 5px 6px 5px 0; border-top: 1px solid #f3f4f6; font-size: 12px; color: #111827; font-weight: 600; }
+    .pm-cell-left a { color: #111827; text-decoration: none; }
+    .pm-cell-right { padding: 5px 0 5px 6px; border-top: 1px solid #f3f4f6; font-size: 12px; text-align: right; white-space: nowrap; }
+    .pm-odds { color: #2563eb; font-weight: 700; }
+    .pm-vol { color: #9ca3af; font-size: 11px; }
     .content { padding: 24px; }
     .section-title { font-size: 15px; font-weight: 700; color: #111827; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #3b82f6; padding-bottom: 6px; margin: 24px 0 16px 0; }
     .news-card { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #f3f4f6; }
@@ -49,6 +57,28 @@
             <div class="{{ 'market-up' if q.change_pct >= 0 else 'market-down' }}">{{ q.change_str }}</div>
           </td>
           {% endfor %}
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+    {% endif %}
+
+    {% if digest.prediction_markets %}
+    <div class="pm-bar">
+      <div class="pm-bar-title">🔮 预测市场风向 · Polymarket 24h 热门盘口</div>
+      <table class="pm-table" cellpadding="0" cellspacing="0" border="0">
+        {% for pm in digest.prediction_markets %}
+        <tr>
+          <td class="pm-cell-left"><a href="{{ pm.url }}" target="_blank">{{ pm.title }} ↗</a></td>
+          <td class="pm-cell-right">
+            <span class="pm-odds">{{ pm.outcome_summary }}</span>
+            {% if pm.change_24h_str %}
+            <span class="{{ 'market-up' if pm.change_24h_pct >= 0 else 'market-down' }}"> {{ pm.change_24h_str }}</span>
+            {% endif %}
+            {% if pm.volume_24h_str %}
+            <span class="pm-vol"> · {{ pm.volume_24h_str }}</span>
+            {% endif %}
+          </td>
         </tr>
         {% endfor %}
       </table>

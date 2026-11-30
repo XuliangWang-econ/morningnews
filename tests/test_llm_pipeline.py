@@ -1,11 +1,12 @@
 import json
 from unittest.mock import MagicMock
-from src.models import RawArticle, MorningDigest
+from src.models import RawArticle, MorningDigest, PredictionMarketItem
 from src.llm_pipeline import (
     build_llm_prompt,
     parse_llm_response,
     generate_morning_digest,
-    sample_articles_round_robin
+    sample_articles_round_robin,
+    translate_prediction_markets
 )
 
 def test_sample_articles_round_robin():
@@ -86,3 +87,46 @@ def test_generate_morning_digest_with_mock_client():
     )
     assert digest.date_str == "2026年11月05日 星期四"
     assert digest.headline_quote == "早安要闻"
+
+def test_translate_prediction_markets_with_mock_client():
+    mock_client = MagicMock()
+    mock_completion = MagicMock()
+    mock_completion.choices = [
+        MagicMock(message=MagicMock(content=json.dumps({
+            "items": [
+                {"idx": 0, "title": "12月美联储利率决议", "outcome_summary": "维持不变 62% · 降息25bp 36%"}
+            ]
+        })))
+    ]
+    mock_client.chat.completions.create.return_value = mock_completion
+
+    raw_items = [
+        PredictionMarketItem(
+            title="Fed Decision in December?",
+            original_title="Fed Decision in December?",
+            outcome_summary="No change 62% · 25 bps cut 36%",
+            change_24h_str="+1.5%",
+            change_24h_pct=1.5,
+            volume_24h_str="$2.5M",
+            url="https://polymarket.com/event/fed-dec"
+        )
+    ]
+    translated = translate_prediction_markets(raw_items, client=mock_client)
+    assert len(translated) == 1
+    assert translated[0].title == "12月美联储利率决议"
+    assert translated[0].outcome_summary == "维持不变 62% · 降息25bp 36%"
+    assert translated[0].original_title == "Fed Decision in December?"
+
+def test_translate_prediction_markets_fallback_on_error():
+    mock_client = MagicMock()
+    mock_client.chat.completions.create.side_effect = RuntimeError("api down")
+    raw_items = [
+        PredictionMarketItem(
+            title="Fed Decision in December?",
+            original_title="Fed Decision in December?",
+            outcome_summary="Yes 75%",
+            url="https://polymarket.com/event/fed-dec"
+        )
+    ]
+    res = translate_prediction_markets(raw_items, client=mock_client)
+    assert res == raw_items

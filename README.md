@@ -15,7 +15,7 @@
   - 单并发控制：`concurrency: group: morning-news` 防止多实例重叠执行。
   - 时区高保真：采用 `calendar.timegm` 解析 UTC struct_time，配合内置芬兰冬夏令时回退引擎，无视操作系统差异。
 - **双模体验**：
-  - **邮件推送**：Morning Brew 风格排版，顶部含隔夜核心市场行情条（S&P 500、Nasdaq、10Y 美债、EUR/USD、Brent 原油、OMX Helsinki 25），全 CSS 内联化，支持 HTML + text/plain 降级。
+  - **邮件推送**：Morning Brew 风格排版，顶部含隔夜核心市场行情条（S&P 500、Nasdaq、10Y 美债、EUR/USD、Brent 原油、OMX Helsinki 25）与 Polymarket 热门时政/宏观赔率（中文化），全 CSS 内联化，支持 HTML + text/plain 降级。
   - **Web 仪表盘**：自适应暗黑模式，由 GitHub Pages 托管，自动同步 `data/archives.json` 维护完整历史归档入口与板块锚点速读导航条。
 - **0 成本与 0 运维**：完全基于 GitHub Actions 自动化运转，兼容 SiliconFlow / DeepSeek 等低成本高智能模型。
 

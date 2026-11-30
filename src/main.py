@@ -15,7 +15,8 @@ from src.timezone_utils import get_helsinki_now
 from src.models import RawArticle
 from src.sources import fetch_all_categories_with_health, load_sources_config, fetch_feed
 from src.market_data import fetch_market_snapshot
-from src.llm_pipeline import generate_morning_digest
+from src.polymarket import fetch_polymarket_highlights
+from src.llm_pipeline import generate_morning_digest, translate_prediction_markets
 from src.renderer import render_email_html, save_web_artifacts, fetch_remote_archive_dates
 from src.notifier import send_email
 
@@ -185,6 +186,12 @@ def run_pipeline(dry_run: bool = False, no_email: bool = False, test_sources: bo
     if market_snapshot:
         print(f"      Fetched {len(market_snapshot)} overnight market quotes.")
 
+    # 弱依赖拉取 Polymarket 热门时政与宏观预测赔率（失败不影响主流程）
+    prediction_markets = fetch_polymarket_highlights(limit=4)
+    if prediction_markets:
+        print(f"      Fetched {len(prediction_markets)} Polymarket highlights, translating to Chinese...")
+        prediction_markets = translate_prediction_markets(prediction_markets)
+
     # 2. LLM 提炼
     print("[2/4] Processing through LLM pipeline...")
     digest = generate_morning_digest(
@@ -194,6 +201,7 @@ def run_pipeline(dry_run: bool = False, no_email: bool = False, test_sources: bo
     )
     digest.market_snapshot = market_snapshot
     digest.source_health = source_health
+    digest.prediction_markets = prediction_markets
     print(f"      LLM Digest generated: '{digest.headline_quote}'")
 
     # 3. 邮件推送（先发送并确认成功，发信成功后才标记 email_sent=True）
