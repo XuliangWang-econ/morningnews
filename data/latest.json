@@ -1,88 +1,198 @@
 {
-  "date_str": "2026年11月29日 星期日",
-  "headline_quote": "AI交易重燃风险偏好，贵金属与中韩股市齐舞；全球政治版图进入“Plan B”对冲时代，西班牙大选与以色列组阁谈判牵动欧洲与中东神经。",
+  "date_str": "2026年11月30日 星期一",
+  "headline_quote": "AI交易年末重获动能，但信贷市场与政策风险暗流涌动；西班牙右转、法国司法震荡与亚洲供应链重构同步改写全球政治经济版图。",
   "macro_markets": [
     {
-      "title": "AI交易复苏提振风险偏好，贵金属与中韩股市同步走强",
-      "summary": "随着AI交易重燃市场风险偏好，贵金属价格反弹，中国股市在北京释放更多市场支持信号后获得提振。与此同时，韩国股市在经历116%的暴涨后遭遇罕见崩盘，首尔当局正考虑将股票救援基金规模翻倍以稳定市场。",
-      "impact": "市场情绪在AI叙事与政策托底之间摇摆。中国政策信号与韩国救市举措形成亚洲市场双支柱，但韩国股市的剧烈逆转警示AI驱动的涨势脆弱性。美联储利率路径仍是全球风险资产的核心变量，若加息预期重燃，当前反弹可能让位于更低低点。",
-      "source_name": "Wall Street Journal / Bloomberg / MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5"
+      "title": "AI交易年末复苏：科技股反弹与信贷市场新风险并存",
+      "summary": "美股科技板块在经历震荡11月后重拾升势，亚洲芯片股同步走强，AI相关股票自ChatGPT发布四年来涨幅显著。但彭博指出，AI债务繁荣已颠覆信贷市场应对压力的传统剧本；MarketWatch警告，若投资者转向风险厌恶，融资成本上升将传导至经济活动和信贷收缩。",
+      "impact": "AI资本开支的债务融资模式正在改变信用利差的结构性定价，一旦风险偏好逆转，高杠杆AI企业将面临再融资压力，并通过信贷渠道放大对实体经济的拖累。市场短期受年末资金回流和空头回补支撑，但中期需警惕AI投资周期与信用周期的错位风险。",
+      "source_name": "Bloomberg / MarketWatch / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWng1WjNOUTAxclRPYl9ycFV5LXlZSFpwNWlMWnNZQ1dvdUFqSlpYVThkdzZkWTJXWW82T3dMLTMwNnprZkM3UlRGTlA3MmdhT05qeWQ5MWR2bU16VlRvNTBYY3NIZkREVUYxZ2dkallNYkt0VkpXbk5mUWNZN1doa1RDakVTTkQ3TUlzaUxLdDl6VFhablZQMFV6REtJY0tBR3NHTWVzcGxVUWxHLXdWTg?oc=5"
     },
     {
-      "title": "欧洲央行新团队面临即刻考验，中国绿色能源交易革命加速",
-      "summary": "欧洲央行新任领导团队可能很快面临政策考验，市场关注其在通胀与增长之间的平衡术。与此同时，中国绿色能源交易革命正在重塑全球能源金融市场格局，FT深度报道揭示这一结构性转变。",
-      "impact": "欧洲央行人事更迭恰逢欧元区经济敏感期，政策连续性存疑。中国绿能交易机制若成熟，将提升人民币在绿色大宗商品定价中的话语权，对全球碳市场与能源转型资本流动产生深远影响。",
-      "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5"
+      "title": "华尔街策略分歧加剧：Ackman看多年末，Wilson建议美联储风险出清前买入",
+      "summary": "Pershing Square的Bill Ackman预计2026年末将出现强劲牛市行情；摩根士丹利的Mike Wilson建议在美联储不确定性消除前增持股票。高盛数据显示，对冲基金在11月抛售后已重新净买入美股，内部人士增持规模创18个月新高。",
+      "impact": "机构资金回流与内部人增持形成短期支撑，但策略师共识偏向“先买后问”意味着市场对美联储政策路径的定价仍不充分。若12月FOMC释放鹰派信号，当前仓位可能迅速反转，加剧美债收益率曲线波动和美元双向风险。",
+      "source_name": "CNBC / Bloomberg",
+      "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
     },
     {
-      "title": "礼来340亿美元并购潮，吉利逆势加码英国市场",
-      "summary": "礼来公司利用减肥药业务带来的巨额收益，启动340亿美元规模的并购交易。吉利汽车则计划在英国市场销量翻倍以上，尽管面临贸易壁垒威胁。",
-      "impact": "礼来的资本配置显示减肥药现金流正重塑制药行业竞争格局，大额并购可能引发监管审查。吉利此举测试英国脱欧后贸易环境对车企的容忍度，若贸易壁垒落地，中国车企的欧洲战略将被迫调整。",
-      "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemJnZ2x2OWpLZmlSSGFmWnlGaTJCZlJJZHVWX3YxLU9xME1Iekt3UVRyUXoyeGZZd3p0a0ZTT0RaM1o5dHpKZUc5SkxnNEdUZkFiNnRnR21GM1h6YnVHSDdJSmtiMGpFeXRJZEhvLXNTYnlYeUlHSGpMMktMbzVpSVlSeDY?oc=5"
+      "title": "OPEC+将产量审查延长至2027年，油市不确定性延续",
+      "summary": "OPEC及其盟友因内部分歧和战争不确定性，将石油产量审查期限延长至2027年。与此同时，FT报道美国页岩油行业面临“易采油井已钻完”的瓶颈，二叠纪盆地单井生产率下降引发对页岩繁荣可持续性的质疑。",
+      "impact": "OPEC+延长审查意味着供给端纪律约束弱化，成员国配额博弈可能增加油价波动。美国页岩油边际供给弹性下降将抬升长期均衡油价中枢，对欧洲能源进口成本和通胀预期构成上行风险，进而影响欧洲央行降息节奏。",
+      "source_name": "WSJ / Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
     },
     {
-      "title": "期权市场显露疑虑，全球最佳股市涨势或近尾声",
-      "summary": "彭博报道称，期权市场对本月全球表现最佳股市的涨势显示出怀疑态度，衍生品定价暗示投资者对进一步上行空间持谨慎立场。",
-      "impact": "期权偏斜与隐含波动率结构往往领先于现货市场转折。当前信号表明，尽管股市表面强劲，机构投资者已在为回调布局，AI概念股的集中度风险值得警惕。",
-      "source_name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BnbXdsa0tWQmtrd19rdE5fYUtTWVJ2NUpDYWR6UUIxeWZ1Y1I4bFBJZHR3dmZEUC11U2FiXzRSZVJZd0U4cjBXTENDdUhHRFFrT0ZNQi1EZHNYS1NweFRxUEdaNGVYbnNrZlhLS2VKVjdfUjhyUXBOaVZSbURVUmxyM3BRMUtCcjIzR2QxVVhHZ2otVWtiUWdta19OQm1fbDhHSGlhOEplOC02eXd4aGZNY1c?oc=5"
+      "title": "韩国股市获巨额资本注入后飙升，新兴市场稳定机制受关注",
+      "summary": "韩国股市在当局宣布数十亿美元资本调用以稳定市场后大幅上涨。此举被视为新兴市场应对资本外流和汇率压力的最新政策实验，与中韩股市近期同步走强的态势形成呼应。",
+      "impact": "韩国稳定基金式干预短期提振了韩元和KOSPI风险偏好，但若美联储维持高利率，资本调用可能消耗外汇储备并加大韩元贬值压力。对北欧出口导向型经济体而言，韩国需求企稳有利于半导体和工业设备供应链，但需关注干预退出后的市场回撤风险。",
+      "source_name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5"
     }
   ],
   "global_affairs": [
     {
-      "title": "以色列组阁谈判无果而终，内塔尼亚胡与艾森科特未达成协议",
-      "summary": "以色列看守总理内塔尼亚胡与竞争对手加迪·艾森科特就组建联合政府举行会谈，但谈判结束未达成协议。艾森科特离开时仍为利库德集团加入政府留有余地。",
-      "impact": "以色列政治僵局延续，联合政府难产意味着政策不确定性延长。艾森科特保留入阁可能性，暗示未来谈判窗口未关闭，但双方在实质性分歧上的鸿沟难以弥合。",
-      "source_name": "BBC / France 24",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+      "title": "西班牙政治地震：桑切斯辞任社工党领袖，右翼联盟酝酿组阁",
+      "summary": "西班牙首相桑切斯在选举失利后宣布辞去工人社会党总书记职务，结束其八年极化执政。BBC报道，阿尔贝托·努涅斯·费霍领导的人民党若与反移民的Vox党合作，可在议会获得多数席位。France 24评价桑切斯为“政治幸存者”但已耗尽政治生命。",
+      "impact": "西班牙右转将改变欧盟财政规则谈判中的南欧阵营力量对比，Vox入阁可能削弱欧盟移民配额和绿色协议的执行力度。对北欧而言，西班牙从社民党主导转向中右翼联合政府，可能影响欧盟共同债务工具和防务基金的政治可行性，进而波及芬兰等北欧国家的欧盟预算净贡献谈判。",
+      "source_name": "BBC / France 24 / Euronews",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "西班牙大选投票，住房危机与极右翼崛起主导选情",
-      "summary": "西班牙选民在提前大选中投票，首相桑切斯面临严峻挑战。此次大选由住房问题主导，极右翼政党可能取得进展。桑切斯在议员否决住房法修改计划后宣布提前选举。",
-      "impact": "西班牙政治版图可能右转，若极右翼入阁，将影响欧盟内部在移民、财政规则等议题上的力量平衡。住房危机成为南欧社会矛盾的集中体现，选举结果或引发市场对西班牙财政纪律的重新评估。",
-      "source_name": "BBC / France 24",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+      "title": "法国前总统萨科齐上诉失败，五年监禁判决维持",
+      "summary": "巴黎上诉法院周一维持对萨科齐因利比亚竞选资金案共谋罪的五年监禁判决，但暂不立即收监，萨科齐将向法国最高法院提出最终上诉。BBC和France 24均确认了这一判决。",
+      "impact": "萨科齐案强化了法国司法对政治人物融资行为的问责框架，可能影响2027年总统选举前右翼阵营的整合。对市场而言，法国政治风险溢价短期波动有限，但司法不确定性叠加西班牙右转，可能加剧欧元区核心国家政治碎片化预期，对法国OAT与德国国债利差构成边际压力。",
+      "source_name": "France 24 / BBC",
+      "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
     },
     {
-      "title": "台湾地方选举国民党受挫，2028年重返执政之路蒙阴",
-      "summary": "台湾主要反对党国民党在周六地方选举中遭遇挫折，尽管保住了台北和新北的政治关键市长席位，但整体表现暴露弱点，可能削弱其2028年重返执政的机会。",
-      "impact": "国民党内部将进入反思期，两岸政策论述与候选人吸引力面临检验。地方选举结果虽不直接决定2028，但趋势性信号对台海政治格局与两岸互动节奏具有参考意义。",
-      "source_name": "South China Morning Post / BBC",
-      "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid"
-    },
-    {
-      "title": "国际刑警组织大会在香港开幕，聚焦逃犯框架与AI犯罪",
-      "summary": "国际刑警组织大会周一在香港开幕，来自160个成员国的740多名代表将审议全球逃犯追捕框架、用于冻结犯罪金融资产的“银色通报”以及AI辅助犯罪等议题。",
-      "impact": "香港主办此次大会具有象征意义，显示其在国际执法合作中的节点角色。AI犯罪与金融资产冻结新工具反映全球执法重心向数字资产与跨境金融犯罪转移。",
+      "title": "英伟达加码AI芯片追踪与安全架构，应对国会审查",
+      "summary": "英伟达宣布引入芯片追踪技术并设立三个高级安全职位，以加强对先进AI芯片出口和全球使用的监督。此举发生在CEO黄仁勋国会听证会之前，回应了立法者关于芯片是否被转运至中国的审查压力。",
+      "impact": "芯片追踪技术若被制度化，将提高AI芯片出口合规成本，并可能被复制为多边出口管制模板，影响全球半导体供应链的分工格局。对北欧科技产业而言，更严格的出口追踪可能增加数据中心和AI算力采购的合规负担，但也为欧洲本土芯片追踪和验证技术企业创造需求。",
       "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime"
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings"
     },
     {
-      "title": "瑞士公投初步结果显示将放宽严格武器出口规则",
-      "summary": "瑞士公投初步结果显示，选民支持放宽严格的武器出口规则，允许向36个西方国家出售武器，即使这些国家处于战争状态。反对者警告此举威胁瑞士中立地位。",
-      "impact": "瑞士中立传统面临重新定义，此举将提振本国军工产业，但可能引发国内政治争议与国际形象调整。在欧洲安全格局紧张背景下，瑞士的武器出口政策转向具有信号意义。",
-      "source_name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+      "title": "金正恩将访华，中朝高层互动年内第二次",
+      "summary": "据朝鲜官方媒体，金正恩将访问中国，这将是继今年6月习近平访问平壤后，中朝领导人年内第二次会面。访问时机正值地区安全格局调整和供应链重组加速之际。",
+      "impact": "中朝高层互动升温可能影响东北亚安全溢价和韩国资产的风险定价，并对美朝接触前景构成变量。对全球供应链而言，朝鲜半岛局势稳定有助于维持韩国半导体和电池出口通道，但若美方以制裁回应，可能加剧东北亚贸易流的不确定性。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "中国对部分机器人实施出口管制，日本拟将自动驾驶召回延伸至AI开发者",
+      "summary": "中国宣布对特定机器人实施出口管制，Nikkei Asia报道。同日，日本宣布将自动驾驶汽车召回制度延伸至AI软件开发者，标志着监管框架从硬件制造商向算法提供方扩展。",
+      "impact": "中国机器人出口管制可能推高全球工业自动化成本，并加速欧洲和日本在机器人供应链上的去风险化布局。日本将召回责任延伸至AI开发者，为自动驾驶行业的责任保险和合规成本设定新基准，可能被欧盟借鉴，影响北欧自动驾驶和智能交通企业的市场准入策略。",
+      "source_name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰国际乐团：英语排练、意大利语提示与拉丁旋律中的归属感",
-      "summary": "来自11个国家的音乐家齐聚埃斯波交响乐团（Espoo Sinfonia），共同的热爱帮助成员在芬兰找到归属感与社区认同。乐团以英语排练、意大利语提示和拉丁旋律为特色。",
-      "impact": "在芬兰移民融合议题日益受关注的背景下，埃斯波交响乐团展示了文化多样性如何通过艺术实践转化为社会凝聚力。此类民间文化机构在弥补政策缝隙、促进跨文化理解方面具有不可替代的作用。",
+      "title": "芬兰护士加速流向邻国，北欧医疗劳动力竞争加剧",
+      "summary": "Yle报道，芬兰医疗护理毕业生越来越多地转向邻国北欧国家寻找工作机会，受访者称“立刻就有三份工作”。这一趋势凸显芬兰与瑞典、挪威在医疗人力上的薪酬和工作条件差距。",
+      "impact": "护理人才外流将加剧芬兰市政医疗系统的用工短缺，推高本土护理成本并增加公共财政压力。对北欧整体而言，劳动力在区域内重新配置有助于缓解挪威和瑞典的老龄化护理缺口，但可能强化芬兰在北欧劳动力市场中的“输出国”地位，影响其税收基数和社保可持续性。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20259206?origin=rss"
+      "url": "https://yle.fi/a/74-20259693?origin=rss"
+    },
+    {
+      "title": "芬兰开放冷战时期“斯塔西接触者”秘密名单",
+      "summary": "Yle报道，芬兰向研究人员开放了一份冷战时期疑似与东德斯塔西情报机构有接触的芬兰人名单，这是芬兰持续时间最长的冷战秘密之一。",
+      "impact": "档案开放将推动芬兰对冷战时期情报史和 neutrality 政策的重新审视，可能引发关于政治人物历史审查的公共辩论。对北欧安全政策而言，透明化有助于强化情报监督制度的社会信任，但也可能在外交层面触发与德国的历史档案协调需求。",
+      "source_name": "Yle News",
+      "url": "https://yle.fi/a/74-20259722?origin=rss"
+    },
+    {
+      "title": "通贝里芬兰抗议指控时效届满，免于处罚",
+      "summary": "Yle报道，瑞典气候活动人士格蕾塔·通贝里因2024年6月在赫尔辛基的环境抗议所面临的指控已过时效，因此免于处罚。",
+      "impact": "该案了结消除了通贝里在芬兰司法体系中的不确定性，但气候抗议的法律边界仍是北欧各国争论焦点。对芬兰而言，抗议指控时效规则可能促使司法部审视环境抗议相关罪名的追诉效率，同时避免因高调案件引发国际舆论对芬兰集会自由的质疑。",
+      "source_name": "Yle News",
+      "url": "https://yle.fi/a/74-20259797?origin=rss"
+    },
+    {
+      "title": "Franklin Templeton新任北欧主管：最大误解是“这份工作很轻松”",
+      "summary": "AMWatch报道，Franklin Templeton新任北欧负责人表示，外界对资产管理行业最大的误解是认为这份工作轻松，实际上北欧机构客户对ESG整合和成本透明度的要求正在快速提高。",
+      "impact": "全球资管巨头加码北欧布局，反映北欧养老金和保险资金在全球资产配置中的重要性上升。更激烈的渠道竞争可能压低北欧基金费率，并推动本地资管机构加速合并或专业化转型，对赫尔辛基证券交易所的基金上市生态和北欧财富管理行业格局产生结构性影响。",
+      "source_name": "AMWatch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41NkVDaVF2b3hTR3ZXZ2xpOVV2bXpKOEMtdjNMRUNXZWpzdlBicDhLQ2p0X1I5MVpFNUxJTl84YWdCaFBWTjhvZDFzYXVwZ0lCbDREbnY3bmJVcXhBQXBQVUhmRQ?oc=5"
     }
   ],
   "quick_bites": [
-    "希腊克里特岛面临今年“最艰难”的移民船抵达潮，48小时内约1700人获救。",
-    "日本电动汽车补贴计划资金耗尽，经销商与车主陷入困境。",
-    "币安扩大股票交易业务，向传统金融领域进一步渗透。",
-    "尼日尔与中国石油公司的付款纠纷升级，非洲资源博弈加剧。",
-    "香港汇丰银行ATM机发现读卡器和微型摄像头，警方展开调查。"
+    "中国11月官方制造业PMI连续第二个月收缩，工厂活动疲软加剧全球需求担忧（Euronews）。",
+    "日产汽车将把墨西哥组装厂出售给越南电动车制造商VinFast，全球汽车供应链重组再添案例（Nikkei Asia）。",
+    "JR东日本将向印度提供E5新干线列车，日本高铁出口在印太市场持续推进（Nikkei Asia）。",
+    "法国超市与供应商周二启动年度价格谈判，歉收和燃料成本上升可能推高食品通胀（France 24）。",
+    "英国首相伯纳姆警告AI能力可能超越人类控制，呼吁全球协同行动（SCMP）。"
   ],
-  "email_sent": true
+  "email_sent": true,
+  "market_snapshot": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price_str": "7,345.88",
+      "change_pct": 0.66,
+      "change_str": "+0.66%"
+    },
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "price_str": "24,445.03",
+      "change_pct": 1.31,
+      "change_str": "+1.31%"
+    },
+    {
+      "name": "10Y 美债",
+      "symbol": "^TNX",
+      "price_str": "4.97%",
+      "change_pct": 0.65,
+      "change_str": "+0.65%"
+    },
+    {
+      "name": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "price_str": "1.0874",
+      "change_pct": -0.89,
+      "change_str": "-0.89%"
+    },
+    {
+      "name": "Brent 原油",
+      "symbol": "BZ=F",
+      "price_str": "88.98",
+      "change_pct": -6.77,
+      "change_str": "-6.77%"
+    },
+    {
+      "name": "OMX Helsinki 25",
+      "symbol": "^OMXH25",
+      "price_str": "6,091.40",
+      "change_pct": 0.52,
+      "change_str": "+0.52%"
+    }
+  ],
+  "source_health": {
+    "total": 13,
+    "succeeded": 12,
+    "failed_sources": [
+      "Helsinki Times"
+    ]
+  },
+  "prediction_markets": [
+    {
+      "title": "美联储12月利率决议？",
+      "original_title": "Fed Decision in December?",
+      "outcome_summary": "加息25bp 96%",
+      "change_24h_str": "+1.6%",
+      "change_24h_pct": 1.6,
+      "volume_24h_str": "$4.9M",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+    },
+    {
+      "title": "西班牙下一任首相？",
+      "original_title": "Next Prime Minister of Spain?",
+      "outcome_summary": "阿尔贝托·努涅斯·费霍 98%",
+      "change_24h_str": "+7.1%",
+      "change_24h_pct": 7.1,
+      "volume_24h_str": "$2.6M",
+      "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443"
+    },
+    {
+      "title": "下一届法国总统选举",
+      "original_title": "Next French Presidential Election",
+      "outcome_summary": "玛丽娜·勒庞 45% · 大卫·利斯纳尔 23%",
+      "change_24h_str": "+1.2%",
+      "change_24h_pct": 1.2,
+      "volume_24h_str": "$804K",
+      "url": "https://polymarket.com/event/next-french-presidential-election"
+    },
+    {
+      "title": "2028年民主党总统候选人",
+      "original_title": "Democratic Presidential Nominee 2028",
+      "outcome_summary": "乔恩·奥索夫 24% · 亚历山德里娅·奥卡西奥-科尔特斯 17%",
+      "change_24h_str": "",
+      "change_24h_pct": -0.4,
+      "volume_24h_str": "$696K",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    }
+  ]
 }
