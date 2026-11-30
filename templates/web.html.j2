@@ -15,6 +15,8 @@
       --badge-bg: #eff6ff;
       --badge-text: #1d4ed8;
       --nav-bg: #f1f5f9;
+      --up: #15803d;
+      --down: #b91c1c;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -27,6 +29,8 @@
         --badge-bg: #1e293b;
         --badge-text: #60a5fa;
         --nav-bg: #1e293b;
+        --up: #4ade80;
+        --down: #f87171;
       }
     }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 24px 16px; line-height: 1.6; }
@@ -34,9 +38,19 @@
     header { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
     .top-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
     .badge { font-size: 13px; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.5px; }
+    .nav-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .back-latest { font-size: 12px; color: var(--primary); text-decoration: none; font-weight: 600; }
+    .back-latest:hover { text-decoration: underline; }
     .archive-nav select { font-size: 12px; padding: 4px 8px; border-radius: 4px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; }
-    .quote-box { background: var(--card-bg); border-left: 4px solid var(--primary); border: 1px solid var(--border); border-left-width: 4px; padding: 14px 18px; border-radius: 6px; font-size: 16px; font-weight: 500; margin: 12px 0 16px; }
-    .quick-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+    .quote-box { background: var(--card-bg); border-left: 4px solid var(--primary); border: 1px solid var(--border); border-left-width: 4px; padding: 14px 18px; border-radius: 6px; font-size: 16px; font-weight: 500; margin: 12px 0 14px; }
+    .market-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; margin: 0 0 16px; }
+    .market-chip { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+    .market-name { font-size: 11px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .market-val { font-size: 14px; font-weight: 700; margin-top: 2px; }
+    .market-chg { font-size: 12px; font-weight: 600; }
+    .chg-up { color: var(--up); }
+    .chg-down { color: var(--down); }
+    .quick-nav { display: flex; gap: 8px; flex-wrap: wrap; }
     .quick-nav a { font-size: 13px; text-decoration: none; background: var(--nav-bg); color: var(--text); padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); transition: background 0.15s; }
     .quick-nav a:hover { background: var(--badge-bg); color: var(--primary); }
     .section-title { font-size: 18px; font-weight: 700; margin: 32px 0 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 8px; scroll-margin-top: 20px; }
@@ -50,8 +64,9 @@
     .quick-bites-box ul { margin: 0; padding-left: 20px; }
     .quick-bites-box li { margin-bottom: 8px; font-size: 14px; color: var(--text-muted); }
     footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 13px; color: var(--text-muted); }
-    .archive-list { margin-top: 12px; font-size: 12px; }
+    .archive-list { margin-top: 10px; font-size: 12px; }
     .archive-list a { color: var(--primary); text-decoration: none; margin: 0 4px; }
+    .health-line { margin-top: 8px; font-size: 11px; color: var(--text-muted); opacity: 0.85; }
   </style>
 </head>
 <body>
@@ -59,19 +74,35 @@
     <header>
       <div class="top-meta">
         <div class="badge">早报仪表盘 · {{ digest.date_str }}</div>
-        {% if archive_dates %}
-        <div class="archive-nav">
-          <label for="archive-select" style="font-size: 12px; color: var(--text-muted);">往期归档：</label>
-          <select id="archive-select" onchange="if(this.value) window.location.href=this.value;">
-            <option value="">选择历史日期...</option>
-            {% for d in archive_dates %}
-            <option value="archive/{{ d }}.html">{{ d }}</option>
-            {% endfor %}
-          </select>
+        <div class="nav-controls">
+          {% if base_prefix %}
+          <a class="back-latest" href="{{ base_prefix }}index.html">← 返回最新一期</a>
+          {% endif %}
+          {% if archive_dates %}
+          <div class="archive-nav">
+            <label for="archive-select" style="font-size: 12px; color: var(--text-muted);">往期归档：</label>
+            <select id="archive-select" onchange="if(this.value) window.location.href=this.value;">
+              <option value="">选择历史日期...</option>
+              {% for d in archive_dates %}
+              <option value="{{ base_prefix }}archive/{{ d }}.html">{{ d }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          {% endif %}
         </div>
-        {% endif %}
       </div>
       <div class="quote-box">“{{ digest.headline_quote }}”</div>
+      {% if digest.market_snapshot %}
+      <div class="market-strip">
+        {% for q in digest.market_snapshot %}
+        <div class="market-chip">
+          <div class="market-name">{{ q.name }}</div>
+          <div class="market-val">{{ q.price_str }}</div>
+          <div class="market-chg {{ 'chg-up' if q.change_pct >= 0 else 'chg-down' }}">{{ q.change_str }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
       <div class="quick-nav">
         <a href="#macro_markets">📊 欧美财经</a>
         <a href="#global_affairs">🌍 国际焦点</a>
@@ -133,8 +164,13 @@
       <div class="archive-list">
         历史归档：
         {% for d in archive_dates[:7] %}
-        <a href="archive/{{ d }}.html">[{{ d }}]</a>
+        <a href="{{ base_prefix }}archive/{{ d }}.html">[{{ d }}]</a>
         {% endfor %}
+      </div>
+      {% endif %}
+      {% if digest.source_health %}
+      <div class="health-line">
+        信源健康：{{ digest.source_health.succeeded }}/{{ digest.source_health.total }} 正常{% if digest.source_health.failed_sources %}（异常：{{ digest.source_health.failed_sources | join('、') }}）{% endif %}
       </div>
       {% endif %}
     </footer>

@@ -9,6 +9,13 @@
     .header { background: #111827; color: #ffffff; padding: 24px; }
     .date-badge { font-size: 12px; letter-spacing: 1px; color: #9ca3af; text-transform: uppercase; margin-bottom: 6px; }
     .headline-quote { font-size: 18px; font-weight: 600; line-height: 1.4; color: #f3f4f6; margin: 0; }
+    .market-bar { background: #f8fafc; border-bottom: 1px solid #e5e7eb; padding: 12px 16px; }
+    .market-table { width: 100%; border-collapse: collapse; }
+    .market-cell { text-align: center; padding: 4px 6px; width: 33.33%; }
+    .market-name { font-size: 11px; color: #6b7280; }
+    .market-price { font-size: 13px; font-weight: 700; color: #111827; }
+    .market-up { font-size: 11px; font-weight: 600; color: #15803d; }
+    .market-down { font-size: 11px; font-weight: 600; color: #b91c1c; }
     .content { padding: 24px; }
     .section-title { font-size: 15px; font-weight: 700; color: #111827; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #3b82f6; padding-bottom: 6px; margin: 24px 0 16px 0; }
     .news-card { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #f3f4f6; }
@@ -20,6 +27,7 @@
     .quick-list { margin: 0; padding-left: 20px; font-size: 13px; color: #4b5563; line-height: 1.7; }
     .footer { background: #f9fafb; padding: 18px; text-align: center; font-size: 12px; color: #9ca3af; border-top: 1px solid #e5e7eb; }
     .footer a { color: #3b82f6; text-decoration: none; }
+    .health-note { margin-top: 6px; font-size: 11px; color: #9ca3af; }
   </style>
 </head>
 <body>
@@ -28,6 +36,25 @@
       <div class="date-badge">MORNING BRIEFING · {{ digest.date_str }}</div>
       <p class="headline-quote">“{{ digest.headline_quote }}”</p>
     </div>
+
+    {% if digest.market_snapshot %}
+    <div class="market-bar">
+      <table class="market-table" cellpadding="0" cellspacing="0" border="0">
+        {% for row in digest.market_snapshot | batch(3) %}
+        <tr>
+          {% for q in row %}
+          <td class="market-cell">
+            <div class="market-name">{{ q.name }}</div>
+            <div class="market-price">{{ q.price_str }}</div>
+            <div class="{{ 'market-up' if q.change_pct >= 0 else 'market-down' }}">{{ q.change_str }}</div>
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+    {% endif %}
+
     <div class="content">
       {% if digest.macro_markets %}
       <div class="section-title">📊 欧美财经与宏观市场</div>
@@ -75,7 +102,12 @@
       {% endif %}
     </div>
     <div class="footer">
-      本早报由个人自动化流水线自动生成 · <a href="{{ site_url }}" target="_blank">在线 Web 仪表盘与往期归档 ↗</a>
+      <div>本早报由个人自动化流水线自动生成 · <a href="{{ site_url }}" target="_blank">在线 Web 仪表盘与往期归档 ↗</a></div>
+      {% if digest.source_health %}
+      <div class="health-note">
+        今日信源健康：{{ digest.source_health.succeeded }}/{{ digest.source_health.total }} 正常{% if digest.source_health.failed_sources %}（异常：{{ digest.source_health.failed_sources | join('、') }}）{% endif %}
+      </div>
+      {% endif %}
     </div>
   </div>
 </body>

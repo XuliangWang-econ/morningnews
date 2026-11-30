@@ -2,12 +2,13 @@ import sys
 import re
 import html
 import calendar
+from concurrent.futures import ThreadPoolExecutor
 import yaml
 import httpx
 import feedparser
 from datetime import datetime, timezone
-from typing import List, Dict, Optional
-from src.models import RawArticle
+from typing import List, Dict, Optional, Tuple
+from src.models import RawArticle, SourceHealth
 
 # 确保在 Windows 控制台输出 Unicode 字符时不崩溃
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
@@ -69,7 +70,7 @@ def parse_rss_content(content_bytes_or_str, source_name: str, max_items: int = 1
             continue
         articles.append(RawArticle(
             title=title,
-            summary=summary[:300],
+            summary=summary[:650],
             url=url,
             source_name=source_name,
             published_at=pub_dt
@@ -80,7 +81,13 @@ def load_sources_config(config_path: str = "config/sources.yaml") -> Dict[str, L
     with open(config_path, "r", encoding="utf-8") as f:
         return yaml.safe_load(f)
 
-def fetch_feed(source_info: Dict, timeout_secs: float = 12.0, max_items: int = 10, retries: int = 2) -> List[RawArticle]:
+def fetch_feed_with_status(
+    source_info: Dict,
+    timeout_secs: float = 12.0,
+    max_items: int = 10,
+    retries: int = 2
+) -> Tuple[List[RawArticle], bool]:
+    """Fetch a single RSS feed and return (articles, succeeded_bool)."""
     name = source_info.get("name", "Unknown")
     url = source_info.get("url", "")
     headers = {
@@ -95,7 +102,7 @@ def fetch_feed(source_info: Dict, timeout_secs: float = 12.0, max_items: int = 1
                 resp = client.get(url)
                 resp.raise_for_status()
                 # 使用 resp.content 字节流让 feedparser 自主探测编码，避免多语言乱码
-                return parse_rss_content(resp.content, source_name=name, max_items=max_items)
+                return parse_rss_content(resp.content, source_name=name, max_items=max_items), True
         except Exception as exc:
             last_err = exc
             if attempt < retries:
@@ -104,15 +111,47 @@ def fetch_feed(source_info: Dict, timeout_secs: float = 12.0, max_items: int = 1
     
     safe_msg = str(last_err).encode("ascii", "replace").decode("ascii")
     print(f"[WARN] Failed to fetch feed '{name}' after {retries} attempts: {safe_msg}")
-    return []
+    return [], False
+
+def fetch_feed(source_info: Dict, timeout_secs: float = 12.0, max_items: int = 10, retries: int = 2) -> List[RawArticle]:
+    articles, _ = fetch_feed_with_status(
+        source_info,
+        timeout_secs=timeout_secs,
+        max_items=max_items,
+        retries=retries,
+    )
+    return articles
+
+def fetch_all_categories_with_health(
+    config_path: str = "config/sources.yaml",
+    max_workers: int = 6
+) -> Tuple[Dict[str, List[RawArticle]], SourceHealth]:
+    """Concurrently fetch all configured RSS feeds and report source health."""
+    config = load_sources_config(config_path)
+    results: Dict[str, List[RawArticle]] = {cat: [] for cat in config.keys()}
+    tasks = []
+
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        for category, sources in config.items():
+            for src in sources:
+                fut = executor.submit(fetch_feed_with_status, src)
+                tasks.append((category, src.get("name", "Unknown"), fut))
+
+    total = len(tasks)
+    succeeded = 0
+    failed_sources: List[str] = []
+
+    for category, name, fut in tasks:
+        articles, ok = fut.result()
+        results[category].extend(articles)
+        if ok:
+            succeeded += 1
+        else:
+            failed_sources.append(name)
+
+    health = SourceHealth(total=total, succeeded=succeeded, failed_sources=failed_sources)
+    return results, health
 
 def fetch_all_categories(config_path: str = "config/sources.yaml") -> Dict[str, List[RawArticle]]:
-    config = load_sources_config(config_path)
-    results: Dict[str, List[RawArticle]] = {}
-    
-    for category, sources in config.items():
-        category_articles: List[RawArticle] = []
-        for src in sources:
-            category_articles.extend(fetch_feed(src))
-        results[category] = category_articles
+    results, _ = fetch_all_categories_with_health(config_path=config_path)
     return results

@@ -5,15 +5,18 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import json
+import html as html_lib
 import argparse
-from datetime import datetime
+from typing import Dict, List, Optional, Set, Tuple
 import httpx
 from dotenv import load_dotenv
 
 from src.timezone_utils import get_helsinki_now
-from src.sources import fetch_all_categories, load_sources_config, fetch_feed
+from src.models import RawArticle
+from src.sources import fetch_all_categories_with_health, load_sources_config, fetch_feed
+from src.market_data import fetch_market_snapshot
 from src.llm_pipeline import generate_morning_digest
-from src.renderer import render_email_html, save_web_artifacts
+from src.renderer import render_email_html, save_web_artifacts, fetch_remote_archive_dates
 from src.notifier import send_email
 
 load_dotenv()
@@ -24,9 +27,35 @@ def get_current_date_str() -> str:
     now = get_helsinki_now()
     return f"{now.strftime('%Y年%m月%d日')} {weekdays[now.weekday()]}"
 
+def fetch_latest_metadata(site_url: str = "") -> Optional[dict]:
+    """获取最近一次已发布的 latest.json（优先远程站点，回退本地文件）"""
+    if site_url:
+        try:
+            url = site_url.rstrip("/") + "/data/latest.json"
+            headers = {"User-Agent": "MorningNewsBot/1.0"}
+            with httpx.Client(timeout=6.0, follow_redirects=True) as client:
+                resp = client.get(url, headers=headers)
+                if resp.status_code == 200:
+                    data = resp.json()
+                    if isinstance(data, dict):
+                        return data
+        except Exception as exc:
+            print(f"[INFO] Remote latest.json fetch skipped/failed ({exc})")
+
+    local_latest = os.path.join("public", "data", "latest.json")
+    if os.path.exists(local_latest):
+        try:
+            with open(local_latest, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
+        except Exception as exc:
+            print(f"[WARN] Failed to read local latest.json: {exc}")
+
+    return None
+
 def check_already_sent_today(date_str: str, site_url: str = "") -> bool:
     """检查今天是否已经成功发信过，避免双重 Cron 触发导致重复发信"""
-    # 1. 优先检查本地生成物
     local_latest = os.path.join("public", "data", "latest.json")
     if os.path.exists(local_latest):
         try:
@@ -37,7 +66,6 @@ def check_already_sent_today(date_str: str, site_url: str = "") -> bool:
         except Exception as exc:
             print(f"[WARN] Failed to read local latest.json: {exc}")
 
-    # 2. 远程 GitHub Pages 检查
     if site_url:
         try:
             url = site_url.rstrip("/") + "/data/latest.json"
@@ -52,6 +80,64 @@ def check_already_sent_today(date_str: str, site_url: str = "") -> bool:
             print(f"[INFO] Remote latest.json check skipped/failed ({exc})")
 
     return False
+
+def extract_previous_digest_context(
+    latest_data: Optional[dict],
+    current_date_str: str
+) -> Tuple[Set[str], List[str]]:
+    """从前一天的 latest.json 提取已推送过的 URL 集合与标题列表，用于跨天去重"""
+    if not latest_data or latest_data.get("date_str") == current_date_str:
+        return set(), []
+
+    urls: Set[str] = set()
+    titles: List[str] = []
+    for section in ("macro_markets", "global_affairs", "finland_nordic"):
+        for item in latest_data.get(section) or []:
+            if not isinstance(item, dict):
+                continue
+            url = item.get("url")
+            title = item.get("title")
+            if url:
+                urls.add(str(url))
+            if title:
+                titles.append(str(title))
+    return urls, titles
+
+def filter_previously_sent_articles(
+    articles_by_cat: Dict[str, List[RawArticle]],
+    prev_urls: Set[str]
+) -> Dict[str, List[RawArticle]]:
+    """过滤昨日已推送过的文章 URL；若某分类过滤后清空则保留原列表以防断档"""
+    if not prev_urls:
+        return articles_by_cat
+    filtered: Dict[str, List[RawArticle]] = {}
+    for cat, articles in articles_by_cat.items():
+        remaining = [a for a in articles if a.url not in prev_urls]
+        filtered[cat] = remaining if remaining else articles
+    return filtered
+
+def send_failure_alert(date_str: str, run_url: str = "") -> int:
+    """流水线失败时发送简短 SMTP 告警邮件"""
+    try:
+        safe_date = html_lib.escape(date_str)
+        safe_url = html_lib.escape(run_url) if run_url else ""
+        link_html = (
+            f'<p>请点击查看 GitHub Actions 运行日志：<a href="{safe_url}">{safe_url}</a></p>'
+            if safe_url
+            else "<p>请登录 GitHub Actions 页面检查最新运行日志。</p>"
+        )
+        alert_html = (
+            "<html><body>"
+            f"<h3>⚠️ 今日早报自动化流水线运行失败 ({safe_date})</h3>"
+            "<p>自动化抓取、LLM 生成或邮件推送步骤出现异常，本次早报未能发出。</p>"
+            f"{link_html}"
+            "</body></html>"
+        )
+        subject = f"[告警] 今日早报自动化流水线运行失败 ({date_str})"
+        send_email(subject, alert_html)
+    except Exception as exc:
+        print(f"[WARN] Failed to send failure alert email: {exc}")
+    return 0
 
 def run_pipeline(dry_run: bool = False, no_email: bool = False, test_sources: bool = False, force: bool = False) -> int:
     if test_sources:
@@ -77,18 +163,37 @@ def run_pipeline(dry_run: bool = False, no_email: bool = False, test_sources: bo
 
     print(f"[INFO] Starting Morning News pipeline for {date_str}...")
 
-    # 1. 抓取所有源
-    print("[1/4] Fetching news from RSS feeds...")
-    articles_by_cat = fetch_all_categories()
+    # 获取前一日已推送记录用于跨天去重
+    latest_data = fetch_latest_metadata(site_url)
+    prev_urls, prev_titles = extract_previous_digest_context(latest_data, date_str)
+    if prev_titles:
+        print(f"      Loaded {len(prev_titles)} previous titles ({len(prev_urls)} URLs) for cross-day deduplication.")
+
+    # 1. 并发抓取所有源并收集健康统计
+    print("[1/4] Fetching news from RSS feeds concurrently...")
+    articles_by_cat, source_health = fetch_all_categories_with_health()
     total_fetched = sum(len(v) for v in articles_by_cat.values())
-    print(f"      Total fetched: {total_fetched} raw articles across {len(articles_by_cat)} categories.")
+    print(f"      Total fetched: {total_fetched} raw articles ({source_health.succeeded}/{source_health.total} sources healthy).")
     if total_fetched == 0:
         print("[ERROR] Total fetched articles is 0 across all sources! Aborting pipeline to avoid hallucinated digest.")
         return 1
 
+    articles_by_cat = filter_previously_sent_articles(articles_by_cat, prev_urls)
+
+    # 弱依赖拉取隔夜行情快照（失败不影响主流程）
+    market_snapshot = fetch_market_snapshot()
+    if market_snapshot:
+        print(f"      Fetched {len(market_snapshot)} overnight market quotes.")
+
     # 2. LLM 提炼
     print("[2/4] Processing through LLM pipeline...")
-    digest = generate_morning_digest(articles_by_cat, target_date_str=date_str)
+    digest = generate_morning_digest(
+        articles_by_cat,
+        target_date_str=date_str,
+        previous_titles=prev_titles
+    )
+    digest.market_snapshot = market_snapshot
+    digest.source_health = source_health
     print(f"      LLM Digest generated: '{digest.headline_quote}'")
 
     # 3. 邮件推送（先发送并确认成功，发信成功后才标记 email_sent=True）
@@ -105,9 +210,15 @@ def run_pipeline(dry_run: bool = False, no_email: bool = False, test_sources: bo
         digest.email_sent = True
         print("      [SUCCESS] Email sent successfully.")
 
-    # 4. 渲染并保存 Web 产物
+    # 4. 渲染并保存 Web 产物（合并线上历史归档索引）
     print("[4/4] Rendering Web dashboard and saving artifacts to public/...")
-    save_web_artifacts(digest, output_dir="public", site_url=site_url)
+    remote_archive_dates = fetch_remote_archive_dates(site_url)
+    save_web_artifacts(
+        digest,
+        output_dir="public",
+        site_url=site_url,
+        remote_archive_dates=remote_archive_dates
+    )
 
     print("[SUCCESS] Morning News pipeline finished successfully!")
     return 0
@@ -118,7 +229,12 @@ def main():
     parser.add_argument("--no-email", action="store_true", help="Skip sending email")
     parser.add_argument("--test-sources", action="store_true", help="Test news sources connectivity only")
     parser.add_argument("--force", action="store_true", help="Force run even if today's digest was already sent")
+    parser.add_argument("--send-failure-alert", action="store_true", help="Send a short failure alert email via SMTP")
+    parser.add_argument("--run-url", type=str, default="", help="GitHub Actions run URL for failure alert")
     args = parser.parse_args()
+
+    if args.send_failure_alert:
+        sys.exit(send_failure_alert(get_current_date_str(), run_url=args.run_url))
 
     sys.exit(run_pipeline(dry_run=args.dry_run, no_email=args.no_email, test_sources=args.test_sources, force=args.force))
 

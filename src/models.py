@@ -16,6 +16,18 @@ class NewsItem(BaseModel):
     source_name: str = Field(description="原媒体名称")
     url: str = Field(description="原文链接")
 
+class MarketQuote(BaseModel):
+    name: str
+    symbol: str
+    price_str: str
+    change_pct: float
+    change_str: str
+
+class SourceHealth(BaseModel):
+    total: int = 0
+    succeeded: int = 0
+    failed_sources: List[str] = Field(default_factory=list)
+
 class MorningDigest(BaseModel):
     date_str: str = Field(description="格式：YYYY年MM月DD日 星期X")
     headline_quote: str = Field(description="今日晨报宏观脉搏一句话金句")
@@ -24,3 +36,5 @@ class MorningDigest(BaseModel):
     finland_nordic: List[NewsItem] = Field(default_factory=list, description="芬兰本地与北欧观察")
     quick_bites: List[str] = Field(default_factory=list, description="3-5条 一句话速览短快讯")
     email_sent: bool = Field(default=False, description="是否已成功通过邮件推送")
+    market_snapshot: List[MarketQuote] = Field(default_factory=list, description="隔夜核心市场行情快照")
+    source_health: Optional[SourceHealth] = Field(default=None, description="本次信源抓取健康统计")

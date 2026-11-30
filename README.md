@@ -6,16 +6,17 @@
 - **国际权威媒体源（无缝均衡采样）**：
   - 欧美财经：Wall Street Journal (WSJ)、Financial Times (FT)、Bloomberg Markets、MarketWatch、CNBC Finance & Business
   - 国际要闻：South China Morning Post (SCMP)、Nikkei Asia、BBC News World、France 24 International
-  - 芬兰北欧：Yle News (芬兰国家广播公司)、Helsinki Times（严格排除中国大陆境内媒体）
-- **信源轮询抽样与多源交叉提炼**：采用轮询平衡采样算法，彻底打破单信源垄断；Prompt 深度约束多源交叉验证与同类事件合并。
+  - 芬兰北欧：Yle News (芬兰国家广播公司)、Helsinki Times、Nordic & Finland News、Euronews Business（严格排除中国大陆境内媒体）
+- **信源并发抓取与跨天去重**：采用 `ThreadPoolExecutor` 并发拉取 RSS 源并在页脚展示信源健康度；通过轮询平衡采样打破单源垄断，并结合前一日已发布数据实现跨天去重。
 - **高韧性自动化与幂等状态机**：
   - 双重错峰调度：UTC 05:37 (芬兰冬令时 07:37) 主触发 + UTC 06:17 (芬兰冬令时 08:17) 容灾补刀触发，精准避开美东午夜批处理与欧洲上班高峰。
   - 幂等防重发：发信成功确认后才持久化 `email_sent: true` 状态；备用 cron 自动识别并跳过，防止重复轰炸收件箱。
+  - 失败主动告警：流水线异常退出时自动通过 SMTP 发送告警邮件并附带 Actions 日志链接。
   - 单并发控制：`concurrency: group: morning-news` 防止多实例重叠执行。
   - 时区高保真：采用 `calendar.timegm` 解析 UTC struct_time，配合内置芬兰冬夏令时回退引擎，无视操作系统差异。
 - **双模体验**：
-  - **邮件推送**：Morning Brew 风格排版，全 CSS 内联化，包含 `multipart/alternative`（HTML + text/plain 纯文本降级）、Message-ID 与标准日期头。
-  - **Web 仪表盘**：自适应暗黑模式，由 GitHub Pages 托管，内置往期历史归档选择器与板块锚点速读导航条。
+  - **邮件推送**：Morning Brew 风格排版，顶部含隔夜核心市场行情条（S&P 500、Nasdaq、10Y 美债、EUR/USD、Brent 原油、OMX Helsinki 25），全 CSS 内联化，支持 HTML + text/plain 降级。
+  - **Web 仪表盘**：自适应暗黑模式，由 GitHub Pages 托管，自动同步 `data/archives.json` 维护完整历史归档入口与板块锚点速读导航条。
 - **0 成本与 0 运维**：完全基于 GitHub Actions 自动化运转，兼容 SiliconFlow / DeepSeek 等低成本高智能模型。
 
 ---

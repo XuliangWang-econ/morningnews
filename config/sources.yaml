@@ -25,3 +25,7 @@ finland_nordic:
     url: "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS"
   - name: "Helsinki Times"
     url: "https://www.helsinkitimes.fi/?format=feed&type=rss"
+  - name: "Nordic & Finland News (Google News)"
+    url: "https://news.google.com/rss/search?q=when:24h+(Finland+OR+Nordic+OR+Helsinki)+(economy+OR+business+OR+news)&ceid=US:en&hl=en-US&gl=US"
+  - name: "Euronews Business"
+    url: "https://news.google.com/rss/search?q=when:24h+site:euronews.com+business&ceid=US:en&hl=en-US&gl=US"
