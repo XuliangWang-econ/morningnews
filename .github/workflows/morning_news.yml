@@ -46,6 +46,7 @@ jobs:
           python -m pytest -v
 
       - name: Run Morning News Pipeline
+        id: pipeline
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || 'https://api.deepseek.com' }}
@@ -63,9 +64,14 @@ jobs:
           else
             python src/main.py
           fi
+          if [ -f "./public/index.html" ]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Deploy to GitHub Pages (gh-pages)
-        if: success()
+        if: success() && steps.pipeline.outputs.should_deploy == 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
