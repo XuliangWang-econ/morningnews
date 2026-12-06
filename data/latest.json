@@ -1,116 +1,88 @@
 {
-  "date_str": "2026年12月05日 星期六",
-  "headline_quote": "AI叙事裂痕叠加就业降温：科技股与比特币同步承压，避险资产与政策博弈进入新回合。",
+  "date_str": "2026年12月06日 星期日",
+  "headline_quote": "AI疑虑与美联储决议双重考验压顶，美元与美股站在关键十字路口；地缘暗流从加沙、尼日利亚蔓延至波罗的海，欧洲在俄乌与内部政治裂痕中艰难校准。",
   "macro_markets": [
     {
-      "title": "OpenAI收入不及预期叠加黄仁勋国会作证，美股科技板块再度承压",
-      "summary": "据华尔街日报报道，OpenAI收入目标未达预期，引发市场对AI商业化前景的重新定价；与此同时，英伟达CEO黄仁勋在国会作证时面临两党严厉质询，涉及与前Megaspeed高管的关系，市场对黄仁勋可能离职的押注再度上升。美股科技股承压，英伟达领跌。",
-      "impact": "AI板块估值对收入兑现的敏感度显著上升，若OpenAI等头部企业持续不及预期，可能触发对AI基础设施投资回报周期的重估，进而压制纳斯达克估值扩张；英伟达管理层不确定性则直接冲击半导体产业链情绪，并可能传导至亚洲AI供应链。",
-      "source_name": "Wall Street Journal / CNBC",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZUVPQlRLN192bk5Pdm5ZM0VmSF9pR24wTmVoNkFLQmdqU1JQT0I5ZWpjNDFwVUhSQTBVRkczckpvSTMzOTdfS1hneXFXa0cxenZOTVI0OGs2MDZOX1ZIZ183RFNPVGgtSkpKYkJhRmV3OVk?oc=5"
+      "title": "美股面临双重考验：AI信心裂痕与美联储利率决议",
+      "summary": "MarketWatch指出，市场正同时消化两大不确定性：一是围绕AI对经济与就业市场实际影响的疑虑再度升温，二是美联储即将到来的利率决议。AI在市场中扮演的巨大角色意味着其对就业、通胀和利率路径具有重大影响，任何预期修正都可能引发资产重定价。",
+      "impact": "若AI叙事从“生产力革命”转向“就业替代与成本冲击”，将推升通胀黏性预期，压缩美联储降息空间，进而抬升美债收益率并压制高估值科技股；反之若美联储释放鸽派信号，则可能短暂缓解估值压力，但AI疑虑未消意味着反弹空间有限。",
+      "source_name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
     },
     {
-      "title": "比特币跌破关键关口：AI破解加密担忧与华尔街35亿美元“宿醉”共振",
-      "summary": "金融时报报道比特币跌破42000美元，彭博社则称其跌破50000美元，核心触发因素是对AI可能破解加密安全性的担忧；同时彭博社指出华尔街对加密货币的拥抱正带来350亿美元的“宿醉”效应。",
-      "impact": "加密资产的风险溢价重新定价，若AI安全叙事持续发酵，可能加速机构资金从加密市场向传统避险资产轮动；比特币下跌通过财富效应和风险偏好渠道传导至科技股与高收益债市场，并强化美元短期避险需求。",
-      "source_name": "Financial Times / Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZBdmJaTFRod3pEOF9odUtjS3dxSnNKVlY5WmJxN0I3RFJVNzdFa3lxVnNnSXlsVGEwV21NYnRCUzRjeFVaZzVJallDTVBZLVlGUFk5aDFUZ1JFel9wazQwZ24xdk5YYU9JMWtpTWgtT0JTTWNTbl9TVXpjUjJxakl5MGk?oc=5"
+      "title": "美元升至2025年3月以来最高，美联储与关键通胀报告成下一道大考",
+      "summary": "美元指数已升至2025年3月以来最高水平，市场正等待美联储决议与关键通胀数据来检验这轮涨势能否延续。分析认为，若通胀数据强化“higher for longer”预期，美元可能进一步走强。",
+      "impact": "美元走强将通过汇率渠道收紧全球金融条件，对新兴市场资本流动和以美元计价的大宗商品构成压力；对北欧出口导向型经济体而言，本币相对美元贬值虽利好出口竞争力，但输入型通胀与进口成本上升将加大央行政策难度。",
+      "source_name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
     },
     {
-      "title": "美国就业数据弱于预期，黄金期货走高，利率路径再添变数",
-      "summary": "华尔街日报报道，弱于预期的美国非农就业数据推动黄金期货上涨。市场此前已聚焦就业数据对美联储利率路径的指引，数据公布后利率波动预期进一步升温。",
-      "impact": "就业降温强化了市场对美联储放缓加息或提前转向的押注，美债收益率曲线可能进一步陡峭化；黄金作为实际利率敏感资产直接受益，美元指数短期承压，新兴市场汇率与资本流动获得边际喘息。",
-      "source_name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3hzTFUtb2JCeGtKM05nWVd6WmxReTRfM2o3MTMycE9GX3JfYWdLekhJa0FnMjJnOEc2dElnc1QxYmlkVVNMbGFiOE5Eb3BodER6MjRwSS1wb2tkUFdISVNKMC1Gb0dDLUVfbXowTDFkTVdFXzBFdGRCUTJHSjZLd1A0V29Ia05qYXA4Q2VoOGg2ZG8xeE4taVpVMmc?oc=5"
+      "title": "特朗普签署能源项目审批加速法案，数据中心与能源基建率先受益",
+      "summary": "CNBC报道，特朗普总统签署一项新法律，旨在缩短联邦许可审批时间，加快能源项目建设。该措施预计将使数据中心、发电及输电项目等群体受益，具体影响取决于后续实施细则。",
+      "impact": "审批提速若实质性落地，将缓解AI数据中心面临的电力瓶颈，利好电力设备、电网与天然气发电产业链；但缩短环评流程可能引发法律挑战与社区阻力，实际建设周期能否压缩仍存不确定性，对能源价格与电价的中期影响偏下行。",
+      "source_name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
     },
     {
-      "title": "全球养老金计划加速撤离美国资产，资金流向结构性转变",
-      "summary": "金融时报报道，全球养老金计划正从美国资产中撤出，转向其他市场。这一趋势与美股高估值、美国财政前景不确定性以及地缘政治风险上升相关。",
-      "impact": "若养老金等长期资金持续减配美国资产，可能推高美国长端国债收益率，并削弱美元的结构性需求；资金回流欧洲、日本及新兴市场，将边际改善非美市场的流动性环境，尤其利好估值较低的欧洲与亚洲权益资产。",
-      "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVBFdllsOTc2Z2FOLXRRd1dsZXJTY2dnczhuWEJNV3NlMmc4S0tKeUVsUllPZFU5YkxvbzJYeFlTZHhHNUMxYUJCRmtBSzlzel80RC1wb2ZlMlUtVnZxc1BoWkpVRU41QXdRRjRmMk1WUjJVYnAyRENqdjA2WURpUDVONFk?oc=5"
-    },
-    {
-      "title": "沙特下调2027年1月对亚洲所有原油售价，需求担忧与市场份额博弈并存",
-      "summary": "彭博社报道，沙特阿美下调2027年1月对亚洲所有品级原油的官方售价。此举发生在全球需求前景疲软与OPEC+内部产量政策博弈的背景下。",
-      "impact": "亚洲炼厂利润率有望边际改善，但油价下行压力将直接压制产油国财政收支与主权债信用利差；若价格战风险上升，可能加剧全球通胀回落预期，为央行宽松提供空间，同时利空能源股与相关高收益债。",
-      "source_name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5"
+      "title": "分析师预期标普500明年盈利创纪录，但历史显示往往高估增长",
+      "summary": "MarketWatch指出，分析师普遍预期标普500指数明年将实现创纪录盈利，但历史经验表明其增长预测系统性偏高。本周Adobe与博通将公布财报，成为检验盈利预期的重要窗口。",
+      "impact": "若实际盈利不及预期，当前基于乐观盈利假设的估值将面临下修风险，尤其对高权重科技股形成压力；对全球资金配置而言，美股盈利预期差可能促使部分资金转向估值更合理的欧洲与日本市场，间接影响欧元与日元汇率。",
+      "source_name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories"
     }
   ],
   "global_affairs": [
     {
-      "title": "美军F-16在霍尔木兹海峡坠毁，飞行员获救；伊朗改口称系友军误击",
-      "summary": "BBC与France 24报道，一架美军F-16战斗机在霍尔木兹海峡附近坠毁，飞行员安全弹射并被救起。伊朗军方最初称击落该机，随后改口称系另一架美军F-16误击。美国中央司令部尚未确认原因，调查正在进行。",
-      "impact": "事件发生在全球约三分之一海运原油必经的霍尔木兹海峡，任何军事误判升级都可能推高油价风险溢价并冲击全球航运保险成本；美伊互信进一步受损，中东地缘风险定价将更敏感地反映在能源与避险资产上。",
-      "source_name": "BBC / France 24",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+      "title": "哈马斯军事首领在加沙夜间空袭中身亡，以军称消除威胁",
+      "summary": "BBC报道，以色列国防军称哈马斯军事翼负责人纳费兹·萨比赫在夜间加沙空袭中被击毙，以方表示行动旨在“消除其构成的威胁”。这是近期加沙冲突中针对哈马斯高层的最新一次定点打击。",
+      "impact": "高层斩首行动短期内可能削弱哈马斯的指挥与作战协调能力，但也可能激化报复性袭击，推升中东地缘风险溢价；对能源市场而言，若冲突外溢至红海航运或伊朗方向，将直接冲击油价与全球航运保险成本，进而影响欧洲通胀路径。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "巴基斯坦俾路支省矿场遭武装袭击，5人死亡、外籍人质被劫",
-      "summary": "BBC报道，巴基斯坦俾路支省Reko Diq矿业项目遭武装分子袭击，造成5人死亡，澳大利亚和南非籍人员被劫持为人质。该矿为全球重要铜金项目之一。",
-      "impact": "事件凸显中巴经济走廊与关键矿产供应链的安全风险，可能推迟项目进度并推高相关矿业公司的风险溢价；全球铜金供应预期受扰动，对新能源转型所需关键矿产的价格构成上行压力。",
-      "source_name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "欧洲推动乌克兰和平谈判，俄方再抛“英法通话”伪造文件争议",
-      "summary": "France 24报道，欧洲再次敦促俄罗斯回到谈判桌以结束乌克兰战争。此前一份据称是英法领导人讨论“继续战争”的日文通话记录流出，伦敦和巴黎均斥其为粗劣伪造。",
-      "impact": "和平谈判预期若升温，将边际改善欧洲能源安全与风险资产偏好，欧元和欧洲周期股可能获得支撑；但伪造文件事件显示信息战升级，欧洲对俄制裁与防务开支的长期化逻辑未变，国防板块仍具结构性支撑。",
+      "title": "尼日利亚高原州暴力袭击致至少80人死亡，土地与族群冲突再燃",
+      "summary": "France 24援引当地NGO数据报道，尼日利亚中北部高原州多个社区遭系列暴力袭击，死亡人数已升至至少80人。该地区长期存在围绕土地、族群与宗教的周期性冲突，此次袭击是近期最严重的一轮。",
+      "impact": "尼日利亚是非洲最大产油国，中北部暴力虽不直接涉及产油核心区，但持续的安全恶化将削弱投资者信心、推高主权风险溢价，并可能影响该国原油产量与出口稳定性，对全球油市供给预期形成边际扰动。",
       "source_name": "France 24",
-      "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy"
+      "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
     },
     {
-      "title": "印尼巴布亚地区冲突致至少62人死亡，独立诉求与生活成本成导火索",
-      "summary": "France 24报道，印尼巴布亚地区本周爆发致命冲突，警方称两天内至少62人死亡，事件与独立运动及生活成本上涨相关。",
-      "impact": "冲突可能影响印尼资源板块（尤其是巴布亚的铜金矿）的运营稳定性，并加大印尼主权风险溢价；若局势升级，可能引发区域安全担忧，对印尼盾和印尼国债构成压力。",
+      "title": "法国外长：欧洲“无意”封锁加里宁格勒，斥俄方通话指控为宣传",
+      "summary": "法国外长让-诺埃尔·巴罗在访问立陶宛时表示，欧洲没有对俄罗斯飞地加里宁格勒实施封锁的意图，并驳斥有关法英领导人曾在通话中希望俄罗斯失去该飞地的说法为克里姆林宫“宣传”。",
+      "impact": "此番表态旨在为波罗的海紧张局势降温，避免北约与俄罗斯在飞地问题上误判升级；但俄方持续释放信息战信号，意味着波罗的海航运与能源通道的地缘风险溢价难以完全消退，对北欧安全环境与保险成本构成持续扰动。",
       "source_name": "France 24",
-      "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+      "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm"
     },
     {
-      "title": "中国天问二号成功采集近地小行星2016 HO3首批样本",
-      "summary": "南华早报报道，中国国家航天局宣布天问二号探测器于周六短暂着陆近地小行星2016 HO3并采集首批样本，标志着中国成为继美日之后第三个从小行星带回原始样本的国家。",
-      "impact": "此举提升中国在深空探测与太空资源开发领域的战略地位，可能加速全球太空经济竞争与相关产业链（航天制造、遥感、通信）投资；中长期看，小行星资源勘探规则与地缘太空治理博弈将更趋复杂。",
+      "title": "法国宣布明年对俄旅游签证减半，乌克兰战争后制裁措施再收紧",
+      "summary": "法国外长周六表示，作为对俄罗斯在乌克兰战争的回应，法国将在2026年把向俄罗斯人发放的旅游签证数量较2025年削减一半。这是欧洲在签证层面收紧对俄人员往来的最新举措。",
+      "impact": "签证限制将削弱俄欧之间的人员与商务往来，对依赖俄罗斯客源的法国及南欧旅游业构成边际负面冲击；同时释放欧洲对俄制裁不会松绑的信号，可能影响卢布汇率与俄相关资产的风险定价。",
+      "source_name": "France 24",
+      "url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials"
+    },
+    {
+      "title": "中国升级版东风-17导弹可“将美日基地化为灰烬”？军事期刊分析引关注",
+      "summary": "南华早报援引中国《兵工科技》期刊分析报道，中国近期升级的东风-17高超音速导弹可轻易摧毁美日沿第一岛链的导弹防御网络，但高昂成本将限制大规模部署，北京需搭配低成本弹药以维持高强度区域拒止作战。",
+      "impact": "该分析若反映实际能力提升，将强化西太平洋美军基地的脆弱性认知，可能推动美国及其盟友加速分散部署与反高超音速防御投入，利好国防军工板块；同时加剧台海与第一岛链安全困境，对区域风险溢价与半导体供应链安全预期形成扰动。",
       "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3"
+      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says"
     }
   ],
   "finland_nordic": [
     {
-      "title": "调查显示超六成芬兰人预计未来十年芬兰周边军事局势更趋威胁",
-      "summary": "Yle新闻报道，一项调查显示超过60%的芬兰人认为未来十年芬兰附近军事局势将变得更加威胁。俄罗斯在芬兰边境附近扩建军事设施的消息同期受到关注。",
-      "impact": "安全担忧上升可能强化芬兰及北欧国家防务开支扩张的政治共识，利好国防工业订单；同时，地缘风险溢价可能影响芬兰的投资者情绪与外资配置，但北约成员国身份提供一定缓冲。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20260650?origin=rss"
-    },
-    {
-      "title": "欧洲法院驳回芬兰记者税务申诉，雇主代付法律费用被视应税收入",
-      "summary": "Yle新闻报道，欧洲法院驳回了一名芬兰记者针对税务机关的申诉，该记者挑战税务机关将其雇主支付的法律费用视为应税收入的做法。",
-      "impact": "判例可能影响芬兰劳动所得税基与雇主福利安排，增加企业为员工提供法律支持的税务成本；对媒体行业而言，可能削弱记者在劳资纠纷中的法律保障，间接影响行业用工成本。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20260631?origin=rss"
-    },
-    {
-      "title": "芬兰议员呼吁对芬兰通讯社STT采取紧急行动",
-      "summary": "Yle新闻报道，芬兰议员呼吁对芬兰通讯社STT采取紧急行动。政府去年曾授予STT一百万欧元补助，但该通讯社以金额不足以维持运营为由拒绝接受。",
-      "impact": "STT的财务困境折射芬兰媒体行业结构性压力，若通讯社缩减运营，可能影响芬兰新闻供给的多样性与公共信息效率；政府是否追加支持将成为观察芬兰媒体政策与公共资金配置的窗口。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20260566?origin=rss"
-    },
-    {
-      "title": "克里斯蒂娜·拉加德当选世界经济论坛负责人",
-      "summary": "Euronews Business报道，克里斯蒂娜·拉加德当选为世界经济论坛负责人。拉加德此前担任欧洲央行行长，其新角色将聚焦全球政商议程协调。",
-      "impact": "拉加德从货币政策核心转向全球政策协调平台，可能强化世界经济论坛在气候融资、全球债务与AI治理等议题上的欧洲视角；对市场而言，欧洲央行未来领导层与政策连续性的预期需重新评估。",
-      "source_name": "Euronews Business",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWlScGxWM0E0NWhrMUJteU8tTWhhc1lQTlVhRzNJcHBuc3V1TXZOOGVjTmM1U29nWXVXaklObFdHa3VZRGdGeXVSNVdMOTBrOGVzbkN4ZGNjV0FsNjFGMkdTeVdTYjhUNDdER0pPekFxMW1LMk90M1JDUnk5aFNXOFBZem8ydUFqSzBZYzczVE1BSlEzQVR6TA?oc=5"
+      "title": "芬兰与北欧暂无新增重大事件，波罗的海安全议题持续受关注",
+      "summary": "过去24小时内，芬兰与北欧地区未出现经多信源确认的重大突发新闻。区域焦点仍集中于波罗的海安全环境：法国外长在立陶宛就加里宁格勒问题表态，间接涉及北欧-波罗的海安全架构；此前调查显示超六成芬兰人预计未来十年周边军事局势更趋威胁。",
+      "impact": "波罗的海紧张态势若持续，将推升北欧国家国防开支与安全相关财政压力，对芬兰、瑞典等国的债券发行与利率路径形成边际影响；同时可能加速北欧与北约的防务一体化，利好区域国防工业订单，但削弱消费者与投资信心。",
+      "source_name": "France 24 / Yle综合",
+      "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm"
     }
   ],
   "quick_bites": [
-    "香港教育局局长蔡若莲表示，香港将扩大吸引国际学生和人才计划的规模与覆盖范围，利用全球校友网络推广香港作为留学与研究目的地。",
-    "墨西哥总统辛鲍姆因乘坐经济舱出席APEC会议在中国获得赞誉，尼基亚洲报道称此举提升了其务实形象。",
-    "日本神户通过公寓空置税法案，成为日本首个此类立法，旨在抑制空置房产并增加住房供应。",
-    "前特朗普国家安全顾问约翰·博尔顿因不当处理机密材料被判处六个月监禁，涉及与家人分享高层简报日记。",
-    "中国南方一高速公路隧道内货车起火，造成26人死亡，官方媒体已报道。"
+    "Anthropic与OpenAI表示，与美国共享的互联网漏洞信息未构成即时威胁，AI安全议题持续发酵。",
+    "悉尼邦迪海滩举行大规模集会，纪念光明节枪击案一周年，数千人参与。",
+    "法国中左翼候选人格鲁克斯曼在巴黎举行首场大型竞选集会，2027年总统选战升温。",
+    "美国军方以行刑队方式处决胡德堡枪击案凶手，系1961年以来美军首次执行死刑。",
+    "中国在珠海航展前夕公开首款“无人机终结者”机枪霰弹系统，可在百米内拦截无人机。"
   ],
   "email_sent": true,
   "market_snapshot": [
@@ -159,9 +131,13 @@
   ],
   "source_health": {
     "total": 13,
-    "succeeded": 12,
+    "succeeded": 8,
     "failed_sources": [
-      "Helsinki Times"
+      "Wall Street Journal (WSJ)",
+      "Financial Times (FT)",
+      "Bloomberg Markets",
+      "Nordic & Finland News (Google News)",
+      "Euronews Business"
     ]
   },
   "prediction_markets": [
@@ -170,36 +146,36 @@
       "original_title": "Fed Decision in December?",
       "outcome_summary": "加息25bp 97%",
       "change_24h_str": "",
-      "change_24h_pct": 0.3,
-      "volume_24h_str": "$7.7M",
+      "change_24h_pct": 0.4,
+      "volume_24h_str": "$2.2M",
       "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
     },
     {
-      "title": "下一届法国总统选举",
+      "title": "下届大选后的以色列总理？",
+      "original_title": "Prime Minister of Israel after the next election?",
+      "outcome_summary": "加迪·艾森科特 89% · 本雅明·内塔尼亚胡 7%",
+      "change_24h_str": "+0.5%",
+      "change_24h_pct": 0.5,
+      "volume_24h_str": "$697K",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election"
+    },
+    {
+      "title": "下届法国总统选举",
       "original_title": "Next French Presidential Election",
-      "outcome_summary": "玛丽娜·勒庞 41% · 大卫·利斯纳德 32%",
-      "change_24h_str": "-6.2%",
-      "change_24h_pct": -6.2,
-      "volume_24h_str": "$1.3M",
+      "outcome_summary": "玛丽娜·勒庞 41% · 大卫·利斯纳德 33%",
+      "change_24h_str": "",
+      "change_24h_pct": -0.2,
+      "volume_24h_str": "$533K",
       "url": "https://polymarket.com/event/next-french-presidential-election"
     },
     {
-      "title": "黄仁勋再次卸任英伟达CEO的最晚时间？",
-      "original_title": "Jensen Huang out as NVIDIA CEO again by...?",
-      "outcome_summary": "2027年12月31日 53% · 2027年6月30日 43%",
-      "change_24h_str": "+14.0%",
-      "change_24h_pct": 14.0,
-      "volume_24h_str": "$504K",
-      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
-    },
-    {
-      "title": "美伊有效停火最晚何时开始？（暂停两周）",
-      "original_title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-      "outcome_summary": "12月31日 78% · 11月30日 48%",
-      "change_24h_str": "-4.2%",
-      "change_24h_pct": -4.2,
-      "volume_24h_str": "$478K",
-      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+      "title": "《清晰法案》（H.R.3633）2026年签署成为法律？",
+      "original_title": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "outcome_summary": "是 2%",
+      "change_24h_str": "+1.0%",
+      "change_24h_pct": 1.0,
+      "volume_24h_str": "$411K",
+      "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026"
     }
   ]
 }
