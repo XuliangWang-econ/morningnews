@@ -122,6 +122,71 @@ def fetch_feed(source_info: Dict, timeout_secs: float = 12.0, max_items: int = 1
     )
     return articles
 
+_META_DESC_PATTERNS = [
+    re.compile(
+        r'<meta\b[^>]*?(?:property|name)\s*=\s*["\'](?:og:description|twitter:description|description)["\'][^>]*?content\s*=\s*["\']([^"\']+)["\']',
+        re.IGNORECASE | re.DOTALL,
+    ),
+    re.compile(
+        r'<meta\b[^>]*?content\s*=\s*["\']([^"\']+)["\'][^>]*?(?:property|name)\s*=\s*["\'](?:og:description|twitter:description|description)["\']',
+        re.IGNORECASE | re.DOTALL,
+    ),
+]
+
+def fetch_meta_description(url: str, timeout_secs: float = 3.0) -> str:
+    """Fetch og:description or meta description from a direct publisher URL; returns '' on any failure."""
+    if not url:
+        return ""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
+    try:
+        with httpx.Client(timeout=timeout_secs, follow_redirects=True, headers=headers) as client:
+            resp = client.get(url)
+            resp.raise_for_status()
+            head_html = resp.text[:32768]
+            for pattern in _META_DESC_PATTERNS:
+                match = pattern.search(head_html)
+                if match:
+                    cleaned = clean_html_tags(match.group(1))
+                    if cleaned:
+                        return cleaned[:650]
+    except Exception:
+        pass
+    return ""
+
+def enrich_empty_summaries(
+    articles_by_cat: Dict[str, List[RawArticle]],
+    max_enrich: int = 12,
+    max_workers: int = 6
+) -> Dict[str, List[RawArticle]]:
+    """Concurrently enrich up to max_enrich direct-URL articles whose RSS summary is empty."""
+    targets: List[RawArticle] = []
+    for articles in articles_by_cat.values():
+        for art in articles:
+            if not art.summary and not art.url.startswith("https://news.google.com/"):
+                targets.append(art)
+                if len(targets) >= max_enrich:
+                    break
+        if len(targets) >= max_enrich:
+            break
+
+    if not targets:
+        return articles_by_cat
+
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        futures = [(art, executor.submit(fetch_meta_description, art.url)) for art in targets]
+        for art, fut in futures:
+            try:
+                desc = fut.result()
+                if desc:
+                    art.summary = desc
+            except Exception:
+                continue
+
+    return articles_by_cat
+
 def fetch_all_categories_with_health(
     config_path: str = "config/sources.yaml",
     max_workers: int = 6
@@ -149,6 +214,7 @@ def fetch_all_categories_with_health(
         else:
             failed_sources.append(name)
 
+    enrich_empty_summaries(results)
     health = SourceHealth(total=total, succeeded=succeeded, failed_sources=failed_sources)
     return results, health
 

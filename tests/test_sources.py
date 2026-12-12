@@ -1,8 +1,14 @@
 from datetime import datetime, timezone
 from email.utils import format_datetime
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
 from src.models import RawArticle
-from src.sources import parse_rss_content, load_sources_config, fetch_all_categories_with_health
+from src.sources import (
+    parse_rss_content,
+    load_sources_config,
+    fetch_all_categories_with_health,
+    fetch_meta_description,
+    enrich_empty_summaries,
+)
 
 def get_sample_rss(desc_text: str = "The ECB kept benchmark rates unchanged today."):
     now_rfc822 = format_datetime(datetime.now(timezone.utc))
@@ -64,3 +70,39 @@ def test_fetch_all_categories_with_health():
     assert health.total == 2
     assert health.succeeded == 1
     assert health.failed_sources == ["BadSource"]
+
+def test_fetch_meta_description_variants():
+    mock_resp1 = MagicMock()
+    mock_resp1.text = '<html><head><meta property="og:description" content="Vice Premier &amp; Zhang Guoqing takes Shanghai post."></head></html>'
+    mock_resp2 = MagicMock()
+    mock_resp2.text = "<html><head><meta content='Reversed attr order description.' name='description'></head></html>"
+
+    client1 = MagicMock()
+    client1.__enter__.return_value.get.return_value = mock_resp1
+    client2 = MagicMock()
+    client2.__enter__.return_value.get.return_value = mock_resp2
+
+    with patch("src.sources.httpx.Client", return_value=client1):
+        assert fetch_meta_description("https://asia.nikkei.com/article") == "Vice Premier & Zhang Guoqing takes Shanghai post."
+
+    with patch("src.sources.httpx.Client", return_value=client2):
+        assert fetch_meta_description("https://asia.nikkei.com/article2") == "Reversed attr order description."
+
+    with patch("src.sources.httpx.Client", side_effect=RuntimeError("timeout")):
+        assert fetch_meta_description("https://asia.nikkei.com/fail") == ""
+
+def test_enrich_empty_summaries():
+    articles_by_cat = {
+        "global_news": [
+            RawArticle(title="Direct Empty", summary="", url="https://asia.nikkei.com/1", source_name="Nikkei"),
+            RawArticle(title="Google News Empty", summary="", url="https://news.google.com/rss/articles/123", source_name="WSJ"),
+            RawArticle(title="Has Summary", summary="Already present", url="https://bbc.co.uk/1", source_name="BBC"),
+        ]
+    }
+    with patch("src.sources.fetch_meta_description", return_value="Fetched lead summary") as mock_meta:
+        enrich_empty_summaries(articles_by_cat)
+
+    mock_meta.assert_called_once_with("https://asia.nikkei.com/1")
+    assert articles_by_cat["global_news"][0].summary == "Fetched lead summary"
+    assert articles_by_cat["global_news"][1].summary == ""
+    assert articles_by_cat["global_news"][2].summary == "Already present"

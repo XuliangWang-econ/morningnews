@@ -2,7 +2,9 @@ import json
 from unittest.mock import MagicMock
 from src.models import RawArticle, MorningDigest, PredictionMarketItem
 from src.llm_pipeline import (
+    SYSTEM_PROMPT,
     build_llm_prompt,
+    build_llm_prompt_with_index,
     parse_llm_response,
     generate_morning_digest,
     sample_articles_round_robin,
@@ -130,3 +132,61 @@ def test_translate_prediction_markets_fallback_on_error():
     ]
     res = translate_prediction_markets(raw_items, client=mock_client)
     assert res == raw_items
+
+def test_system_prompt_has_proper_noun_rule():
+    assert "严禁凭自身记忆猜测或补全中文全名" in SYSTEM_PROMPT
+
+def test_build_llm_prompt_with_index_and_empty_summary_notice():
+    articles = {
+        "global_news": [
+            RawArticle(title="China picks Vice Premier Zhang", summary="", url="https://asia.nikkei.com/1", source_name="Nikkei Asia"),
+            RawArticle(title="Fed holds steady", summary="Detailed text.", url="https://ft.com/1", source_name="FT"),
+        ]
+    }
+    prompt, id_map = build_llm_prompt_with_index(articles, "2026年12月07日 星期一")
+    assert "[A1] [Nikkei Asia] China picks Vice Premier Zhang" in prompt
+    assert "无正文摘要，仅标题，严禁脑补未提及的人名与细节" in prompt
+    assert "[A2] [FT] Fed holds steady" in prompt
+    assert "https://asia.nikkei.com/1" not in prompt
+    assert id_map["A1"].url == "https://asia.nikkei.com/1"
+    assert id_map["A2"].url == "https://ft.com/1"
+
+def test_parse_llm_response_maps_source_id_and_blocks_truncated_urls():
+    id_map = {
+        "A1": RawArticle(title="Real News", summary="Details", url="https://www.bloomberg.com/news/articles/2026-12-07/real-story", source_name="Bloomberg"),
+        "A2": RawArticle(title="Other News", summary="Details", url="https://asia.nikkei.com/Politics/Real-Story", source_name="Nikkei Asia"),
+    }
+    mock_json = json.dumps({
+        "date_str": "2026年12月07日 星期一",
+        "headline_quote": "要闻综述",
+        "macro_markets": [
+            {
+                "title": "标题1",
+                "summary": "摘要1",
+                "impact": "影响1",
+                "source_name": "Bloomberg",
+                "source_id": "A1"
+            },
+            {
+                "title": "标题2",
+                "summary": "摘要2",
+                "impact": "影响2",
+                "source_name": "Nikkei Asia",
+                "url": "https://asia.nikkei.com/..."
+            },
+            {
+                "title": "标题3",
+                "summary": "摘要3",
+                "impact": "影响3",
+                "source_name": "Unknown",
+                "url": "https://fake.example.com/..."
+            }
+        ],
+        "global_affairs": [],
+        "finland_nordic": [],
+        "quick_bites": []
+    })
+    digest = parse_llm_response(mock_json, id_map=id_map)
+    assert digest.macro_markets[0].url == "https://www.bloomberg.com/news/articles/2026-12-07/real-story"
+    assert digest.macro_markets[1].url == "https://asia.nikkei.com/Politics/Real-Story"
+    assert digest.macro_markets[2].url == ""

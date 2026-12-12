@@ -14,7 +14,7 @@ class NewsItem(BaseModel):
     summary: str = Field(description="2-3 句中文核心事件经过")
     impact: str = Field(description="深度解读 / 商业市场影响 / 后续看点")
     source_name: str = Field(description="原媒体名称")
-    url: str = Field(description="原文链接")
+    url: str = Field(default="", description="原文链接")
 
 class MarketQuote(BaseModel):
     name: str
