@@ -1,205 +1,206 @@
 {
-  "date_str": "2026年12月13日 星期日",
-  "headline_quote": "G20迈阿密峰会前白宫淡化习特会成果预期，塞尔维亚炸药厂爆炸与比利时政府垮台同时冲击欧洲风险情绪，美股周线收跌与美元走强折射市场在美联储鹰派与增长担忧间摇摆。",
+  "date_str": "2026年12月15日 星期二",
+  "headline_quote": "圣诞行情熄火、美债利差收窄至两年低位：市场在美联储再加息与AI估值重估之间寻找底部。",
   "macro_markets": [
     {
-      "title": "美股周线收跌，银行股重挫释放危险信号",
-      "summary": "美股主要指数本周录得下跌，周五收盘涨跌互现。彭博指出银行股大幅下挫对市场和经济构成危险信号，投资者对信贷环境与增长前景的担忧升温。",
-      "impact": "银行股作为经济周期领先指标走弱，若持续将压制信贷扩张预期并推升信用利差，进而影响美债收益率曲线形态与金融板块估值；市场对美联储政策路径的分歧可能加剧波动。",
-      "source_name": "Wall Street Journal / Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVlld21lQ2g1NjNrRXgwRDY2dGFfazVDQ1huVll4S2VPY3hTUzFlN0VqWkwxcm1MSm5LTEtiRTBHdXFJYTFvTzdyMWRYNUItMFVXSUNjTHNCQmJYcVNOTmFQenZ3eGpTV013SDJwQ0VESExTd3NoN2wyX1Uyc0xiSG1Ba0NvdlRwRWxyOVJOV2NmWE1lck1nYW9hazU?oc=5"
+      "title": "美股本周开局下跌，圣诞行情熄火，关键技术位告急",
+      "summary": "WSJ报道美国股市周一开局走低，FT称“圣诞行情”正在消退。MarketWatch指出，标普500与纳斯达克综合指数已跌破关键成败阈值，抛售正接近临界点，且从逆向情绪指标看，市场底部尚未到来。",
+      "impact": "若主要指数无法迅速收复关键位，趋势基金与CTA的机械减仓可能放大波动，并通过财富效应与金融条件收紧传导至美国消费与2027年增长预期；高估值AI与成长股首当其冲，防御性板块及现金类资产相对占优。",
+      "source_name": "Wall Street Journal / Financial Times / MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5"
     },
     {
-      "title": "美元指数周涨0.46%至99.96，比特币信仰者离场",
-      "summary": "WSJ美元指数本周上涨0.46%至99.96。彭博报道比特币忠实持有者正失去信仰并套现离场，风险资产偏好持续恶化。",
-      "impact": "美元走强叠加加密资产资金外流，反映全球流动性边际收紧与避险情绪抬头；对新兴市场汇率与以美元计价的大宗商品构成压力，北欧出口企业亦面临本币折算与需求双重考验。",
-      "source_name": "Wall Street Journal / Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5"
+      "title": "加息预期升温，美债收益率利差收窄至两年低位",
+      "summary": "WSJ报道，因市场预期美联储将进一步加息，美国国债收益率利差已收窄至两年低位。与此同时，FT指出，油价下跌助推英国国债反弹，英国10年期借贷成本跌破5%。",
+      "impact": "利差压缩反映市场正在重新定价“更高更久”的政策利率，短端收益率上行风险将压制成长股估值，并推升企业再融资成本；英美债市分化也意味着英镑与美元资产的相对吸引力正在重新排序，欧洲信用利差可能面临外溢压力。",
+      "source_name": "Wall Street Journal / Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5"
     },
     {
-      "title": "伊朗战争推高美国家庭成本，美联储加息或雪上加霜",
-      "summary": "MarketWatch指出自伊朗战争爆发以来，美国家庭在加油站和杂货店等各处感受到通胀压力，每户成本约2340美元，而美联储加息可能使情况更糟。",
-      "impact": "能源驱动的通胀黏性将限制美联储宽松空间，若加息预期重新定价，美债短端收益率与按揭利率将上行，压制消费与房地产；对欧洲而言，能源进口成本上升将侵蚀北欧家庭购买力。",
-      "source_name": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
-    },
-    {
-      "title": "Janus Henderson与Pimco对市场前景分歧：增长恐慌 vs 固收ETF避险",
-      "summary": "CNBC报道Janus Henderson的Michael Contopoulos警告增长恐慌担忧上升，但并非“躲到桌下”的情形；Pimco的Jerome Schneider则认为高收益固定收益ETF是应对股市波动的战略工具。",
-      "impact": "机构观点分歧凸显市场处于政策与增长预期的十字路口；若增长恐慌兑现，资金将从周期股流向高质量固收与防御板块，高收益债利差走阔将推升企业融资成本，影响北欧高负债行业。",
-      "source_name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
-    },
-    {
-      "title": "贝莱德与百达：欧洲股市在AI复苏中落后",
-      "summary": "彭博报道贝莱德与百达认为欧洲股市将在AI驱动的复苏中落后于美国市场。",
-      "impact": "AI资本开支集中于美国科技巨头，欧洲缺乏同等权重标的，资金持续流向美股将压制欧元与欧洲股指相对表现；对北欧市场而言，科技权重有限意味着难以分享AI估值红利，但工业与能源板块可能受益于AI电力需求。",
+      "title": "高盛下调2027年美国增长预测，楼市衰退蔓延",
+      "summary": "彭博报道，高盛在市场动荡后下调2027年美国增长预测。同一信源指出，美国正出现住房衰退，买卖双方均受冲击。",
+      "impact": "增长预测下修与楼市降温形成负反馈：住宅投资拖累GDP、抵押贷款利率高企抑制成交，进而影响家具、建材与区域银行信贷质量；若住房衰退加深，美联储加息路径与2027年企业盈利预期都可能被进一步下修。",
       "source_name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkxQVVIyUC0tNDRfTmZZcVdDd1Fxb2pidDZfbi12bkd2SE1mQVkwUGpnaC1yVmRfOUVJbHlGRjM4bFVnMnJsZDM3dHpfVVlzQUx6bzAxbUdHUW9XTTlidnlTcmZFWHA5bm5zVlVKS053cEtZeUYwbUQzbUgwU0JLbFRDYzNsRTAxV0RNdzNMNTBja25RLUdaa1I3U095QVlMQzJrRFpJWkd3bVV5Ujl3RU55UjE?oc=5"
+    },
+    {
+      "title": "华尔街大行仍看多2027美股与Anthropic，芯片债券成新主题",
+      "summary": "FT报道，华尔街银行预计美国股市将摆脱AI焦虑，在2027年实现两位数涨幅；同时，在静默期结束后，华尔街银行对Anthropic持看多态度。WSJ则提出，2027年将是“芯片支持债券”之年。",
+      "impact": "大行乐观预测与当前抛售形成预期差，若AI资本开支通过芯片抵押债券等结构化融资扩张，半导体与数据中心产业链的信用风险将与科技股估值深度绑定；一旦AI变现不及预期，债券与股票可能同步重定价。",
+      "source_name": "Financial Times / Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamtKaGZuRmxzUzQ0NnV4ZFNKR2doOGtMZHVPa25ZUlFuSVlzYUJQNGFRUVFkWDhpTnhpRW5VVFlVWHpjbms2aU5PWlkwZzBsOU9ROEJyU1J0MlY4anlhTFhDUTgycjJKaElQSHctMmxVc3dxdXZVU2FCX2ZCYkNVR1VYSW8?oc=5"
+    },
+    {
+      "title": "LME第三次干预铝市，油价因海湾风险与过剩担忧拉锯",
+      "summary": "彭博报道，伦敦金属交易所（LME）第三次出手干预，以遏制铝价逼仓。WSJ报道，原油期货收盘基本持平，海湾风险暂时缓和了供应过剩担忧。",
+      "impact": "LME连续干预说明铝现货流动性紧张，若逼仓持续，欧洲制造业与新能源产业链的原材料成本将上升；油价在地缘风险与过剩预期之间震荡，将直接影响航空、航运与北欧能源企业的套保策略。",
+      "source_name": "Bloomberg / Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUhMcGhrLVNVazhvQ3lKelVFRkpRQUZNYXFpSm1HN2xwWW9HYnlFck1oM2FaVFR2bFBjYUhzUEJsSERZLTFFYTZQN1hpR1pIZm5jcDlxMUtIcVdpOUh4UmF5ajRuSmhqZjdCb1E5aVg2TF9tVGRSTzFLUWg4TWI4T2JvemRoMkk3ODc3MXJXVHU5Y2dId2dRclBqVjA5aXZVVDlzdE9PMU15OWNiSGNLR2UyM2E?oc=5"
     }
   ],
   "global_affairs": [
     {
-      "title": "白宫：特朗普将在G20场边设宴招待习近平，但预计无重大宣布",
-      "summary": "白宫周六表示，特朗普将在迈阿密G20峰会期间与中国国家主席习近平举行双边晚宴，但预计不会发布重大声明，并援引上月深圳会晤作为参照。SCMP分析指脆弱的贸易休战将于下月到期，此次会晤是特朗普巩固对华遗产的机会。",
-      "impact": "白宫主动淡化预期意味着市场不应押注关税或科技管制出现突破性缓和；贸易休战到期临近，若缺乏续期安排，2027年初关税重新升级的风险将压制全球风险资产与供应链相关货币，人民币与出口导向型北欧工业股敏感度上升。",
-      "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+      "title": "普京以视频出席G20称对乌行动非“入侵”，俄方确认圣诞与新年停火",
+      "summary": "BBC报道，普京通过视频向G20领导人发表讲话，称乌克兰战争不是“入侵”，并抨击西方制裁；伯纳姆呼吁他“立即停止杀戮”。BBC同时报道，俄罗斯确认在乌克兰实施圣诞与新年停火，若得到遵守，乌克兰将获得共六天喘息。",
+      "impact": "俄方在G20的外交姿态与有限停火并行，短期可能降低能源与欧洲天然气风险溢价，但停火若缺乏核查机制，制裁与重建议题仍将主导欧洲安全架构；对北欧防务支出与边境安全政策构成持续压力。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "特朗普称普京“将停止”升级乌克兰战争，并促泽连斯基赴莫斯科谈判",
-      "summary": "France 24援引金融时报报道，特朗普周六坚称普京将停止乌克兰战争升级，并在与泽连斯基的紧张通话中敦促其前往莫斯科进行和平谈判。此前俄对民用巴士的袭击造成25人死亡。",
-      "impact": "美方施压乌方直接赴莫斯科谈判，可能改变停火框架的谈判筹码分布；若外交路径推进，欧洲天然气价格与国防板块将重新定价，北欧安全政策与对俄边境防御（含无人机计划）的紧迫性亦随之调整。",
-      "source_name": "France 24",
-      "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+      "title": "中国甘肃地震致61人死亡，严寒中救援持续",
+      "summary": "BBC报道，中国甘肃发生地震，已造成61人死亡，建筑物和房屋倒塌，数十人据信被困，救援人员在严寒天气中搜寻幸存者。",
+      "impact": "灾害救援与灾后重建将拉动短期基建与医疗物资需求，但严寒与交通中断可能拖累西北地区生产物流；对全球大宗商品影响有限，更多体现在区域财政支出与保险赔付。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "塞尔维亚炸药厂爆炸致11死逾1600伤，全国哀悼三日",
-      "summary": "BBC与France 24报道，贝尔格莱德西南约30公里的Barič炸药厂发生大规模爆炸，死亡人数升至11人（含一名消防员），约1600人受伤，附近民宅受损并疏散居民，当局宣布紧急状态与三天全国哀悼，并警告饮用水可能受污染。",
-      "impact": "事件凸显欧洲关键工业与国防供应链的安全脆弱性，可能引发对炸药及含能材料产能与监管的审查；若供应中断，欧洲矿业与基建爆破成本上升，塞尔维亚入盟进程中的工业安全标准亦将受关注。",
-      "source_name": "BBC News / France 24",
-      "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded"
-    },
-    {
-      "title": "比利时首相德韦弗因预算谈判破裂辞职，国王接受看守政府",
-      "summary": "BBC与SCMP报道，比利时首相Bart De Wever周六在预算谈判破裂后向国王菲利普递交辞呈，国王接受并要求政府以看守身份留任。此前预算僵局已困扰政府一年有余。",
-      "impact": "比利时作为欧盟核心机构所在地，看守政府将削弱其在欧盟财政规则与碳市场等议题上的谈判能力；欧元区主权信用与政策协调不确定性上升，对持有比利时国债的北欧机构投资者构成利差风险。",
-      "source_name": "BBC News / South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock"
-    },
-    {
-      "title": "美中AI安全高层对话因芯片出口新限制陷入停滞",
-      "summary": "Nikkei Asia报道，在华盛顿最新芯片出口管制背景下，美中人工智能安全高层对话已陷入停滞。",
-      "impact": "AI安全对话停摆意味着科技管制与安全议题脱钩，芯片出口限制可能进一步扩大至先进封装与设备维护；全球半导体供应链分化加速，北欧半导体设备与材料企业面临客户结构调整与合规成本上升。",
+      "title": "越南与美国签署数十亿美元贸易协议，采购波音并削减关税",
+      "summary": "Nikkei Asia报道，越南周一与美国签署数十亿美元贸易协议，同意采购波音飞机并取消一系列关税。",
+      "impact": "越南以采购换市场准入，将强化其在美中供应链重构中的转口与制造枢纽地位，利好航空租赁与波音订单链；关税削减可能加剧东盟内部出口竞争，并影响欧洲与北欧企业在越南的定价与投资布局。",
       "source_name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
+      "url": "https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts"
+    },
+    {
+      "title": "欧盟制裁卢旺达矿业机构负责人，指其涉刚果（金）矿产贩运",
+      "summary": "France 24报道，欧盟对卢旺达矿业委员会负责人实施制裁，指其涉及从刚果（金）叛军占领区贩运矿产的贸易。",
+      "impact": "制裁将收紧钴、钽、锡等关键矿产的合规供应链，推高欧洲电池与电子产业的采购成本与尽职调查负担；对芬兰等拥有矿业与电池产业链的北欧经济体而言，原料来源多元化与ESG合规压力同步上升。",
+      "source_name": "France 24",
+      "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking"
+    },
+    {
+      "title": "摩洛哥任命首位驻以色列大使",
+      "summary": "France 24报道，摩洛哥国王穆罕默德六世周一任命Zineb Bentahila为该国首位驻以色列大使，此时距离两国关系正常化协议已过去数年。",
+      "impact": "此举巩固《亚伯拉罕协议》框架，可能推动北非与以色列的经贸与安全合作，并影响欧盟在地中海的能源与移民议程；对欧洲外交而言，阿拉伯国家与以色列关系升温将重塑区域投资风险定价。",
+      "source_name": "France 24",
+      "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰计划在与俄边境打造无人机“杀伤区”，借鉴乌克兰经验",
-      "summary": "UNITED24 Media报道，芬兰计划在与俄罗斯接壤的边境构建无人机驱动的“杀伤区”，借鉴乌克兰战争经验。芬兰陆军司令亦就防御俄罗斯的战略作出说明。",
-      "impact": "该计划将推动芬兰国防预算向无人机、监视与反制系统倾斜，利好北欧防务科技与电子战供应链；同时强化北约北翼威慑态势，可能引发俄方对等部署，抬高波罗的海地区安全溢价与保险成本。",
-      "source_name": "UNITED24 Media / Ukrainska Pravda",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUpjaThIQl9paEVaQkZNMVNLOG5MdUpnOTNRUmtLVjRwWERmYVR4a1lldm1BT09nVkQyRmp0eGloTm44RUlyS2tYc2pkUFVVZnMwa3J4Zk1uX1d2NVpvYzNMem1ZLWM0TTRmRE5IVXFQTGhqdXdyZFRJQkpvTnpuOUFXdVlmTVV0bHVqVjlkb0NqYXZWaThtU1BUcldRdDVfLS1HTDNoQnRRcnh5NmlBSDU0R1RyTHFieHJNQXBwQ1hFS3RxZWJyQmdHVTRlZw?oc=5"
-    },
-    {
-      "title": "图尔库人行桥遭垃圾车撞击坍塌，部分结构砸中过路汽车",
-      "summary": "Yle报道，图尔库一座人行桥在被垃圾车撞击后坍塌，事发时桥上无人，但部分结构坠落砸中一辆过路汽车，警方已介入调查。",
-      "impact": "事件将引发对芬兰城市基础设施老化与重型车辆通行管理的审查，可能推动地方交通与桥梁维护投资；对保险业而言，市政责任险与车辆损失理赔将受关注，但整体宏观影响有限。",
+      "title": "芬兰11月通胀升至3.2%，汽油、柴油与房贷利率推高物价",
+      "summary": "Yle报道，芬兰11月通胀率升至3.2%，主要受汽油、柴油和抵押贷款利率上涨推动。",
+      "impact": "通胀回升将限制芬兰央行与欧洲央行的宽松空间，推高家庭实际房贷负担并压制消费；若能源价格继续传导，芬兰制造业成本与出口竞争力将承压，也可能强化工资谈判中的补偿诉求。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20261952?origin=rss"
+      "url": "https://yle.fi/a/74-20262313?origin=rss"
     },
     {
-      "title": "芬兰政府议员起草“圣诞礼物金”愿望清单，宗教组织在列",
-      "summary": "Yle报道，芬兰政府议员正在起草年度“圣诞礼物金”受益名单，其中包括一个反对女性担任牧师的宗教组织。",
-      "impact": "该拨款虽属小额政治分配，但反映执政联盟内部在宗教与性别平等议题上的张力，可能影响政府在社会政策上的凝聚力；对市场无直接传导，但政治稳定性边际变化值得关注。",
+      "title": "芬兰天气急转：气温上升、融雪与洪水风险上升",
+      "summary": "Helsinki Times报道，芬兰天气出现急剧转折，气温上升且洪水风险增加。Yle指出，周一是全国享受真正冬季天气的最后机会，较暖空气将于周二抵达。",
+      "impact": "快速融雪可能冲击芬兰南部交通、电力与市政排水系统，增加保险赔付与基础设施维护支出；对能源需求而言，采暖负荷下降可能短暂压低电力价格，但洪水风险会推高应急与防灾投资。",
+      "source_name": "Helsinki Times / Yle News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdUVTS20xSFlxQkZEOXZBR2JUd2xrLTNfMlhVaklGcFE5TTg2LXRiVnR4WHlSN19pQkhLXzh3WHpLenFYbGNwbWc2QWlyU0VBTGkwa0xXUjMxMmQ2V241YUpHYjZVWmEzT1RVdElXS3NLa3F5MUpnT21kSlV2OEZNZlR4QWZHWnpyTlpKTEJ3MTlxbmt6d2lwUWcwY3FMZlVYWGdfS0gxRHdPcGprUzNsRkdTZU9Nek5mX3c4cnpmSmlPRm1PQVlqQVhZXzVudTItT1dIRzlRVERaTW4xd3doSg?oc=5"
+    },
+    {
+      "title": "五分之一芬兰企业遭遇规避对俄制裁的尝试",
+      "summary": "Yle报道，一项调查发现，五分之一的芬兰企业遇到过规避俄罗斯制裁的尝试，手法包括运输军民两用物资至俄罗斯。",
+      "impact": "制裁规避风险上升将强化芬兰海关与合规审查，增加企业交易成本与法律风险；对物流、航运与双用途技术出口行业影响尤甚，也可能推动欧盟进一步收紧对俄转口管制。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20261917?origin=rss"
+      "url": "https://yle.fi/a/74-20262312?origin=rss"
     },
     {
-      "title": "欧盟碳市场协议因意大利坚持而未能达成",
-      "summary": "Euronews Business报道，欧盟未能就碳市场改革达成协议，意大利坚持立场导致谈判搁浅。",
-      "impact": "碳市场改革延迟将影响欧盟碳价（EUA）的远期曲线与工业脱碳投资节奏，芬兰与北欧能源密集型行业（纸浆、钢铁、化工）的合规成本不确定性延长；若碳价因政策僵局走弱，可能削弱可再生能源项目的相对经济性。",
-      "source_name": "Euronews Business",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN05ZemY3bWsxbHhlbG9nYVZPbHVEOUdmaTVGZ1JhM2RqRFp3V3JRY0hXZ0V0YzNHWE9MWF9OTFNyNjBzRGhaaHE5ekpfMXJkdkFDZ3MydjI0MkZlMW45ek13LVBnbGRWSF84RUxHaWVvd2ZzSTdPY2FnS1FCVGZRQWIyVS1xQzZMRzBTaXAtLU1jdEVm?oc=5"
+      "title": "图尔库船厂获两艘新豪华邮轮订单，诺基亚在芬兰裁员205人",
+      "summary": "Yle报道，皇家加勒比周一确认向图尔库船厂订购两艘新的Icon级邮轮。与此同时，TradingView报道，诺基亚在芬兰裁减205个岗位。",
+      "impact": "邮轮订单为芬兰造船与海事供应链带来中期就业与出口收入，利好图尔库地区经济；诺基亚裁员则反映电信设备行业成本收缩，可能削弱芬兰研发投入与地方消费，形成冷热不均的劳动力市场。",
+      "source_name": "Yle News / TradingView",
+      "url": "https://yle.fi/a/74-20262355?origin=rss"
     }
   ],
   "quick_bites": [
-    "日本与厄瓜多尔最早下月启动经济伙伴协定谈判，东京加速拓展南美贸易布局（Nikkei Asia，A24）。",
-    "尼加拉瓜总统奥尔特加据报因严重健康状况入院，政府未予置评（SCMP，A31）。",
-    "香港维权投资者Oasis Management对前Nidec高管提起27亿美元股东派生诉讼（Nikkei Asia，A40）。",
-    "中国下令国有企业支持房地产并推进改革，同时化工贸易整治逮捕26人（Bloomberg，A21/A17）。",
-    "芬兰本周头条：最新对乌军援方案与创纪录驱逐人数（Yle，A43）。"
+    "华尔街银行在静默期结束后对Anthropic持看多态度，AI融资热度与二级市场抛售形成反差。（FT，A6）",
+    "以色列新内阁批准对2023年10月7日袭击事件展开调查，为首次追查当局失误。（BBC，A31）",
+    "美国联邦法官驳回司法部对前FBI局长James Comey的最新起诉，涉及2016年机密信息泄露指控。（SCMP，A33）",
+    "BP同意以最高33.4亿欧元将北海业务出售给Serica Energy，欧洲油气资产整合继续。（Euronews，A43）",
+    "Eurostar失去阿姆斯特丹-巴黎线路垄断，19欧元 rival 上线，欧洲铁路客运竞争加剧。（Euronews，A55）"
   ],
   "email_sent": true,
   "market_snapshot": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price_str": "7,066.17",
-      "change_pct": 0.28,
-      "change_str": "+0.28%"
+      "price_str": "6,984.58",
+      "change_pct": -1.15,
+      "change_str": "-1.15%"
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "price_str": "23,587.96",
-      "change_pct": 1.09,
-      "change_str": "+1.09%"
+      "price_str": "23,308.75",
+      "change_pct": -1.18,
+      "change_str": "-1.18%"
     },
     {
       "name": "10Y 美债",
       "symbol": "^TNX",
-      "price_str": "4.88%",
-      "change_pct": -0.93,
-      "change_str": "-0.93%"
+      "price_str": "4.86%",
+      "change_pct": -0.49,
+      "change_str": "-0.49%"
     },
     {
       "name": "EUR/USD",
       "symbol": "EURUSD=X",
-      "price_str": "1.0791",
-      "change_pct": -0.93,
-      "change_str": "-0.93%"
+      "price_str": "1.0745",
+      "change_pct": -0.16,
+      "change_str": "-0.16%"
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price_str": "83.04",
-      "change_pct": -7.92,
-      "change_str": "-7.92%"
+      "price_str": "84.52",
+      "change_pct": -0.29,
+      "change_str": "-0.29%"
     },
     {
       "name": "OMX Helsinki 25",
       "symbol": "^OMXH25",
-      "price_str": "6,059.77",
-      "change_pct": -1.09,
-      "change_str": "-1.09%"
+      "price_str": "6,102.98",
+      "change_pct": -0.38,
+      "change_str": "-0.38%"
     }
   ],
   "source_health": {
     "total": 13,
-    "succeeded": 12,
+    "succeeded": 11,
     "failed_sources": [
+      "CNBC Finance & Business",
       "Helsinki Times"
     ]
   },
   "prediction_markets": [
     {
-      "title": "2028年总统大选获胜者",
-      "original_title": "Presidential Election Winner 2028",
-      "outcome_summary": "乔恩·奥索夫 18% · 马可·鲁比奥 10%",
-      "change_24h_str": "",
-      "change_24h_pct": -0.1,
-      "volume_24h_str": "$1.6M",
-      "url": "https://polymarket.com/event/presidential-election-winner-2028"
-    },
-    {
-      "title": "下届法国总统选举",
-      "original_title": "Next French Presidential Election",
-      "outcome_summary": "玛丽娜·勒庞 43% · 大卫·利斯纳尔 35%",
-      "change_24h_str": "",
-      "change_24h_pct": 0.2,
-      "volume_24h_str": "$906K",
-      "url": "https://polymarket.com/event/next-french-presidential-election"
-    },
-    {
-      "title": "美联储1月决议？",
+      "title": "美联储1月利率决议？",
       "original_title": "Fed Decision in January?",
-      "outcome_summary": "加息25bp 74% · 维持不变 24%",
-      "change_24h_str": "",
-      "change_24h_pct": 0.0,
-      "volume_24h_str": "$885K",
+      "outcome_summary": "加息25bp 78% · 维持不变 18%",
+      "change_24h_str": "+1.0%",
+      "change_24h_pct": 1.0,
+      "volume_24h_str": "$2.1M",
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     },
     {
-      "title": "伊朗全面关闭领空时间？",
-      "original_title": "Iran full airspace closure by...?",
-      "outcome_summary": "2026年12月31日 24% · 2026年12月15日 23%",
-      "change_24h_str": "-9.0%",
-      "change_24h_pct": -9.0,
-      "volume_24h_str": "$448K",
-      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+      "title": "2028年美国总统大选获胜者",
+      "original_title": "Presidential Election Winner 2028",
+      "outcome_summary": "乔恩·奥索夫 17% · 马可·鲁比奥 10%",
+      "change_24h_str": "",
+      "change_24h_pct": -0.2,
+      "volume_24h_str": "$680K",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "title": "下一届法国总统选举",
+      "original_title": "Next French Presidential Election",
+      "outcome_summary": "玛丽娜·勒庞 42% · 大卫·利斯纳尔 36%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.0,
+      "volume_24h_str": "$600K",
+      "url": "https://polymarket.com/event/next-french-presidential-election"
+    },
+    {
+      "title": "2028年民主党总统候选人",
+      "original_title": "Democratic Presidential Nominee 2028",
+      "outcome_summary": "乔恩·奥索夫 23% · 加文·纽森 12%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.0,
+      "volume_24h_str": "$472K",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     }
   ]
 }
