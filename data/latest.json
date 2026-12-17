@@ -1,203 +1,205 @@
 {
-  "date_str": "2026年12月16日 星期三",
-  "headline_quote": "美联储加息预期重创风险资产，科技股与加密货币齐挫；G20峰会AI治理分歧凸显，特朗普拒国际规则、习近平倡多边对话；芬兰议会通过扩权情报法案，收入不平等创30年新高。",
+  "date_str": "2026年12月17日 星期四",
+  "headline_quote": "AI交易重燃科技股与美元双牛，但银行股连跌与债市风险定价警示市场暗流涌动；地缘上菲律宾副总统被罢免、印度欧盟签下“世纪协议”，北欧则直面债务破百与数据中心退潮的双重考验。",
   "macro_markets": [
     {
-      "title": "道指与纳指回吐2026年全部涨幅，科技与通胀担忧主导市场",
-      "summary": "受科技股抛售和通胀担忧影响，道琼斯工业平均指数与纳斯达克综合指数已完全抹去2026年以来的涨幅。市场对美联储进一步加息的押注持续升温，亚洲股市开盘承压。",
-      "impact": "科技股估值承压直接拖累纳指表现，加息预期推高美债收益率，进而压制成长股估值；若抛售延续，可能触发养老金与散户投资组合再平衡，加剧市场波动。",
-      "source_name": "Wall Street Journal / Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5"
+      "title": "AI交易重燃风险偏好：科技股反弹、美元走强、美股期货延续涨势",
+      "summary": "在美光（Micron）等芯片股跳涨带动下，科技板块强势反弹，推动美股期货延续涨势，主要指数重新回到2026年正收益轨道。与此同时，美元在AI主题驱动下走出一轮牛市行情，而油价上涨则对债券市场构成压力。",
+      "impact": "AI资本开支叙事正从股市外溢至外汇市场，美元走强将通过全球美元融资条件收紧传导至新兴市场汇率与跨境资本流动；油价反弹则推升通胀预期，对美债收益率曲线形成陡峭化压力，进而影响美联储加息路径定价。",
+      "source_name": "Bloomberg / WSJ / MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
     },
     {
-      "title": "纽约联储主席Williams暗示更多加息，并提及AI对通胀的影响",
-      "summary": "纽约联储主席Williams表示对通胀持续下行有信心，但认为美联储仍需继续加息。他还指出人工智能对经济的影响正在显现。",
-      "impact": "Williams的表态强化了市场对12月或明年一季度加息的定价，短端美债收益率获得支撑，美元指数可能维持强势，对新兴市场资本流动构成压力。",
-      "source_name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      "title": "银行股创纪录连跌陷入熊市，市场衰退定价远超经济学家共识",
+      "summary": "两只银行ETF截至周二收盘已连续12个交易日下跌，板块正式跌入熊市，投资者同时消化国债收益率曲线趋平与网络安全风险两大担忧。摩根大通策略师团队指出，银行及周期性股票的下跌意味着市场定价的衰退风险几乎是华尔街经济学家预期的两倍。",
+      "impact": "银行股作为信贷周期的领先指标，其持续走弱暗示市场对2027年信用收缩的担忧升温；收益率曲线趋平将压缩净息差，直接侵蚀银行盈利，并可能通过信贷渠道传导至中小企业融资成本，加大经济硬着陆风险。",
+      "source_name": "CNBC / MarketWatch",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
     },
     {
-      "title": "摩根大通将2027年标普500目标价下调至华尔街最低的7,700点",
-      "summary": "摩根大通大幅下调2027年标普500指数目标至7,700点，为华尔街主要机构中的最低预测。该行同时警告AI基础设施支出可能在明年见顶。",
-      "impact": "目标价下调反映对盈利增长放缓与利率高企的双重担忧，可能促使资金从大盘科技股向防御性板块轮动；AI资本开支见顶预期将冲击芯片与数据中心产业链。",
-      "source_name": "Bloomberg / CNBC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmRsUURFemhwbmJpMmRxQnFrVEQwUEdEZENRYy1QZ0FIS25yZllNbXBiakhWb0g1WVItOWg0S0d3VU93OWpFRVhPZVhFaUtaQ2t6SDExemdnX255aEU0ZnUyb3ZpbzJuMEdDWXIwTTZjVnlweVhkYmFNOTU1b0xLVENxOVZSNnQ1b1VQQjB3OFdLOUJsNll0dlZMUnVGTXRXZ1JtUDVGTFJRQVUzR1lCTA?oc=5"
+      "title": "对冲基金大佬警告：债券投资者对赤字与AI债务风险补偿严重不足",
+      "summary": "一家管理210亿美元资产的对冲基金创始人警告称，面对不断膨胀的财政赤字和顽固通胀，债券投资者所获得的风险补偿远远不够，同时AI相关债务市场“摇摇欲坠”。",
+      "impact": "若市场开始重新定价主权信用风险与AI企业债的违约溢价，将推高长端美债收益率与投资级信用利差，进而抬升全球企业融资成本；AI债务市场的脆弱性一旦暴露，可能引发科技股与信用债的联动抛售。",
+      "source_name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories"
     },
     {
-      "title": "中国借贷成本跌至历史低位，投资者押注通缩",
-      "summary": "中国借贷成本降至历史最低水平，反映出投资者对通缩压力的持续押注。与此同时，中国11月关键经济指标继续弱于预期，投资下滑态势未改。",
-      "impact": "低利率环境未能有效提振信贷需求，通缩预期可能进一步压制企业盈利与消费；若政策刺激不及预期，人民币汇率与资本外流压力将上升。",
-      "source_name": "Financial Times / CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMG56b0NiSUZtTjFtRmRxaW1ta3VuN2tkZUxPTWxSOTZiaUtScldtZjR3c19ReEZURjQtQkRFR2d6cFVDc3QyNzBCNEV2Qk1JZnlJQ2xGTTNsTnlnM0ZXX0szYnFXcGR6SHRMTUx1X2NjU0VjSG1SU2F6VkYxVEs4RmZEN1U?oc=5"
+      "title": "高盛与阿波罗洽谈170亿美元Anthropic芯片融资，AI基建资本狂潮延续",
+      "summary": "高盛与阿波罗正就一笔规模达170亿美元的Anthropic芯片融资交易进行谈判。与此同时，亚马逊CEO Jassy表示AWS有望在未来10至20年内实现年收入1万亿美元，但前提是先消化2200亿美元的资本开支账单。",
+      "impact": "私募信贷与投行深度介入AI芯片融资，意味着AI资本开支正从科技巨头资产负债表向影子银行体系转移，一旦AI投资回报周期拉长，风险将通过私募信贷市场向更广泛的金融体系传导；对半导体设备与数据中心产业链构成直接利好。",
+      "source_name": "Bloomberg / MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5"
     },
     {
-      "title": "加密货币因加息押注升温而大跌，风险资产情绪恶化",
-      "summary": "随着美国加息预期升温打击市场情绪，加密货币市场出现大幅下挫。比特币等主要数字资产遭遇抛售，与科技股下跌形成共振。",
-      "impact": "加密资产与科技股同步下跌显示风险偏好整体收缩；若加息预期继续强化，杠杆头寸可能面临强制平仓，进一步放大加密市场波动。",
-      "source_name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5"
+      "title": "中国投资者买入法国国债，中国债券2027年料再破纪录",
+      "summary": "中国投资者买入法国国债，为受挫的法国债券市场带来提振。与此同时，市场预期中国债券在2027年将进一步打破纪录，货币宽松政策仍在视野之中。",
+      "impact": "中国资金配置法国国债有助于压低法德利差，缓解欧元区外围市场的融资压力，但同时也将中国与欧洲利率市场的联动性推升至新高度；中国债券收益率持续下行则反映通缩预期固化，对人民币汇率与全球资本再配置形成深远影响。",
+      "source_name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYThCVFUzYVFsQmFaOG1oQ1R4aFdjbVF4dUpYWEhVRmI4RW5pMDN4Um90S2tPR2JVdFFsbHVRRDZDendtS2drbjhNOGlEVTgyS1ZXZUNyYkhoRkFVOF9GZWlFNm9acHh6UWh3aGtQaE1YWXplNmw4a2R2VTZsdkFPcVFiRDZIMnFSM0dKZG5ZOU5LS00zZUd5MU1nMXhzZVE4N09xaF9seEUwYXV3anY5Uml0OWQzZw?oc=5"
     }
   ],
   "global_affairs": [
     {
-      "title": "俄乌启动战争以来最大规模换俘，俄导弹袭击基辅致7死",
-      "summary": "俄罗斯与乌克兰周二在 Belarus 开始执行战争以来最大规模的 prisoner exchange，首批交换已在阿布扎比会谈中达成。与此同时，俄罗斯导弹袭击基辅，造成至少7人死亡、10人受伤。特朗普在G20场边鼓励泽连斯基若有助于结束战争可考虑下台。",
-      "impact": "换俘是双方在阿布扎比会谈后的首个实质性人道成果，但基辅遭袭表明军事冲突仍在升级；特朗普对泽连斯基的表态可能削弱乌克兰在谈判中的地位，欧洲安全格局面临新的不确定性。",
-      "source_name": "BBC / France 24",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+      "title": "菲律宾参议院裁定副总统Sara Duterte有罪并罢免其职务",
+      "summary": "菲律宾参议院弹劾法庭周四投票裁定副总统Sara Duterte犯有未解释财富罪，将其罢免并永久取消其担任公职的资格。",
+      "impact": "Duterte家族与马科斯政府之间的政治联盟彻底破裂，菲律宾政策连续性面临考验，可能影响其对外经济合作与南海立场；政治不确定性上升将压制菲律宾比索与本地资产表现，并波及东盟供应链布局。",
+      "source_name": "Nikkei Asia / BBC",
+      "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
     },
     {
-      "title": "G20峰会AI治理分歧公开化：特朗普拒绝国际规则，习近平提议多边对话",
-      "summary": "美国总统特朗普在G20峰会上明确拒绝国际人工智能监管规则，主张由美中两国主导制定保障措施。中国国家主席习近平则宣布中国将设立新兴技术治理联合研究中心，并欢迎G20成员参与，寻求在AI治理中发挥领导作用。",
-      "impact": "美中在AI治理上的路线分歧可能延缓全球规则制定，加剧技术标准碎片化；对科技企业而言，合规成本与市场准入不确定性上升，芯片与AI产业链的地缘政治风险溢价将维持高位。",
-      "source_name": "France 24 / South China Morning Post",
-      "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+      "title": "印度与欧盟签署“世纪协议”，全球贸易格局在特朗普关税战中重塑",
+      "summary": "印度与欧盟签署了一项被形容为“所有协议之母”的重大贸易协定，开放彼此市场并重塑双边关系，此举发生在特朗普全球关税战重塑贸易格局的背景之下。",
+      "impact": "该协定将加速全球供应链从单一依赖向多极化重组，为欧洲出口商打开印度市场的同时，也可能削弱美国在印太经济框架中的影响力；对欧元区经济增长构成边际利好，并可能推动更多经济体寻求双边替代性贸易安排。",
+      "source_name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "澳大利亚总理称系列网络攻击背后为“犯罪元素”，AI安全担忧升温",
-      "summary": "澳大利亚总理Albanese表示，近期针对该国大型企业的一系列网络攻击可能由犯罪团体实施，政府正在调查。攻击扰乱了圣诞购物季的商业运营，引发对AI加速网络攻击能力的经济影响担忧。",
-      "impact": "网络攻击在关键消费季冲击企业运营，可能拖累澳大利亚四季度零售与服务业产出；AI被用于攻击工具将推升全球网络安全支出，保险与合规行业需求同步上升。",
-      "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378232/criminal-elements-behind-wave-australian-cyberattacks-albanese-says"
+      "title": "特朗普在截止前数分钟否决Epstein文件法案，国会或推翻否决",
+      "summary": "特朗普在截止期限前数分钟否决了要求公布更多Epstein相关文件的法案，但若国会投票推翻否决，该法案仍可能成为法律。",
+      "impact": "此举加剧白宫与国会之间的宪政张力，若国会成功推翻否决，将是对总统立法否决权的重大挑战；政治不确定性升温可能分散市场对财政与监管议程的注意力，短期对风险资产情绪构成扰动。",
+      "source_name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "日本11月贸易逆差连续第七个月扩大",
-      "summary": "日本11月录得贸易逆差，为连续第七个月出现逆差，进口增长超过持续增长的出口。",
-      "impact": "能源与原材料进口成本高企叠加日元疲软，使日本贸易收支持续恶化；逆差扩大可能加大日元下行压力，并影响日本央行货币政策正常化的节奏。",
-      "source_name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november"
+      "title": "欧盟领导人同意推进乌克兰入盟谈判，泽连斯基驳斥特朗普“不想和平”言论",
+      "summary": "欧盟领导人周三同意推进乌克兰入盟进程，开启全部入盟谈判章节。与此同时，泽连斯基驳斥特朗普关于乌克兰不想达成和平协议的言论为“胡说”，指责其在G20峰会上“站在俄罗斯一边”。",
+      "impact": "欧盟开启全部谈判章节虽具象征意义，但战争持续使入盟进程复杂化；美乌领导人公开分歧削弱了西方对乌支持的统一叙事，可能影响未来援助资金的拨付节奏，并对欧洲防务与能源安全格局产生连锁影响。",
+      "source_name": "France 24 / BBC",
+      "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
     },
     {
-      "title": "美印临时贸易协定引发“单边 bargain”警告，目标2030年双边贸易5000亿美元",
-      "summary": "在G20峰会期间签署的美印临时贸易协定设定了到2030年双边贸易额达5000亿美元的目标，但关税条款未决与市场让步细节缺失，引发对新德里制造业雄心取决于“细则”的警告。",
-      "impact": "若关税减免与市场准入细则对印度不利，其承接供应链转移的制造业目标可能落空；对全球供应链而言，美印协议进展将影响亚洲出口竞争格局与外资流向。",
-      "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+      "title": "日本签署台湾经济协定后北京警告“停止越线”，三菱重工称可建核潜艇",
+      "summary": "日本与台北签署新的经济框架协议，聚焦半导体、人工智能与供应链韧性，北京就此向东京提出抗议并警告“停止越线”。同日，三菱重工CEO表示若日本政府提出要求，将考虑建造核动力潜艇。",
+      "impact": "日台经济捆绑加深与日本核潜艇能力讨论同步升温，标志着日本安全政策正常化加速，将推升东亚地缘风险溢价；对半导体供应链的区域化重组构成催化，并可能引发中国对日本企业的经贸反制，影响相关行业营收预期。",
+      "source_name": "SCMP / Nikkei Asia",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰议会通过宪法修正案，为扩大情报权力铺路",
-      "summary": "芬兰议会周二通过宪法修正案，未来芬兰当局可在没有具体犯罪嫌疑的情况下对住宅进行监视并截获私人信息，改变了现行法律框架。",
-      "impact": "情报权力扩大将提升芬兰应对外部安全威胁的能力，但可能引发隐私与公民权利争议；在北欧安全环境趋紧背景下，该法案有助于强化与北约情报体系的协同。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20262474?origin=rss"
+      "title": "芬兰公共债务预计2031年逼近GDP的100%",
+      "summary": "最新预测显示，芬兰公共债务将在2031年接近国内生产总值的100%，财政可持续性面临严峻挑战。",
+      "impact": "债务比率破百将推升芬兰国债风险溢价，抬高政府融资成本并挤压福利支出空间；在欧元区利率环境仍偏紧的背景下，可能触发评级机构对主权信用展望的负面调整，并加大未来财政整顿的政治难度。",
+      "source_name": "TradingView / Nordic & Finland News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWZKdkgyeGdWSm1UcHRGUFdaLWNBSWVVaFFWNmdSdUg1ME5xQmJEUHdFeHB2NFhQSE5WeGUzemFZT3FJNlM0emJrczRUbktHVHRia3JLal9VbFRqYU92SUJFRzFuY283eXAteWhEUjQ2NEVyeE9vQzJiOVJCY3g1N2NGV0VZUjB3aUptb29NYUM5M2drbzZDN0tVd2d4SFNxdm11M1FSOGJWeWFUaXpzVnRhMWVUaE9pc1J3UHlB?oc=5"
     },
     {
-      "title": "芬兰收入不平等创30年新高，儿童贫困加剧",
-      "summary": "芬兰公共卫生机构THL报告显示，芬兰收入不平等达到30年来最高水平，越来越多儿童生活在低收入家庭。THL将这一趋势与现任政府实施的紧缩措施联系起来。",
-      "impact": "收入差距扩大可能抑制消费增长并加剧社会分化，对芬兰公共财政与福利体系构成压力；若紧缩政策持续，低收入家庭购买力下降将拖累内需型行业。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20262459?origin=rss"
+      "title": "芬兰经济复苏面临数据中心投资潮退去的不确定性",
+      "summary": "报道指出，芬兰的经济复苏正面临数据中心建设浪潮可能放缓所带来的不确定性。",
+      "impact": "数据中心曾是芬兰吸引外资与提振建筑业的重要引擎，若AI算力投资周期见顶或电力瓶颈制约项目落地，将直接拖累芬兰固定资产投资与区域就业，并影响其作为北欧数字枢纽的长期定位。",
+      "source_name": "Bloomberg / Nordic & Finland News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnRCaTNDVzFiTVZzSmJmV1JJREdtbVFlWTlXVEl3dDBfOGdOZjc2U3hNUnB2YVZ0S21xZjFuckVRSmZjRXQ3TEIwNFlHbk9LXzg0MkVtZ1hrVTFBRzduaXo5Zjl5Q2VpVnMweUJWZnRxeHNmM1d2c1A5UDltVk1TeDdsOHdMMkZaelltVGI3dzJUTzhlbzlhUnNQbGgxVXNPUWxKTV9lcElFQWc3c2c?oc=5"
     },
     {
-      "title": "Stubb总统在G20警告AI灾难或在六个月内发生",
-      "summary": "芬兰总统Alexander Stubb在佛罗里达G20峰会上警告，人工智能可能在六个月内引发灾难。他同时向美国媒体表示，乌克兰处于上风，俄罗斯遭受巨大损失。",
-      "impact": "Stubb的警告将AI安全议题提升至北欧国家元首层级，可能推动芬兰与欧盟在AI监管上采取更积极立场；其对俄乌战局的表态有助于强化北欧对乌克兰的支持基调。",
-      "source_name": "Helsinki Times / Yle News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVN4ZU01SmJ2UlNsWlkxS3lmV0kzcHlfS2VXdVdiWEJ4V0JrTFZhaWhUZEVsTWFQTE5rZFV0LXM0SG42TzhxLTFmU0pwcXc0dDJCUW5NY3pqYl92T1NDT2xJVjJhaDR4Yy1LeHluVkRxdWMwMm5VS1VOUkdrSE9zaHNTdFMza0NUdFEtRGFUcm5XdjBQREM4WGZIV1VrS3plcTFfOTBVa0U1RDAxYVlHRDNB?oc=5"
+      "title": "芬兰企业家调查：Riikka Purra被视为下任总理首选",
+      "summary": "一项商业调查显示，芬兰企业家群体最青睐Riikka Purra担任下一任总理。芬兰将在四个多月后举行议会选举。",
+      "impact": "企业界对Purra的偏好反映商界对财政纪律与劳动力市场改革的期待，若选举结果与此一致，可能推动更紧缩的财政政策与亲商监管议程，对芬兰股市与外资信心构成潜在利好，但也可能加剧社会政策分歧。",
+      "source_name": "Yle News",
+      "url": "https://yle.fi/a/74-20262889?origin=rss"
     },
     {
-      "title": "Wolt外卖骑手明年起转为工资税制",
-      "summary": "根据芬兰养老金中心与税务局的新指引，Wolt外卖骑手将从明年起转为工资税制。",
-      "impact": "骑手税务身份转变将增加平台企业的用工成本与合规负担，可能推高外卖服务价格；对零工经济模式而言，此举或成为北欧国家规范平台用工的先行案例。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20262522?origin=rss"
+      "title": "芬兰提前两年完成AI卫星目标识别项目，并拨款900万欧元排雷援乌",
+      "summary": "芬兰提前两年完成了AI卫星目标识别项目。同时，芬兰向排雷非政府组织拨款900万欧元，重点用于乌克兰的排雷行动。",
+      "impact": "AI卫星识别能力提前落地将强化芬兰在北约框架内的情报与监视能力，带动本土防务科技产业链发展；排雷拨款则体现芬兰在对乌援助中的专业化分工，有助于提升其在欧洲安全事务中的话语权。",
+      "source_name": "The Defense Post / Yle News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQakJ5ZmFGZmpSWUVwX01BRmstUDhKY3R3X05ScGNoQkhXNDlhcE0xTEpkUmJ3MHR2WFpfMWxmbXVIWEdvdEo5S1JRSE5sWkJ1Z0ZzYW1Xb0FDMHhTejh5NFA2LXZNZlNxMzQwWlNUNl93Y3NTb3UwYXlKaVA4bWpZSEZBQWM?oc=5"
     }
   ],
   "quick_bites": [
-    "日本央行前官员：日本贸易逆差连续第七个月扩大，进口增长超过出口，日元承压。",
-    "澳大利亚央行出售近一半黄金储备，引发市场对其储备策略调整的关注。",
-    "特斯拉自动驾驶系统获欧盟多数成员国批准，可在欧洲扩大部署。",
-    "特朗普同意在BBC诽谤诉讼中于明年1月19日起接受宣誓问询。",
-    "芬兰警方称AI聊天机器人导致投诉数量创纪录，AI辅助撰写投诉降低了提交门槛。"
+    "欧盟领导人确认Pablo Hernández de Cos出任下一任欧洲央行行长，接替拉加德，货币政策连续性预期增强。",
+    "阿根廷取消2027年初选，被视为对总统Javier Milei的利好，强化其自由市场改革议程的推进预期。",
+    "菲律宾央行在经济持续放缓背景下仍加息25个基点至5.75%，以锚定通胀预期。",
+    "香港就广播广告与AI新规启动一个月公众咨询，拟于2027年中实施，以减轻行业监管负担。",
+    "芬兰拉普兰警局迎来新“警员”——驯鹿Konsta，在罗瓦涅米举行的仪式上公开亮相。"
   ],
   "email_sent": true,
   "market_snapshot": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price_str": "6,893.46",
-      "change_pct": -1.3,
-      "change_str": "-1.30%"
+      "price_str": "6,974.08",
+      "change_pct": 1.17,
+      "change_str": "+1.17%"
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "price_str": "23,106.43",
-      "change_pct": -0.87,
-      "change_str": "-0.87%"
+      "price_str": "23,448.50",
+      "change_pct": 1.48,
+      "change_str": "+1.48%"
     },
     {
       "name": "10Y 美债",
       "symbol": "^TNX",
-      "price_str": "4.84%",
-      "change_pct": -0.41,
-      "change_str": "-0.41%"
+      "price_str": "4.89%",
+      "change_pct": 1.16,
+      "change_str": "+1.16%"
     },
     {
       "name": "EUR/USD",
       "symbol": "EURUSD=X",
-      "price_str": "1.0764",
-      "change_pct": 0.19,
-      "change_str": "+0.19%"
+      "price_str": "1.0704",
+      "change_pct": -0.52,
+      "change_str": "-0.52%"
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price_str": "81.99",
-      "change_pct": -3.29,
-      "change_str": "-3.29%"
+      "price_str": "86.56",
+      "change_pct": 0.44,
+      "change_str": "+0.44%"
     },
     {
       "name": "OMX Helsinki 25",
       "symbol": "^OMXH25",
-      "price_str": "6,030.44",
-      "change_pct": -0.48,
-      "change_str": "-0.48%"
+      "price_str": "6,043.19",
+      "change_pct": 1.05,
+      "change_str": "+1.05%"
     }
   ],
   "source_health": {
     "total": 13,
-    "succeeded": 13,
-    "failed_sources": []
+    "succeeded": 12,
+    "failed_sources": [
+      "Helsinki Times"
+    ]
   },
   "prediction_markets": [
     {
-      "title": "美联储1月利率决议？",
-      "original_title": "Fed Decision in January?",
-      "outcome_summary": "加息25bp 78% · 维持不变 20%",
-      "change_24h_str": "",
-      "change_24h_pct": 0.0,
-      "volume_24h_str": "$1.7M",
-      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      "title": "2028年共和党总统候选人",
+      "original_title": "Republican Presidential Nominee 2028",
+      "outcome_summary": "J.D. 万斯 32% · 马可·鲁比奥 26%",
+      "change_24h_str": "-1.1%",
+      "change_24h_pct": -1.1,
+      "volume_24h_str": "$1.4M",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     },
     {
       "title": "下届法国总统选举",
       "original_title": "Next French Presidential Election",
-      "outcome_summary": "玛丽娜·勒庞 44% · 达维德·利纳尔 36%",
-      "change_24h_str": "+1.4%",
-      "change_24h_pct": 1.4,
-      "volume_24h_str": "$1.3M",
+      "outcome_summary": "玛丽娜·勒庞 46% · 大卫·利斯纳尔 35%",
+      "change_24h_str": "+2.3%",
+      "change_24h_pct": 2.3,
+      "volume_24h_str": "$1.1M",
       "url": "https://polymarket.com/event/next-french-presidential-election"
     },
     {
-      "title": "AI泡沫何时破裂？",
-      "original_title": "AI bubble burst by...?",
-      "outcome_summary": "2027年6月30日 100% · 2026年12月31日 100%",
-      "change_24h_str": "+9.8%",
-      "change_24h_pct": 9.8,
-      "volume_24h_str": "$723K",
-      "url": "https://polymarket.com/event/ai-bubble-burst-by"
+      "title": "美联储一月利率决议",
+      "original_title": "Fed Decision in January?",
+      "outcome_summary": "加息25bp 78% · 维持不变 20%",
+      "change_24h_str": "+2.0%",
+      "change_24h_pct": 2.0,
+      "volume_24h_str": "$789K",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
     },
     {
-      "title": "2028年共和党总统候选人",
-      "original_title": "Republican Presidential Nominee 2028",
-      "outcome_summary": "J.D. 万斯 34% · 马可·鲁比奥 27%",
+      "title": "2028年民主党总统候选人",
+      "original_title": "Democratic Presidential Nominee 2028",
+      "outcome_summary": "乔恩·奥索夫 23% · 加文·纽森 13%",
       "change_24h_str": "",
-      "change_24h_pct": -0.1,
-      "volume_24h_str": "$406K",
-      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+      "change_24h_pct": 0.0,
+      "volume_24h_str": "$651K",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     }
   ]
 }
