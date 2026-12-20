@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今日晨报 · 2026年12月20日 星期日</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --badge-bg: #eff6ff;
+      --badge-text: #1d4ed8;
+      --nav-bg: #f1f5f9;
+      --up: #15803d;
+      --down: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --card-bg: #111827;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --primary: #3b82f6;
+        --badge-bg: #1e293b;
+        --badge-text: #60a5fa;
+        --nav-bg: #1e293b;
+        --up: #4ade80;
+        --down: #f87171;
+      }
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 24px 16px; line-height: 1.6; }
+    .wrapper { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge { font-size: 13px; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.5px; }
+    .nav-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .back-latest { font-size: 12px; color: var(--primary); text-decoration: none; font-weight: 600; }
+    .back-latest:hover { text-decoration: underline; }
+    .archive-nav select { font-size: 12px; padding: 4px 8px; border-radius: 4px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; }
+    .quote-box { background: var(--card-bg); border-left: 4px solid var(--primary); border: 1px solid var(--border); border-left-width: 4px; padding: 14px 18px; border-radius: 6px; font-size: 16px; font-weight: 500; margin: 12px 0 14px; }
+    .market-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; margin: 0 0 16px; }
+    .market-chip { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+    .market-name { font-size: 11px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .market-val { font-size: 14px; font-weight: 700; margin-top: 2px; }
+    .market-chg { font-size: 12px; font-weight: 600; }
+    .chg-up { color: var(--up); }
+    .chg-down { color: var(--down); }
+    .pm-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 0 0 16px; }
+    .pm-header { font-size: 12px; font-weight: 700; color: var(--primary); letter-spacing: 0.4px; margin-bottom: 8px; }
+    .pm-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .pm-row:first-of-type { border-top: none; padding-top: 2px; }
+    .pm-title a { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .pm-title a:hover { color: var(--primary); text-decoration: underline; }
+    .pm-right { display: flex; align-items: center; gap: 8px; font-size: 12px; flex-wrap: wrap; }
+    .pm-odds { font-weight: 700; color: var(--primary); }
+    .pm-vol { color: var(--text-muted); font-size: 11px; }
+    .quick-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .quick-nav a { font-size: 13px; text-decoration: none; background: var(--nav-bg); color: var(--text); padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); transition: background 0.15s; }
+    .quick-nav a:hover { background: var(--badge-bg); color: var(--primary); }
+    .section-title { font-size: 18px; font-weight: 700; margin: 32px 0 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 8px; scroll-margin-top: 20px; }
+    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 18px; margin-bottom: 14px; }
+    .card-title { font-size: 16px; font-weight: 600; margin: 0 0 8px; }
+    .card-desc { font-size: 14px; color: var(--text-muted); margin: 0 0 10px; }
+    .card-impact { font-size: 13px; background: var(--badge-bg); color: var(--badge-text); padding: 8px 12px; border-radius: 4px; margin-bottom: 10px; }
+    .card-meta a { font-size: 12px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-meta a:hover { text-decoration: underline; }
+    .quick-bites-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; }
+    .quick-bites-box ul { margin: 0; padding-left: 20px; }
+    .quick-bites-box li { margin-bottom: 8px; font-size: 14px; color: var(--text-muted); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 13px; color: var(--text-muted); }
+    .archive-list { margin-top: 10px; font-size: 12px; }
+    .archive-list a { color: var(--primary); text-decoration: none; margin: 0 4px; }
+    .health-line { margin-top: 8px; font-size: 11px; color: var(--text-muted); opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="top-meta">
+        <div class="badge">早报仪表盘 · 2026年12月20日 星期日</div>
+        <div class="nav-controls">
+          
+          <a class="back-latest" href="../index.html">← 返回最新一期</a>
+          
+          
+          <div class="archive-nav">
+            <label for="archive-select" style="font-size: 12px; color: var(--text-muted);">往期归档：</label>
+            <select id="archive-select" onchange="if(this.value) window.location.href=this.value;">
+              <option value="">选择历史日期...</option>
+              
+              <option value="../archive/2026-12-20.html">2026-12-20</option>
+              
+              <option value="../archive/2026-12-19.html">2026-12-19</option>
+              
+              <option value="../archive/2026-12-18.html">2026-12-18</option>
+              
+              <option value="../archive/2026-12-17.html">2026-12-17</option>
+              
+              <option value="../archive/2026-12-16.html">2026-12-16</option>
+              
+              <option value="../archive/2026-12-15.html">2026-12-15</option>
+              
+              <option value="../archive/2026-12-13.html">2026-12-13</option>
+              
+              <option value="../archive/2026-12-12.html">2026-12-12</option>
+              
+              <option value="../archive/2026-12-10.html">2026-12-10</option>
+              
+              <option value="../archive/2026-12-09.html">2026-12-09</option>
+              
+              <option value="../archive/2026-12-08.html">2026-12-08</option>
+              
+              <option value="../archive/2026-12-07.html">2026-12-07</option>
+              
+              <option value="../archive/2026-12-06.html">2026-12-06</option>
+              
+              <option value="../archive/2026-12-05.html">2026-12-05</option>
+              
+              <option value="../archive/2026-12-04.html">2026-12-04</option>
+              
+              <option value="../archive/2026-12-03.html">2026-12-03</option>
+              
+              <option value="../archive/2026-12-02.html">2026-12-02</option>
+              
+              <option value="../archive/2026-11-30.html">2026-11-30</option>
+              
+            </select>
+          </div>
+          
+        </div>
+      </div>
+      <div class="quote-box">“利率预期反复令欧元与加密资产承压，AI债务与欧洲税基风险成为新焦点，地缘与网络攻击事件密集。”</div>
+      
+      <div class="market-strip">
+        
+        <div class="market-chip">
+          <div class="market-name">S&amp;P 500</div>
+          <div class="market-val">7,301.33</div>
+          <div class="market-chg chg-up">+1.46%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">Nasdaq</div>
+          <div class="market-val">24,888.18</div>
+          <div class="market-chg chg-up">+1.92%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">10Y 美债</div>
+          <div class="market-val">4.98%</div>
+          <div class="market-chg chg-up">+0.16%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">EUR/USD</div>
+          <div class="market-val">1.0669</div>
+          <div class="market-chg chg-down">-0.57%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">Brent 原油</div>
+          <div class="market-val">87.80</div>
+          <div class="market-chg chg-down">-2.07%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">OMX Helsinki 25</div>
+          <div class="market-val">6,119.99</div>
+          <div class="market-chg chg-up">+0.98%</div>
+        </div>
+        
+      </div>
+      
+      
+      <div class="pm-box">
+        <div class="pm-header">🔮 预测市场风向 · Polymarket 24h 热门盘口</div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/which-ai-companies-default-before-2028" target="_blank" rel="noopener">哪些AI公司会在2028年前违约？ ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">Nscale 28% · Applied Digital 22%</span>
+            
+            <span class="chg-up">+4.0%</span>
+            
+            
+            <span class="pm-vol">成交 $636K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/presidential-election-winner-2028" target="_blank" rel="noopener">2028年总统大选获胜者 ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">乔恩·奥索夫 16% · 马可·卢比奥 9%</span>
+            
+            <span class="chg-up">+1.4%</span>
+            
+            
+            <span class="pm-vol">成交 $602K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/will-the-us-invade-iran-before-2027" target="_blank" rel="noopener">美国会在2027年前入侵伊朗吗？ ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">是 1%</span>
+            
+            
+            <span class="pm-vol">成交 $478K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/who-will-leave-trump-administration-before-2027" target="_blank" rel="noopener">谁会在2027年前离开特朗普政府？ ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">皮特·赫格塞斯 5%</span>
+            
+            <span class="chg-down">-0.6%</span>
+            
+            
+            <span class="pm-vol">成交 $408K</span>
+            
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="quick-nav">
+        <a href="#macro_markets">📊 欧美财经</a>
+        <a href="#global_affairs">🌍 国际焦点</a>
+        <a href="#finland_nordic">🇫🇮 芬兰与北欧</a>
+        <a href="#quick_bites">⚡ 一句话快讯</a>
+      </div>
+    </header>
+
+    
+    <div id="macro_markets" class="section-title">📊 欧美财经与宏观商业</div>
+    
+    <div class="card">
+      <div class="card-title">华尔街中国股票押注遭遇20%市场抛售而失算</div>
+      <div class="card-desc">彭博报道，在中国股票市场出现20%回撤后，华尔街此前对中国股票的押注落空。报道未披露具体指数或仓位细节。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>这可能促使全球基金重新评估中国风险资产的仓位与流动性溢价，并影响新兴市场资金流、离岸人民币及港股风险偏好；后续关注外资是否从此前多头交易中撤出。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5" target="_blank" rel="noopener">来源: Bloomberg Markets ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">欧元承压：市场预期欧洲央行加息幅度有限</div>
+      <div class="card-desc">《华尔街日报》报道，由于市场预期欧洲央行未来利率上调空间有限，欧元走势挣扎。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>若欧洲央行紧缩预期弱于美国，欧美利差可能继续压制欧元，并影响欧洲国债收益率、进口通胀与出口企业盈利；关注欧洲央行政策指引。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLU50MXZxbFN0cEZkazJOcF9CXzNuQ083bVF0c0lFXy1JRkRKcU5TdGc2X2U5V19EeFZETzFaZU0yOFZQY3U5QmRFWDVFTk5Zdmh4V3JvOXRZd2hlZk9sUkxhMGYwQmZpWXB4M0FfdDNJZkFhWEROQ09ySkVlSkdxdHIxU180WTY0ZzBiZVZHckFoMXJUaWpjZzdxQlFYb1pxOWZjb1U2ZGEtZllfUU9hN3lPcnlfcGdk?oc=5" target="_blank" rel="noopener">来源: Wall Street Journal ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">加密货币下挫，美国加息押注打击风险情绪</div>
+      <div class="card-desc">《华尔街日报》报道，美国利率上行押注升温打击市场情绪，加密货币大幅走低。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>加密资产对贴现率和流动性预期敏感，跌势可能传导至加密相关股票、ETF资金流及高贝塔科技资产；关注美国利率路径与监管消息。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5" target="_blank" rel="noopener">来源: Wall Street Journal ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">欧洲被警告：AI革命可能威胁税收收入</div>
+      <div class="card-desc">《金融时报》报道，欧洲被警告人工智能革命可能对税收收入构成威胁。报道未展开具体税种或成员国细节。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>AI带来的利润归属与税基跨境转移，可能迫使欧盟成员国重新审视数字税与企业税规则，压缩财政空间，尤其影响高税负、高福利的北欧模式；后续关注欧盟税收协调。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpTREN1ZFlJSjhjS0sxT0U0UHBtSEo0ZmdVMl9pb2liTWJYV1haMFBOVTQwbUVqd2pwcjFvRVY2Z2l0bkJyV3ZPVU5kUXNad2RpcWwyNXV2QlVkck1WTUtHS1BtQmlQWmVkaTNFNEZtVXg4VmstYldSS0hmcjR6aVpYTXQ?oc=5" target="_blank" rel="noopener">来源: Financial Times ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">AI债务洪流中，对冲基金在信用市场影响力上升</div>
+      <div class="card-desc">彭博《信用周刊》报道，在AI相关债务供给大增的背景下，对冲基金在信用市场获得更大话语权。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>AI资本开支转向债务融资可能推升杠杆与再融资需求，对冲基金主导定价或放大信用利差波动；关注私募信贷、科技债与数据中心融资风险。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5" target="_blank" rel="noopener">来源: Bloomberg Markets ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="global_affairs" class="section-title">🌍 国际焦点与大事</div>
+    
+    <div class="card">
+      <div class="card-title">印度煤矿爆炸救援进入最后阶段，家属被要求做好最坏准备</div>
+      <div class="card-desc">印度当局周日敦促西孟加拉邦煤矿爆炸失踪矿工家属做好最坏准备，陆军潜水员加入最后搜救。事故已造成50人死亡，救援人员仍在搜寻约8名失踪者，矿主Eastern Coalfields称已找到35具遗体。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>事故可能加剧印度东部煤炭供应与安全监管压力，并影响地方政治、劳工赔偿与能源企业合规成本；关注煤矿复产和调查结论。</div>
+      <div class="card-meta"><a href="https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push" target="_blank" rel="noopener">来源: South China Morning Post ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">以色列抗议转暴力，Eisenkot称政府“不会投降”</div>
+      <div class="card-desc">BBC报道，数千人响应前总理本雅明·内塔尼亚胡的号召在特拉维夫街头示威，抗议演变为暴力；Eisenkot表示政府不会投降。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>政局动荡可能影响以色列战时决策、预算与投资风险溢价，并波及谢克尔和以债；关注联盟稳定性及安全政策走向。</div>
+      <div class="card-meta"><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">来源: BBC News ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">孟加拉国抗议致8人死亡后部署数千安全人员</div>
+      <div class="card-desc">France 24报道，涉及被罢黜总理谢赫·哈西娜支持者的冲突造成8人死亡后，孟加拉国周日部署数千安全人员；哈西娜可能从流亡中返回。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>政治不确定性可能冲击孟加拉成衣出口、外资信心与汇率稳定，并影响南亚地缘平衡；关注选举安排与街头局势。</div>
+      <div class="card-meta"><a href="https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths" target="_blank" rel="noopener">来源: France 24 ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">塞尔维亚工厂爆炸致16死，寻求国际协助调查</div>
+      <div class="card-desc">BBC报道，塞尔维亚表示不排除这起造成16人死亡的工厂爆炸的任何原因，并寻求国际帮助调查；有报道称美国官员将矛头指向俄罗斯间谍。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>若调查指向外部破坏，可能加剧巴尔干与俄罗斯紧张，并影响欧洲工业安全、能源基础设施防护与投资风险；关注调查结论。</div>
+      <div class="card-meta"><a href="https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">来源: BBC News ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">LG转向“物理AI”，应对中国家电竞争对手崛起</div>
+      <div class="card-desc">日经亚洲报道，LG集团正把人工智能作为下一阶段增长支点，因中国竞争对手正逼近其家电主导地位。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>韩国财阀向机器人、智能家居与物理AI转型，可能重塑全球家电竞争和供应链；关注LG资本开支、AI合作及家电份额变化。</div>
+      <div class="card-meta"><a href="https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances" target="_blank" rel="noopener">来源: Nikkei Asia ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="finland_nordic" class="section-title">🇫🇮 芬兰与北欧观察</div>
+    
+    <div class="card">
+      <div class="card-title">芬兰演练公民在数日断电下生存</div>
+      <div class="card-desc">Fox News报道，芬兰正在训练公民如何在停电持续数日的情况下维持生存。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>这反映北欧国家对冬季电力韧性与民防储备的重视，可能带动应急电源、储能和家庭备灾产业需求；关注芬兰电网与备用能力。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0ZWbHF5WXJJaGVpYWN1by1tQkc1cmRlcUVoU0RXaFAwZ09VQXVuZmJzYzkxMmRZS1o4ZXg3MjJsV2xaZDc4ekp4enF4ZGJTQ0RYWWtncndKVlNsTm9KWng1ZFpwOUN6N1oxcUQyTmRHRkNyRmNpb0stNGk5YUZXS0N1VFZWT2R4MnVENGYxVUFCdEFBT1BTcW930gGfAUFVX3lxTE1kU2s4dWg0dmE3ZEZ6cjljbDVmZF9VejJKdnoxNzI4SU1VRzhZVXpDeHpzbjN3akFweFYxaDhsNmlJUGVzRklCSjRqT1hqbld4MW5LM0gzRGlidUNqTS1sLWFMYTRBS0VoQXRVTl9DSzkxVmg4aVJ6LV9yd2JRck5pbDhWU0x0R0FQS2g0Nm5NM2ZiR0tSQjA2Zk5pSkNkNA?oc=5" target="_blank" rel="noopener">来源: Fox News ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">挪威通过北欧协议快速获得Heidrun侦察无人机</div>
+      <div class="card-desc">The Defense Post报道，挪威通过一项北欧防务协议，在不到三个月内获得Heidrun侦察无人机。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>北欧联合防务采购提速，可能增强挪威在波罗的海与北极方向的监视能力，并利好北欧无人机与防务供应链；关注后续订单。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxORl8zSEZFQXd4MEFHc096YkpYdnphcW9TU0NvbTF2dGhESGlVdm5FS1JDZHl5cl9rbzZ6Z0g2SjNQREg5Z1UtTzdFTGQxemFaRzJqTFZzYXU1SGZmUjlRMF9xZ21TWVBDQnFjakUzR0NXQXZNUzlQWS1zX29qN0M2MFVfeGRBVk1IME9KalpIOE9lWWYzWkcxRHVTWFpsVlVqaGxGWmE2aVByMXB0RlE?oc=5" target="_blank" rel="noopener">来源: The Defense Post ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">法航迈阿密航班因货舱警报备降冰岛</div>
+      <div class="card-desc">Euronews报道，法国航空一架飞往迈阿密的航班因货舱警报改道冰岛备降。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>事件可能造成跨大西洋航班延误，并凸显冰岛作为北大西洋备降枢纽的作用；关注航空安全调查与航线运营影响。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNbU5QeGp2N2twSVlzRktXU1IzcUZRZDNESkd6Y3RyVkJlUllRdDZrRlBFX1VGUzVURDZSUERiQTFuUEdBVGx2QVVHQXV4WXphSEdiYWluQVE5S0tlWUlLMVozTnNsYWpBUTltckNfLUxBMHBUU21la0FBZ2laS2VUR2l4N055R2RjZzYwN3JqZ2F6NFd1VHFOMkNsYUJzMDdNV2NoT0J6LWFvV2lBQTJWTV80M2NYalU?oc=5" target="_blank" rel="noopener">来源: Euronews ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="quick_bites" class="section-title">⚡ 一句话快讯</div>
+    <div class="quick-bites-box">
+      <ul>
+        
+        <li>CNBC报道，美军士兵Gannon Ken Van Dyke在Polymarket围绕马杜罗突袭的投注案中被裁定电汇欺诈罪成立，另有四项相关指控不成立。〔A5〕</li>
+        
+        <li>彭博报道，香港IPO热潮降温，目前约有600宗交易在排队等候。〔A16〕</li>
+        
+        <li>《金融时报》报道，主权财富基金正评估英国房地产投资，以应对即将实施的新税。〔A15〕</li>
+        
+        <li>日经亚洲指出，日本国会本届会期闭幕，首相Sanae Takaichi在会期内确保法案通过；本周市场关注日本央行行长讲话与泰国利率决定。〔A27〕</li>
+        
+        <li>BBC报道，澳大利亚内政部成为最新一波网络攻击的受影响机构，近期该国已有多个组织遭攻击。〔A40〕</li>
+        
+      </ul>
+    </div>
+    
+
+    <footer>
+      <div>个人早报平台 · 每天自动更新</div>
+      
+      <div class="archive-list">
+        历史归档：
+        
+        <a href="../archive/2026-12-20.html">[2026-12-20]</a>
+        
+        <a href="../archive/2026-12-19.html">[2026-12-19]</a>
+        
+        <a href="../archive/2026-12-18.html">[2026-12-18]</a>
+        
+        <a href="../archive/2026-12-17.html">[2026-12-17]</a>
+        
+        <a href="../archive/2026-12-16.html">[2026-12-16]</a>
+        
+        <a href="../archive/2026-12-15.html">[2026-12-15]</a>
+        
+        <a href="../archive/2026-12-13.html">[2026-12-13]</a>
+        
+      </div>
+      
+      
+      <div class="health-line">
+        信源健康：13/13 正常
+      </div>
+      
+    </footer>
+  </div>
+</body>
+</html>
