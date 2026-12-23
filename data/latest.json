@@ -1,160 +1,160 @@
 {
-  "date_str": "2026年12月22日 星期二",
-  "headline_quote": "美国AI芯片出口新规重创亚洲科技股，欧元创十余年最大年跌幅，芬兰青年失业与福利系统故障增添北欧节前阴霾。",
+  "date_str": "2026年12月23日 星期三",
+  "headline_quote": "AI芯片规则反复与伊朗战争能源冲击叠加，年末市场在通胀数据前屏息；俄乌圣诞停火前夜炮火未歇，芬兰战机击落疑似侵犯领空无人机。",
   "macro_markets": [
     {
-      "title": "美国国会通过AI芯片出口限制法案，亚洲科技股承压、美股涨势中断",
-      "summary": "美国众议院继参议院后通过《Match Act》等对华先进AI芯片出口限制法案，英伟达、ASML等半导体股在盘前交易中下挫，亚洲科技股周二普遍走低。北京与欧盟委员会均提出批评，中国商务部警告若美方推进将采取反制措施。",
-      "impact": "新规直接收紧对华AI算力供应链，短期压制半导体板块估值并打断美股四连涨；若中国反制落地，可能波及稀土、成熟制程设备等贸易环节，并考验1月10日前的中美贸易休战窗口。",
-      "source_name": "Bloomberg / BBC / Nikkei Asia / MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5"
+      "title": "特朗普对芯片限制表怀疑，美股期货在通胀报告前企稳",
+      "summary": "亚洲股市涨跌互现，此前特朗普对进一步收紧芯片出口限制公开表达怀疑，令市场对政策路径的预期出现摇摆。美国股指期货在关键通胀数据公布前走势平稳，投资者等待数据为利率路径提供指引。",
+      "impact": "芯片出口规则的反复直接影响半导体板块估值与亚洲供应链情绪；若通胀数据超预期，美债收益率上行将压制成长股，并进一步支撑美元，对欧元与北欧出口型企业构成汇率压力。",
+      "source_name": "Wall Street Journal / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5"
     },
     {
-      "title": "欧元势创十余年来最大年度跌幅",
-      "summary": "受美欧货币政策分化与强势美元延续影响，欧元正走向十多年来最大年度跌幅。与此同时，美元走强持续侵蚀欧洲企业海外利润。",
-      "impact": "欧元贬值虽利好欧洲出口商价格竞争力，但推升进口通胀并压缩以美元计价的大宗商品购买力；若跌势延续，欧洲央行在增长疲弱与通胀反复之间的政策权衡将更趋复杂。",
-      "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5"
+      "title": "美股因AI与战争担忧回落，四日连涨中断",
+      "summary": "美国股市在AI估值担忧与伊朗战争风险重新升温的背景下走低，标普500四日连涨势头被打破。市场内部表现分化，约309只成分股走势与指数背离，显示抛售集中于大型科技与芯片股。",
+      "impact": "指数层面的回调掩盖了内部广度分化，若资本开支放缓预期兑现（FT已警示capex减速），盈利下修风险将从芯片向设备、云服务传导；避险需求同时利多美债与黄金，并压制高贝塔的北欧科技股。",
+      "source_name": "Wall Street Journal / MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5"
     },
     {
-      "title": "中国ETF规模创纪录，国家队加码托底",
-      "summary": "在“国家队”资金加大支持力度的推动下，中国ETF规模升至历史新高。与此同时，FT报道中国正完善人民币跨境使用的基础设施。",
-      "impact": "被动资金持续流入有助于稳定A股与港股流动性、缓冲科技股抛压；人民币清算与结算管道扩容则在中长期降低跨境交易对美元的依赖，对离岸人民币汇率形成结构性支撑。",
-      "source_name": "Bloomberg / Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXVEQmV3em9PcDdXM0ZKSUF1QXRZbzh3TDBEY1pGd25oWW53MUdkajhRRFZaSzlsWGI5N0wxY2o5MW5HNlc5cGNPcXNhV3g2dFBwSE5oRVg0RnVKRE9uNGl2LTVmNGxqRVEzTWhSNXlfN0lHTnRoQmpsVmdVZWlFekMtWUNrdzVqZ3p5LVd3SWRhOFg3Y3oxcU9mVk1KTmFnWExSM3huTkt6Rm9Ob1djUTFsY2Y?oc=5"
+      "title": "IEA警告伊朗战争能源供给冲击将投下“漫长阴影”",
+      "summary": "国际能源署警告，伊朗战争引发的能源供给冲击将对全球市场投下“黑暗而漫长”的阴影。与此同时，油轮袭击事件增多令供应风险上升，油价维持涨势。",
+      "impact": "能源价格高企将推升欧美通胀黏性，制约欧洲央行与美联储降息空间；对能源进口依赖度高的芬兰与北欧制造业构成成本冲击，同时利好能源板块与油运股，并加剧经常账户压力。",
+      "source_name": "Financial Times / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5"
     },
     {
-      "title": "华尔街对2027年美股分歧加大：摩根士丹利看多，芯片抛售施压年末行情",
-      "summary": "摩根士丹利Wilson称标普500 robust rally路径清晰，Fundstrat的Tom Lee则基于12月反弹的罕见形态认为2027年中标普500可上看8,500点；但芯片股抛售令年末反弹暂歇，巴克莱调查显示73%投资者认为AI资本开支将在2028年前见顶。",
-      "impact": "AI资本开支见顶预期与芯片出口管制形成双重压制，资金可能从半导体向价值股与印度等“反AI交易”市场轮动；若年末流动性收缩，标普500短期波动率将抬升。",
-      "source_name": "Bloomberg / MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5"
+      "title": "美国消费者信心回落，逆转大选后涨幅",
+      "summary": "美国消费者信心指数出现下降，抹去了大选后的全部涨幅。房地产市场同步恶化，KB Home销售下滑，住房市场被形容为“残酷”。",
+      "impact": "信心与住房同步走弱指向消费动能衰减，将压低零售与家居建材需求，并强化市场对美联储提前宽松的押注；若降息预期升温，短端美债收益率下行、美元走软，利好新兴市场与北欧利率敏感型资产。",
+      "source_name": "Bloomberg / Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnliQVozVmFzVkFTTXlqOWFDeHNiejcwZzdBbmx0NUxWSXg2T3Y3VkhLcmFDVk1iQ3E3R3Q3M04wLUhPQWhnZEdISXZVZWpWR0pBdXpKZGJ5cDZuWTFKZGhFOUFqaGlaSHg3MW9BLTFkWEJnT05Zejc0R1hIRlU5QnlleVFRT2h6Zl9SR3E4ak41VWVwYU96WGM0dWVDSDcxRkczMlY3SVR3UE53WGc?oc=5"
     },
     {
-      "title": "中国汽车进口配额启动之际仍加速涌入欧洲",
-      "summary": "尽管欧盟进口上限措施开始生效，中国汽车在欧洲销量仍持续激增。",
-      "impact": "配额制未能立即遏制中国车企份额扩张，欧洲本土整车厂面临更大价格竞争压力；若贸易摩擦升级，可能波及中欧汽车零部件与电池供应链，并影响欧洲汽车业本就脆弱的竞争力。",
-      "source_name": "Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeVBJZ3JWb3FMLXJ6NF9Hb09KS1lzQVJCQ18tWXZ3VmdsRThLYVl3SUpLSXZTZ3NuS2JWeHlhWVlKalBydVY5RVNJWFpfMHhoVW4yZTRocGkxZ2MtSEpWc1ROdDF2Y3BoeC1wT1RPY2xISU1DU3VVSDAtWGJMVHFUQXFvWW15WnRfSkJFeXhrcUhqVXR3NHNDU0pOX3JnanRQVWc?oc=5"
+      "title": "比特币较峰值暴跌65%后空头仍看跌",
+      "summary": "比特币较历史峰值已下跌65%，但空头认为痛苦尚未结束，进一步下行空间仍存。加密市场情绪持续低迷，与风险资产的年末谨慎氛围相互强化。",
+      "impact": "加密资产深度回撤反映投机性流动性收缩，若持续将拖累交易所与矿企相关股票，并削弱散户风险偏好；对传统市场的传导主要通过财富效应与风险情绪渠道，而非系统性信用渠道。",
+      "source_name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVRNnJualZ2c0N5NG9MNm1xRmxtLWNWWFhFVEVZcW9TOGdveHpUWjhweUMwYXkxaHpoM3FXejlmU2dMTHdnLUtjZnNkUlpfUG1yRzlxQkhnVTU3cDNQc2Y2R28xZm5yTXRVSm5GTFF3TWR2SWFGcUV1d3FvZjJ6UngxU013TWwwWWlqSldDZ0VydVQzRml6VW93TVZObE5oNHltWjZXZnd3T2FIbDhRUg?oc=5"
     }
   ],
   "global_affairs": [
     {
-      "title": "美国AI芯片出口法案引发中美外交摩擦，北京指美方“签证武器化”",
-      "summary": "美国国会通过AI芯片出口限制法案后，中国外交部发言人郭嘉昆周二批评美方以国家安全为由“无端指责中国和中国共产党”，并指责美国在拉美和加勒比地区将签证“武器化”、施压九名被撤销签证人士。中国商务部警告将采取“坚决措施”。",
-      "impact": "科技管制与签证制裁叠加，令中美在1月10日贸易休战节点前的互信进一步削弱；拉美国家在中美之间的选边压力上升，可能影响地区基建与数字网络合作格局。",
-      "source_name": "South China Morning Post / BBC / France 24",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379011/china-accuses-us-intimidation-tactics-latin-american-caribbean-visa-row"
+      "title": "俄乌圣诞停火前夜俄军大规模空袭，至少10人死亡",
+      "summary": "在首个协商圣诞停火生效前数小时，俄罗斯对乌克兰发动多波导弹与无人机袭击，扎波罗热一名母亲及其两个女儿遇难，基辅持续遭袭导致数千户断电。乌克兰方面称已使用首枚国产弹道导弹打击俄军事目标。",
+      "impact": "停火能否维持将决定欧洲天然气价格与避险资产走向；若停火破裂，能源供给风险溢价回升，欧洲国防开支预期进一步抬升，对北欧防务与能源安全相关产业形成持续催化。",
+      "source_name": "BBC News / France 24",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "日本将于2027年2月发射首颗太空态势感知卫星，监视中俄“杀手卫星”",
-      "summary": "日本防卫省周二宣布，将于2027年2月发射首颗太空域感知卫星，以加强对中国和俄罗斯“杀手卫星”的监视能力。",
-      "impact": "日本太空监视能力前移将强化美日同盟在轨态势感知与预警链条，可能刺激地区太空军备竞赛；对防务电子、卫星制造与发射服务产业链构成中期需求支撑。",
-      "source_name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites"
+      "title": "特朗普会晤以色列新总理艾森科特，称暂无进一步对伊军事行动计划",
+      "summary": "以色列新总理艾森科特在佛罗里达海湖庄园与特朗普举行首次双边峰会，称特朗普是“以色列最好的朋友”。特朗普在会后表示目前没有进一步对伊朗采取军事行动的计划。双方议程首重伊朗战争，该冲突已引发全球能源危机。",
+      "impact": "美以关系修复与对伊克制信号短期缓解能源风险溢价，但战争未推翻伊朗政权，地缘不确定性仍高；美国中期选举共和党失利后，特朗普外交空间收窄，中东政策摇摆将放大油价波动。",
+      "source_name": "BBC News / France 24",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "以色列新总理艾森科特首晤特朗普，伊朗议题居首",
-      "summary": "以色列新任总理艾森科特飞往佛罗里达首次会见特朗普，此访将为其与美国总统的关系定调，伊朗问题高居议程。",
-      "impact": "以美首脑互动将直接影响对伊朗制裁与军事威慑的力度，进而扰动中东原油风险溢价；若美以协调收紧，油价的地缘溢价可能重新抬头。",
-      "source_name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      "title": "中国对日本企业非法出口关键矿产开出巨额罚单",
+      "summary": "北京对两家在华日本关联企业处以逾5.18亿元人民币（约7728万美元）罚款，指其未经许可大量出口受管制的镓，规避中国出口管制措施。此举正值地缘紧张加剧、中国将战略资源作为贸易筹码之际。",
+      "impact": "关键矿产出口管制武器化将推升全球半导体与新能源供应链成本，日本相关企业面临原料断供风险；对依赖镓、锗的欧洲与北欧电子、光伏产业构成成本与交付压力，并加速西方寻求替代供应。",
+      "source_name": "South China Morning Post / Nikkei Asia",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports"
     },
     {
-      "title": "亚美尼亚拟就加入欧盟与放弃纳卡主张举行公投",
-      "summary": "亚美尼亚总理帕希尼扬计划明年就“加入欧盟还是留在俄罗斯经济轨道”以及新宪法（放弃对纳戈尔诺-卡拉巴赫的领土主张）举行两次公投。",
-      "impact": "公投若推进，将加速亚美尼亚脱离集安组织与欧亚经济联盟、转向欧盟，改变南高加索力量平衡；俄罗斯可能以能源价格与安全保证施压，地区运输走廊与天然气过境风险上升。",
-      "source_name": "France 24",
-      "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
+      "title": "阿里巴巴AI模型助力帕金森疗法获FDA临床试验许可",
+      "summary": "由西湖大学与阿里巴巴达摩院联合开发的实验性帕金森疗法ALC01，基于虚拟干细胞AI模型“启元”开发，已获美国FDA批准开展首次人体临床试验。",
+      "impact": "AI驱动的虚拟细胞模型进入临床验证阶段，若成功将重塑药物研发效率与成本结构，利好AI医疗赛道；对全球CRO与生物科技估值形成示范效应，并强化中国AI应用出海的叙事。",
+      "source_name": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials"
     },
     {
-      "title": "美国联邦贸易委员会起诉Roblox及其CEO，指其儿童安全承诺“空头支票”",
-      "summary": "美国联邦贸易委员会起诉游戏平台Roblox及其首席执行官，指控其将营收置于儿童安全之上，作出“空洞承诺”。",
-      "impact": "诉讼可能推动平台经济在未成年人保护上的合规成本上升，并引发对游戏与社交平台广告模式的监管收紧；Roblox估值与用户增长预期面临压力。",
-      "source_name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+      "title": "2027年美国法院将迎AI版权“合理使用”关键裁决",
+      "summary": "美国法院预计在2027年就AI训练使用版权材料的“合理使用”问题作出迄今最具影响力的裁决，特朗普政府正公开支持AI企业应对作者与新闻机构的数十亿美元诉讼。",
+      "impact": "裁决结果将决定AI公司的训练数据成本与法律责任边界，进而影响科技巨头资本开支与内容产业收入分配；若偏向版权方，AI模型开发成本上升，利空大型平台并重塑媒体与出版类资产估值。",
+      "source_name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰失业率趋稳，但25岁以下青年失业人数同比仍升6%",
-      "summary": "芬兰失业率整体趋于稳定，但11月25岁以下求职者人数较去年同期增加6%，青年就业形势继续恶化。",
-      "impact": "青年失业上升将加大财政与社会保障支出压力，并削弱消费复苏动能；对芬兰央行而言，劳动力市场闲置可能强化未来降息预期，利空欧元。",
-      "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20263709?origin=rss"
+      "title": "芬兰空军击落疑似侵犯领空无人机",
+      "summary": "芬兰当局追踪一架疑似侵犯芬兰领空的无人机，随后由“大黄蜂”战斗机在尽可能降低对平民危险的区域将其拦截击落。事件发生之际，欧洲对无人机侵入的警惕持续上升。",
+      "impact": "领空事件强化芬兰与北约的防空警戒需求，利多北欧防务采购与监视系统产业；若类似事件频发，将推升波罗的海地区地缘风险溢价，并可能影响芬兰与俄罗斯边境的贸易与物流信心。",
+      "source_name": "Yle News / Reuters",
+      "url": "https://yle.fi/a/74-20263893?origin=rss"
     },
     {
-      "title": "Kela系统故障致约2500人节前未能领到福利金",
-      "summary": "芬兰社会保险机构Kela出现系统中断，主要影响需提前申报失业状态以便12月23日到账的人群，约2500人圣诞节前未能收到福利支付。",
-      "impact": "节前支付中断直接冲击低收入家庭短期消费，并暴露公共福利IT系统韧性不足；若故障反复，可能推动政府追加数字化预算，影响财政支出结构。",
+      "title": "芬兰11月房价同比下跌2.8%，赫尔辛基相对抗跌",
+      "summary": "芬兰11月住房价格同比下跌2.8%，但赫尔辛基情况相对较好。房价下行与消费者信心疲弱相互印证。",
+      "impact": "房价下跌压制家庭财富效应与抵押贷款需求，利空北欧银行信贷增长与房地产相关建筑板块；若欧洲央行降息预期升温，按揭利率下行或边际缓解芬兰房市压力，但复苏时点可能推迟至2027年下半年。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20263695?origin=rss"
+      "url": "https://yle.fi/a/74-20263819?origin=rss"
     },
     {
-      "title": "民调：61%芬兰人认为总理奥尔波表现不佳",
-      "summary": "HS民调显示，61%受访者认为总理奥尔波执政表现差，仅4%认为其政府表现非常好。",
-      "impact": "低支持率削弱政府推进劳动力市场与财政整顿改革的政治资本，增加政策不确定性；若执政联盟内部压力上升，可能影响芬兰在欧盟财政规则下的预算路径。",
+      "title": "赫尔辛基圣诞市场创纪录吸引70万游客",
+      "summary": "赫尔辛基圣诞市场今年吸引创纪录的70万游客，人气持续增长，但首都地区规模较小的圣诞市场则面临客流不足的困境。",
+      "impact": "节庆消费集中化反映芬兰内需的分化格局，利好市中心零售、餐饮与旅游服务业，但对小型商户形成挤压；游客量创纪录亦支撑服务业出口收入，部分对冲商品出口疲弱。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20263649?origin=rss"
+      "url": "https://yle.fi/a/74-20263829?origin=rss"
     },
     {
-      "title": "Polar Data Centers宣布在芬兰新建AI就绪数据中心",
-      "summary": "Polar Data Centers宣布将在芬兰开发新的AI就绪数据中心项目。",
-      "impact": "北欧低温气候与廉价电力吸引AI算力投资，利好芬兰建筑、电力与区域就业；但数据中心用电激增可能推高局部电价，并考验电网接入与绿色电力供应。",
-      "source_name": "Nordic & Finland News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzVJdllYTnk1SlBoZW5LcG1xOW5HcVBvcXFHN3ZvNy10ODZmNU12VmxSWmUzRXJ6eUl6ZkhXbkttZElDVUlhTk05WkJMa3pRbWJuV0xaNWM0TDQ1dkVFQ1daWUp2dkRoZmg1OE5yaGl0NEVqeUZFNEFDZkFGbkx0VDAtWHE3RGtldWlqZl9JcXdnYWpWWVM4bXkxOFcwUk56NEE0ZzRhUDVmRUF4YVJhMTdDM3NaLTJSa3hVb1R6RXFMdmFJYl9WTWVUTEV6ZkxM?oc=5"
+      "title": "奥卢连环持刀袭击案警方认定具种族主义动机",
+      "summary": "警方表示，奥卢连环持刀袭击案嫌疑人具有种族主义动机。一名25岁男子涉嫌在2025年5月至2026年6月间针对外国公民实施五起谋杀未遂。",
+      "impact": "事件将加剧芬兰社会融合与治安政策辩论，可能推动更严格的治安与移民管理措施；对劳动力短缺严重的北欧服务业而言，社会紧张可能影响外籍劳工流入与雇主招聘意愿。",
+      "source_name": "Yle News",
+      "url": "https://yle.fi/a/74-20263828?origin=rss"
     }
   ],
   "quick_bites": [
-    "芬兰去年道路交通事故死亡170人，行人与骑行者死亡人数亦上升（Yle）。",
-    "英国经济增长不及预期，增长前景走弱（Euronews Business）。",
-    "欧洲生活成本仍是首要挑战，各国担忧程度分化（Euronews Business）。",
-    "德国经济“有些脱训”但无需重组，Reiche表态（Euronews Business）。",
-    "欧洲汽车市场增长，但行业深陷竞争力危机（Euronews Business）。"
+    "日本瑞穗金融集团拟设立规模186亿美元的杠杆收购基金，为日本最大同类基金之一（Nikkei Asia，A25）。",
+    "丰田与日产就发动机供应及资本合作展开谈判（Nikkei Asia，A33）。",
+    "挪威将于2027年测试浮动数据中心，探索北欧AI算力与海洋工程结合路径（Euronews Business，A52）。",
+    "西班牙“胖子”圣诞彩票开出29亿欧元奖金，创历史纪录（France 24，A43）。",
+    "好莱坞传奇演员兼导演克林特·伊斯特伍德逝世，享年96岁（France 24，A31）。"
   ],
   "email_sent": true,
   "market_snapshot": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price_str": "7,349.16",
-      "change_pct": 0.66,
-      "change_str": "+0.66%"
+      "price_str": "7,318.07",
+      "change_pct": 0.23,
+      "change_str": "+0.23%"
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "price_str": "25,017.28",
-      "change_pct": 0.52,
-      "change_str": "+0.52%"
+      "price_str": "24,745.98",
+      "change_pct": -0.57,
+      "change_str": "-0.57%"
     },
     {
       "name": "10Y 美债",
       "symbol": "^TNX",
       "price_str": "5.01%",
-      "change_pct": 0.62,
-      "change_str": "+0.62%"
+      "change_pct": 0.64,
+      "change_str": "+0.64%"
     },
     {
       "name": "EUR/USD",
       "symbol": "EURUSD=X",
-      "price_str": "1.0693",
-      "change_pct": 0.12,
-      "change_str": "+0.12%"
+      "price_str": "1.0678",
+      "change_pct": -0.27,
+      "change_str": "-0.27%"
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price_str": "90.19",
-      "change_pct": -0.46,
-      "change_str": "-0.46%"
+      "price_str": "88.96",
+      "change_pct": -5.26,
+      "change_str": "-5.26%"
     },
     {
       "name": "OMX Helsinki 25",
       "symbol": "^OMXH25",
-      "price_str": "6,172.45",
-      "change_pct": 0.07,
-      "change_str": "+0.07%"
+      "price_str": "6,249.47",
+      "change_pct": 1.32,
+      "change_str": "+1.32%"
     }
   ],
   "source_health": {
@@ -166,40 +166,40 @@
   },
   "prediction_markets": [
     {
-      "title": "2028年共和党总统候选人",
-      "original_title": "Republican Presidential Nominee 2028",
-      "outcome_summary": "J.D. 万斯 29% · 马可·鲁比奥 21%",
-      "change_24h_str": "+1.1%",
-      "change_24h_pct": 1.1,
-      "volume_24h_str": "$807K",
-      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+      "title": "2028年总统大选获胜者",
+      "original_title": "Presidential Election Winner 2028",
+      "outcome_summary": "乔恩·奥索夫 16% · 马可·鲁比奥 9%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.3,
+      "volume_24h_str": "$790K",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
     },
     {
-      "title": "哪些AI公司将在2028年前违约？",
-      "original_title": "Which AI companies default before 2028?",
-      "outcome_summary": "Nscale 28% · CoreWeave 20%",
-      "change_24h_str": "-4.0%",
-      "change_24h_pct": -4.0,
-      "volume_24h_str": "$716K",
-      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028"
+      "title": "美伊有效停火持续至……？",
+      "original_title": "US-Iran effective ceasefire continues through...?",
+      "outcome_summary": "2026年12月22日 98% · 2026年12月25日 92%",
+      "change_24h_str": "+2.1%",
+      "change_24h_pct": 2.1,
+      "volume_24h_str": "$555K",
+      "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
     },
     {
-      "title": "法国总统大选获胜者",
-      "original_title": "French Presidential Election Winner",
-      "outcome_summary": "玛丽娜·勒庞 48% · 大卫·利斯纳尔 31%",
-      "change_24h_str": "+1.1%",
-      "change_24h_pct": 1.1,
-      "volume_24h_str": "$668K",
-      "url": "https://polymarket.com/event/next-french-presidential-election"
-    },
-    {
-      "title": "美联储1月利率决议？",
-      "original_title": "Fed Decision in January?",
-      "outcome_summary": "加息25bp 84% · 维持不变 14%",
+      "title": "特朗普在2027年前卸任总统？",
+      "original_title": "Trump out as President before 2027?",
+      "outcome_summary": "是 0%",
       "change_24h_str": "",
       "change_24h_pct": 0.0,
-      "volume_24h_str": "$613K",
-      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      "volume_24h_str": "$542K",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
+    },
+    {
+      "title": "2028年民主党总统候选人",
+      "original_title": "Democratic Presidential Nominee 2028",
+      "outcome_summary": "乔恩·奥索夫 23% · 加文·纽森 14%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.0,
+      "volume_24h_str": "$515K",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     }
   ]
 }
