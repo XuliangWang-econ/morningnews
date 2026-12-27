@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今日晨报 · 2026年12月27日 星期日</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --badge-bg: #eff6ff;
+      --badge-text: #1d4ed8;
+      --nav-bg: #f1f5f9;
+      --up: #15803d;
+      --down: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --card-bg: #111827;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --primary: #3b82f6;
+        --badge-bg: #1e293b;
+        --badge-text: #60a5fa;
+        --nav-bg: #1e293b;
+        --up: #4ade80;
+        --down: #f87171;
+      }
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 24px 16px; line-height: 1.6; }
+    .wrapper { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge { font-size: 13px; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.5px; }
+    .nav-controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .back-latest { font-size: 12px; color: var(--primary); text-decoration: none; font-weight: 600; }
+    .back-latest:hover { text-decoration: underline; }
+    .archive-nav select { font-size: 12px; padding: 4px 8px; border-radius: 4px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; }
+    .quote-box { background: var(--card-bg); border-left: 4px solid var(--primary); border: 1px solid var(--border); border-left-width: 4px; padding: 14px 18px; border-radius: 6px; font-size: 16px; font-weight: 500; margin: 12px 0 14px; }
+    .market-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; margin: 0 0 16px; }
+    .market-chip { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+    .market-name { font-size: 11px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .market-val { font-size: 14px; font-weight: 700; margin-top: 2px; }
+    .market-chg { font-size: 12px; font-weight: 600; }
+    .chg-up { color: var(--up); }
+    .chg-down { color: var(--down); }
+    .pm-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 0 0 16px; }
+    .pm-header { font-size: 12px; font-weight: 700; color: var(--primary); letter-spacing: 0.4px; margin-bottom: 8px; }
+    .pm-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .pm-row:first-of-type { border-top: none; padding-top: 2px; }
+    .pm-title a { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .pm-title a:hover { color: var(--primary); text-decoration: underline; }
+    .pm-right { display: flex; align-items: center; gap: 8px; font-size: 12px; flex-wrap: wrap; }
+    .pm-odds { font-weight: 700; color: var(--primary); }
+    .pm-vol { color: var(--text-muted); font-size: 11px; }
+    .quick-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .quick-nav a { font-size: 13px; text-decoration: none; background: var(--nav-bg); color: var(--text); padding: 5px 10px; border-radius: 6px; border: 1px solid var(--border); transition: background 0.15s; }
+    .quick-nav a:hover { background: var(--badge-bg); color: var(--primary); }
+    .section-title { font-size: 18px; font-weight: 700; margin: 32px 0 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 8px; scroll-margin-top: 20px; }
+    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 18px; margin-bottom: 14px; }
+    .card-title { font-size: 16px; font-weight: 600; margin: 0 0 8px; }
+    .card-desc { font-size: 14px; color: var(--text-muted); margin: 0 0 10px; }
+    .card-impact { font-size: 13px; background: var(--badge-bg); color: var(--badge-text); padding: 8px 12px; border-radius: 4px; margin-bottom: 10px; }
+    .card-meta a { font-size: 12px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-meta a:hover { text-decoration: underline; }
+    .quick-bites-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; }
+    .quick-bites-box ul { margin: 0; padding-left: 20px; }
+    .quick-bites-box li { margin-bottom: 8px; font-size: 14px; color: var(--text-muted); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 13px; color: var(--text-muted); }
+    .archive-list { margin-top: 10px; font-size: 12px; }
+    .archive-list a { color: var(--primary); text-decoration: none; margin: 0 4px; }
+    .health-line { margin-top: 8px; font-size: 11px; color: var(--text-muted); opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="top-meta">
+        <div class="badge">早报仪表盘 · 2026年12月27日 星期日</div>
+        <div class="nav-controls">
+          
+          <a class="back-latest" href="../index.html">← 返回最新一期</a>
+          
+          
+          <div class="archive-nav">
+            <label for="archive-select" style="font-size: 12px; color: var(--text-muted);">往期归档：</label>
+            <select id="archive-select" onchange="if(this.value) window.location.href=this.value;">
+              <option value="">选择历史日期...</option>
+              
+              <option value="../archive/2026-12-27.html">2026-12-27</option>
+              
+              <option value="../archive/2026-12-26.html">2026-12-26</option>
+              
+              <option value="../archive/2026-12-25.html">2026-12-25</option>
+              
+              <option value="../archive/2026-12-24.html">2026-12-24</option>
+              
+              <option value="../archive/2026-12-23.html">2026-12-23</option>
+              
+              <option value="../archive/2026-12-22.html">2026-12-22</option>
+              
+              <option value="../archive/2026-12-21.html">2026-12-21</option>
+              
+              <option value="../archive/2026-12-20.html">2026-12-20</option>
+              
+              <option value="../archive/2026-12-19.html">2026-12-19</option>
+              
+              <option value="../archive/2026-12-18.html">2026-12-18</option>
+              
+              <option value="../archive/2026-12-17.html">2026-12-17</option>
+              
+              <option value="../archive/2026-12-16.html">2026-12-16</option>
+              
+              <option value="../archive/2026-12-15.html">2026-12-15</option>
+              
+              <option value="../archive/2026-12-13.html">2026-12-13</option>
+              
+              <option value="../archive/2026-12-12.html">2026-12-12</option>
+              
+              <option value="../archive/2026-12-10.html">2026-12-10</option>
+              
+              <option value="../archive/2026-12-09.html">2026-12-09</option>
+              
+              <option value="../archive/2026-12-08.html">2026-12-08</option>
+              
+              <option value="../archive/2026-12-07.html">2026-12-07</option>
+              
+              <option value="../archive/2026-12-06.html">2026-12-06</option>
+              
+              <option value="../archive/2026-12-05.html">2026-12-05</option>
+              
+              <option value="../archive/2026-12-04.html">2026-12-04</option>
+              
+              <option value="../archive/2026-12-03.html">2026-12-03</option>
+              
+              <option value="../archive/2026-12-02.html">2026-12-02</option>
+              
+              <option value="../archive/2026-11-30.html">2026-11-30</option>
+              
+            </select>
+          </div>
+          
+        </div>
+      </div>
+      <div class="quote-box">“价值股数十年最宽优势领跑华尔街，全球房价创2008年以来最长连跌；芬兰再指俄领空侵犯，中东与南美地缘风险交织，市场在年末流动性稀薄中权衡政策与安全溢价。”</div>
+      
+      <div class="market-strip">
+        
+        <div class="market-chip">
+          <div class="market-name">S&amp;P 500</div>
+          <div class="market-val">7,430.93</div>
+          <div class="market-chg chg-up">+0.71%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">Nasdaq</div>
+          <div class="market-val">25,187.15</div>
+          <div class="market-chg chg-up">+0.63%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">10Y 美债</div>
+          <div class="market-val">5.03%</div>
+          <div class="market-chg chg-up">+0.00%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">EUR/USD</div>
+          <div class="market-val">1.0704</div>
+          <div class="market-chg chg-up">+0.01%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">Brent 原油</div>
+          <div class="market-val">87.94</div>
+          <div class="market-chg chg-down">-2.99%</div>
+        </div>
+        
+        <div class="market-chip">
+          <div class="market-name">OMX Helsinki 25</div>
+          <div class="market-val">6,257.82</div>
+          <div class="market-chg chg-up">+1.05%</div>
+        </div>
+        
+      </div>
+      
+      
+      <div class="pm-box">
+        <div class="pm-header">🔮 预测市场风向 · Polymarket 24h 热门盘口</div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/us-strike-on-cuba-by" target="_blank" rel="noopener">美国对古巴发动打击？ ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">是 11%</span>
+            
+            <span class="chg-down">-5.9%</span>
+            
+            
+            <span class="pm-vol">成交 $894K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/next-french-presidential-election" target="_blank" rel="noopener">法国总统大选获胜者 ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">玛丽娜·勒庞 50% · 大卫·利斯纳德 29%</span>
+            
+            
+            <span class="pm-vol">成交 $708K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/presidential-election-winner-2028" target="_blank" rel="noopener">2028年总统大选获胜者 ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">乔恩·奥索夫 15% · 马可·鲁比奥 9%</span>
+            
+            
+            <span class="pm-vol">成交 $665K</span>
+            
+          </div>
+        </div>
+        
+        <div class="pm-row">
+          <div class="pm-title"><a href="https://polymarket.com/event/will-the-us-invade-cuba-in-2026" target="_blank" rel="noopener">美国会在2026年入侵古巴吗？ ↗</a></div>
+          <div class="pm-right">
+            <span class="pm-odds">是 5%</span>
+            
+            <span class="chg-down">-4.3%</span>
+            
+            
+            <span class="pm-vol">成交 $557K</span>
+            
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="quick-nav">
+        <a href="#macro_markets">📊 欧美财经</a>
+        <a href="#global_affairs">🌍 国际焦点</a>
+        <a href="#finland_nordic">🇫🇮 芬兰与北欧</a>
+        <a href="#quick_bites">⚡ 一句话快讯</a>
+      </div>
+    </header>
+
+    
+    <div id="macro_markets" class="section-title">📊 欧美财经与宏观商业</div>
+    
+    <div class="card">
+      <div class="card-title">华尔街价值股跑赢成长股幅度创数十年来最宽</div>
+      <div class="card-desc">据英国《金融时报》报道，华尔街价值股相对成长股的表现优势已扩大至数十年来最宽水平，反映市场在高利率与盈利不确定性下持续向低估值、现金流稳定的板块倾斜。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>价值股持续领跑将强化资金从高久期成长股向金融、能源与工业等板块轮动，压制科技股估值扩张空间；若这一趋势延续至2027年，将影响美股指数结构、主动基金配置以及美债收益率曲线对权益风险溢价的传导。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5" target="_blank" rel="noopener">来源: Financial Times ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">全球实际房价遭遇2008年以来最长连跌</div>
+      <div class="card-desc">英国《金融时报》报道，全球实际房价正经历自2008年金融危机以来最长的下跌周期，高利率环境下住房可负担性持续恶化，多国名义房价虽具韧性但经通胀调整后实际价值不断缩水。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>实际房价长跌将压制家庭财富效应与消费信心，并通过抵押贷款敞口传导至银行资产质量；对北欧等高负债家庭经济体而言，实际购买力下降可能延缓楼市复苏，并强化央行在通胀与增长之间的政策权衡。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTg3WVlyMG0wZXg5cmRybkE5ZTBkRE1iQkw3bnVHNzhORXYtTFhjMEJBcVpXV1BEN2EwbnJiaVZqNWJHTC1sRThGS2o4aThEeGlPbjlqbmdLMlFKbFVYY01waXpwRlg3WU5yUll5X2h1dFotMkVZZnpOTWhyXzBpQnVSLW8?oc=5" target="_blank" rel="noopener">来源: Financial Times ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">中国工业利润11月增速放缓</div>
+      <div class="card-desc">据《华尔街日报》报道，中国11月工业企业利润增速较前期放缓，反映需求端修复不均衡、价格竞争加剧以及出口前景不确定性对企业盈利的拖累。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>工业利润减速将削弱企业再投资与补库存意愿，对工业金属、能源等大宗商品需求构成压力；若利润持续走弱，可能促使政策层加大财政与货币支持力度，进而影响人民币汇率与全球制造业周期预期。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5" target="_blank" rel="noopener">来源: Wall Street Journal ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">中国股市团体呼吁协同支持，支付账户圣诞前夕遭网络攻击</div>
+      <div class="card-desc">据彭博社报道，中国股市相关团体呼吁采取协同支持措施以稳定市场；另据财新报道，中国部分支付账户在圣诞前夕遭遇网络攻击。两则消息叠加，凸显市场信心与金融基础设施安全同时承压。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>协同支持呼吁若转化为实际资金或政策安排，短期利好A股风险偏好与券商板块；支付账户攻击事件则可能推升金融科技合规与网络安全投入，并引发对数字支付系统稳定性的审视，影响相关平台估值与监管预期。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5" target="_blank" rel="noopener">来源: Bloomberg / Caixin ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">油价因特朗普言论与美国库存增加回落</div>
+      <div class="card-desc">《华尔街日报》报道，原油期货在特朗普相关言论及美国原油库存上升的双重压力下走低，市场对供应过剩与需求前景的担忧升温。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>油价回落将缓解欧洲与亚洲进口国的通胀压力，但削弱能源股盈利预期与产油国财政空间；若库存持续累积，布伦特与WTI价差及炼油利润率可能进一步承压，并影响挪威等北欧能源出口国的经常账户与克朗汇率。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5" target="_blank" rel="noopener">来源: Wall Street Journal ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="global_affairs" class="section-title">🌍 国际焦点与大事</div>
+    
+    <div class="card">
+      <div class="card-title">以色列空袭击杀真主党最高军事指挥官，黎巴嫩航班一度中断后恢复</div>
+      <div class="card-desc">据BBC报道，真主党最高军事指挥官在以色列空袭中身亡，为以总理Gadi Eisenkot本月上任以来以方对真主党最重大的打击。另据BBC报道，贝鲁特航班在街头抗议导致航空中断后恢复运行，旅客被迫拖行李步行。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>真主党军事高层被击杀将显著推升黎以边境冲突升级风险，可能引发真主党报复性火箭弹袭击，进而推高布伦特原油地缘溢价与中东航运保险成本；黎巴嫩航空中断凸显该国政治对峙加剧，若局势失控将波及东地中海能源与贸易通道。</div>
+      <div class="card-meta"><a href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">来源: BBC News / Euronews ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">芬兰指控俄罗斯新一轮领空侵犯，波兰亦报告类似事件</div>
+      <div class="card-desc">据BBC报道，芬兰国防部长表示对“疑似领土侵犯”严肃对待，调查已启动，此为芬兰击落疑似导弹数日后的新一轮领空事件。另据半岛电视台报道，波兰与芬兰均报告新的俄罗斯军事领空侵犯。美国使馆对芬兰的应对表示赞赏。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>芬兰与波兰接连报告领空侵犯将推动北约强化波罗的海与北极方向防空部署，提升欧洲防务开支预期，利好防务板块；同时加剧北欧地缘风险溢价，可能影响芬兰与波罗的海国家的主权债利差及区域投资情绪。</div>
+      <div class="card-meta"><a href="https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">来源: BBC News / Al Jazeera ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">美国驻联合国大使称古巴政权“摇摇欲坠”，军事活动引发关注</div>
+      <div class="card-desc">据BBC报道，美国驻联合国大使Mike Waltz称古巴政权“摇摇欲坠”，此番言论正值外界猜测美国可能考虑对加勒比邻国采取军事行动之际，美军相关活动持续引发关注。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>美古紧张升级将推升加勒比地区地缘风险，可能影响古巴旅游与侨汇经济，并波及地区航空与航运保险成本；若军事选项被进一步讨论，将强化避险资产需求，并对墨西哥湾能源运输与拉美资产风险溢价形成扰动。</div>
+      <div class="card-meta"><a href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">来源: BBC News ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">塞尔维亚举行总统选举，学生运动寻求延续议会胜势</div>
+      <div class="card-desc">据France 24报道，塞尔维亚周日举行总统选举，学生主导的运动试图在10月议会选举历史性击败长期执政的民族主义政党后继续扩大战果。由学生名单运动支持的Radomir Saicic在主要具礼仪性角色中领先，竞选活动被本月弹药厂爆炸（至少20人死亡、数千人无家可归）蒙上阴影。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>若学生运动候选人胜出，将强化塞尔维亚亲欧转型预期，利好欧盟扩大进程与巴尔干地区投资环境；但弹药厂爆炸暴露的治理与安全问题可能制约新政府施政，并影响欧盟对该国法治与安全标准的评估节奏。</div>
+      <div class="card-meta"><a href="https://www.france24.com/en/serbia-to-choose-a-president" target="_blank" rel="noopener">来源: France 24 ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">厄尔尼诺将持续至2027年，南美极端天气致玻利维亚13人死亡、巴拉圭城镇疏散</div>
+      <div class="card-desc">据France 24报道，厄尔尼诺现象预计将持续至2027年。玻利维亚总统Rodrigo Paz表示南部热浪三天内致13人死亡，并将其与厄尔尼诺关联；巴拉圭当局周六宣布疏散一座7500名居民、面临巴拉圭河水位上涨切断风险的城镇。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>厄尔尼诺延长将加剧南美农产品产区天气风险，扰动大豆、玉米与糖的产量预期，推升软商品价格波动；巴拉圭河运受阻可能影响内陆国家出口物流，进而抬升区域粮食贸易成本与通胀压力。</div>
+      <div class="card-meta"><a href="https://www.france24.com/en/el-nino-to-persist-well-into-2027" target="_blank" rel="noopener">来源: France 24 ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="finland_nordic" class="section-title">🇫🇮 芬兰与北欧观察</div>
+    
+    <div class="card">
+      <div class="card-title">芬兰解除导弹坠毁现场封锁，调查人员检查回收电子设备</div>
+      <div class="card-desc">据《赫尔辛基时报》报道，芬兰已解除导弹坠毁现场的封锁，调查人员正在检查回收的电子设备，以厘清事件性质。此前芬兰称击落物体“极可能”为俄罗斯巡航导弹。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>现场解封与电子设备检查意味着调查进入技术取证阶段，若确认俄制导弹属性，可能推动芬兰与北约进一步强化东部边境防空与情报共享，并提升北欧防务采购预期；短期对芬兰主权债与防务板块情绪形成支撑。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUw5TU0wSWMzLWp3Ui1xWG5hTWtoSExaVnJLeGd6ZjBydXpXLVhkS2lta1N6b1VCSUo4a05qR3ZrTzZTdkJSa21PV0hhWDlVcVh0VVVWLURUc29QRUMzZEhIVGhRMVZ5NUhLNE85MllDbjQzVXRMSHU2ZFZfN3VEWnRya25QRDEzdlpZTnQyTC1obHpKYm1uZzh5UlkyY1JnZDdQbGxzUVdRck5jdTU3aUY5aGxtejg1eEp4M2ZrQ2twLUdyeXJyM0lrMkpRSWw1Rm9MVkhPNXdHMDdlZDF0N0RRUFVlaklaLVVFbWZn?oc=5" target="_blank" rel="noopener">来源: Helsinki Times ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">芬兰再指俄领空侵犯，美国使馆公开赞赏芬方应对</div>
+      <div class="card-desc">据BBC报道，芬兰指控俄罗斯实施新的领空侵犯，芬国防部长称严肃对待“疑似领土侵犯”并已启动调查。另据Yeni Safak English报道，美国使馆对芬兰在领空侵犯事件中的应对表示赞赏。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>美方公开肯定芬兰应对将强化芬美安全协作与北约北翼威慑，可能加快芬兰防空体系与边境监控投入；地缘风险溢价上升或压制芬兰旅游与航空业短期情绪，但对防务与网络安全产业形成需求拉动。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5" target="_blank" rel="noopener">来源: BBC News / Yeni Safak English ↗</a></div>
+    </div>
+    
+    <div class="card">
+      <div class="card-title">波兰与芬兰同报俄军机领空侵犯，北约北翼警戒升级</div>
+      <div class="card-desc">据半岛电视台报道，波兰与芬兰均报告新的俄罗斯军事领空侵犯事件，发生在芬兰击落疑似导弹后数日，北约北翼与中东欧空域警戒持续升级。</div>
+      <div class="card-impact">💡 <strong>看点：</strong>波芬同时报告侵犯将推动北约调整波罗的海与苏瓦乌基走廊的空中巡逻密度，提升欧洲防务开支与军工订单能见度；对北欧经济体而言，安全溢价上升可能推高借贷成本，并影响区域保险与航运费率。</div>
+      <div class="card-meta"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUVuNzI5SmhXbnItay1ERUs2UlV2R3Q1di13MjRKb1VPYWNXNDFza3lkYmNWWVJ1X2x4Y3ZuU0tyLVNfM3JvMHV2Z0ktWkRHUVN6dVRUYU9pX3Z6SnZfeUR4MGczdTloVDFYLWQxMTNkcXNHTkk4QUgwZDNldm5CYi05dV9EZWtfQ2F0QTFKdVBZcFNIdFkwSzA0ZzdSek1BSWRNYkNXemxvTVU20gGyAUFVX3lxTE5MTmhoMmlnb3NFaERyMHloTy0xZ04xclg4VVpyeVlrZEtlWV9wZHZxVmppS2Y4U2laNGtkeUlURDB5bWx3MU9PWExXYWtWVlFNQnlJSno1SkJvSzhUQ0F1Q1d1b3ZyWmhlVVRQNElMckFXS0pTSnBZVmJKTkZIa0k1Vm4zTlptbGtaZk9WRzBjVmhyYkJDTDZhVWxmcUVXbXNCVHpaYk1uTzVfTzVjSjRkV1E?oc=5" target="_blank" rel="noopener">来源: Al Jazeera ↗</a></div>
+    </div>
+    
+    
+
+    
+    <div id="quick_bites" class="section-title">⚡ 一句话快讯</div>
+    <div class="quick-bites-box">
+      <ul>
+        
+        <li>泽连斯基警告俄罗斯可能在元旦前发动“大规模”袭击，欧洲安全风险溢价持续发酵（Euronews，A50）。</li>
+        
+        <li>日本三井住友金融集团（SMFG）将收购印度Yes Bank，日资金融机构加速布局南亚市场（Nikkei Asia，A22）。</li>
+        
+        <li>国泰航空香港飞伦敦CX257因技术问题备降成都，全部乘客与机组安全（SCMP，A29）。</li>
+        
+        <li>日本北海道岩内町住宅火灾致3人死亡、多人失踪，5栋建筑被毁（SCMP，A33）。</li>
+        
+        <li>巴黎历史悠久的BHV百货在经营170年后于周日永久关闭（France 24，A36）。</li>
+        
+      </ul>
+    </div>
+    
+
+    <footer>
+      <div>个人早报平台 · 每天自动更新</div>
+      
+      <div class="archive-list">
+        历史归档：
+        
+        <a href="../archive/2026-12-27.html">[2026-12-27]</a>
+        
+        <a href="../archive/2026-12-26.html">[2026-12-26]</a>
+        
+        <a href="../archive/2026-12-25.html">[2026-12-25]</a>
+        
+        <a href="../archive/2026-12-24.html">[2026-12-24]</a>
+        
+        <a href="../archive/2026-12-23.html">[2026-12-23]</a>
+        
+        <a href="../archive/2026-12-22.html">[2026-12-22]</a>
+        
+        <a href="../archive/2026-12-21.html">[2026-12-21]</a>
+        
+      </div>
+      
+      
+      <div class="health-line">
+        信源健康：12/13 正常（异常：Helsinki Times）
+      </div>
+      
+    </footer>
+  </div>
+</body>
+</html>

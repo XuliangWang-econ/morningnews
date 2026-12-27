@@ -1,116 +1,109 @@
 {
-  "date_str": "2026年12月26日 星期六",
-  "headline_quote": "圣诞后首个交易日：亚洲股市因特朗普对芯片限制态度摇摆而涨跌互现，欧洲天然气库存降至2021年水平，俄乌停火结束后战火重燃，芬兰领空疑似俄巡航导弹事件持续发酵。",
+  "date_str": "2026年12月27日 星期日",
+  "headline_quote": "价值股数十年最宽优势领跑华尔街，全球房价创2008年以来最长连跌；芬兰再指俄领空侵犯，中东与南美地缘风险交织，市场在年末流动性稀薄中权衡政策与安全溢价。",
   "macro_markets": [
     {
-      "title": "亚洲股市涨跌互现，特朗普对芯片限制态度摇摆",
-      "summary": "亚洲股市在圣诞后首个交易日表现分化，市场正在消化美国总统特朗普对华AI芯片出口限制立场的摇摆。据华尔街日报报道，特朗普对进一步收紧芯片管制表达了怀疑态度，这与此前市场预期的强硬路线形成反差。与此同时，中国计划在2027年对太阳能和电池产能实施控制，以应对行业过剩。",
-      "impact": "特朗普的怀疑态度可能延缓美国对华AI芯片新规的落地节奏，短期利好英伟达等芯片股，但政策不确定性仍将压制半导体板块估值。中国对太阳能和电池产能的控制计划则可能推升相关大宗商品价格，并影响全球新能源供应链格局。",
-      "source_name": "Wall Street Journal, Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5"
-    },
-    {
-      "title": "欧盟天然气库存降至2021年水平，去库存速度放缓",
-      "summary": "据彭博社报道，欧盟天然气缓冲库存已回落至2021年水平，但去库存速度有所放缓。随着冬季取暖需求高峰过去，欧洲天然气价格面临下行压力，但库存低位仍构成潜在风险。",
-      "impact": "天然气库存低位将限制欧洲工业用气成本的下行空间，对化工、钢铁等能源密集型行业构成成本支撑。若冬季尾声出现寒潮，气价可能再度飙升，进而推高欧元区通胀预期，影响欧洲央行降息路径。",
-      "source_name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5"
-    },
-    {
-      "title": "华尔街银行预计黄金2027年将自年末抛售后复苏",
-      "summary": "据金融时报报道，华尔街多家银行预测黄金将在2027年从年末的猛烈抛售中复苏。近期金价承压主要受美元走强和获利了结影响，但机构普遍认为结构性支撑因素依然稳固。",
-      "impact": "黄金的预期复苏将反映市场对美联储降息周期和地缘政治风险的持续定价。若金价企稳回升，将利好黄金ETF和矿业股，同时可能暗示实际利率下行预期升温，对美债收益率构成下行压力。",
+      "title": "华尔街价值股跑赢成长股幅度创数十年来最宽",
+      "summary": "据英国《金融时报》报道，华尔街价值股相对成长股的表现优势已扩大至数十年来最宽水平，反映市场在高利率与盈利不确定性下持续向低估值、现金流稳定的板块倾斜。",
+      "impact": "价值股持续领跑将强化资金从高久期成长股向金融、能源与工业等板块轮动，压制科技股估值扩张空间；若这一趋势延续至2027年，将影响美股指数结构、主动基金配置以及美债收益率曲线对权益风险溢价的传导。",
       "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2V4aGo2SW9JNWNORkhMcElHS09BdlFqZEhIa3NLSWE5SWcwZDlINXV3c2h4YkJvYVBSTXlHbDQyUkF6U3JrU3pYemlldk10OGlGX1k0UVYzbmo4a2t1cXJyaEo2Z3RNOXk0dUlGR1BJY2c2MU1iRzIyYmVtM1Q5U0d5UlU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5"
     },
     {
-      "title": "中国富人税稽查推动个人所得税创3000亿美元纪录",
-      "summary": "据金融时报报道，中国在加强对高收入群体税收稽查后，个人所得税收入有望创下3000亿美元的历史纪录。这一趋势反映了当局在土地财政收入下滑背景下，对直接税源的依赖度上升。",
-      "impact": "税收稽查强化可能短期抑制高净值人群的消费和投资意愿，对奢侈品、高端房地产等板块构成压力。中长期看，直接税占比提升有助于优化财政收入结构，但需平衡对资本外流和企业家信心的影响。",
+      "title": "全球实际房价遭遇2008年以来最长连跌",
+      "summary": "英国《金融时报》报道，全球实际房价正经历自2008年金融危机以来最长的下跌周期，高利率环境下住房可负担性持续恶化，多国名义房价虽具韧性但经通胀调整后实际价值不断缩水。",
+      "impact": "实际房价长跌将压制家庭财富效应与消费信心，并通过抵押贷款敞口传导至银行资产质量；对北欧等高负债家庭经济体而言，实际购买力下降可能延缓楼市复苏，并强化央行在通胀与增长之间的政策权衡。",
       "source_name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0hRYU5CNW00eGV4SVpRN0QwNktUekMyV3ZXRk9zUG43WF84TGJXOHZxR0NSc1JHbGx2T2JlMl83OXBCSlRjMl9JY0ZDSzhTNGVrdDBIYzVnMzNhVlJEdFlXTXpWSGlESVQ5SUJWbWVlNmJqbzlmdWtET242Sm84elkyS1M?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTg3WVlyMG0wZXg5cmRybkE5ZTBkRE1iQkw3bnVHNzhORXYtTFhjMEJBcVpXV1BEN2EwbnJiaVZqNWJHTC1sRThGS2o4aThEeGlPbjlqbmdLMlFKbFVYY01waXpwRlg3WU5yUll5X2h1dFotMkVZZnpOTWhyXzBpQnVSLW8?oc=5"
     },
     {
-      "title": "英国将禁止未持牌博彩公司赞助体育赛事",
-      "summary": "据彭博社报道，英国将禁止未持牌赌博公司赞助体育赛事，这是英国博彩监管收紧的最新举措。该禁令将影响足球、赛马等多项体育运动的赞助收入格局。",
-      "impact": "禁令将迫使体育联盟和俱乐部寻找替代赞助商，短期可能造成赞助收入缺口。对已持牌的博彩运营商而言，竞争格局可能改善，但整体行业面临更严格的合规成本。相关体育媒体和广告公司的收入结构也将受到冲击。",
-      "source_name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3d4Q1dzakpkTTFRU3BTRTdqc0J5WXFPczZIeHVmZWQ5SVVzNWZkVEV2S0duZDN0MkRiX05rOWZZZ0l3emM2ZkxTVUxsSjJWaU4zRjlQOXh5dDMzUXNwYks4WFAxVExIY1BoOFFlejVWNU41VURpMHQ4UFlYbENNaVA5MWl5NnFyNF93eEhSTEp1bFc4ZklJcHBvUHVzLUsyemdVNVY1RnVIcUFmb0tBX29B?oc=5"
+      "title": "中国工业利润11月增速放缓",
+      "summary": "据《华尔街日报》报道，中国11月工业企业利润增速较前期放缓，反映需求端修复不均衡、价格竞争加剧以及出口前景不确定性对企业盈利的拖累。",
+      "impact": "工业利润减速将削弱企业再投资与补库存意愿，对工业金属、能源等大宗商品需求构成压力；若利润持续走弱，可能促使政策层加大财政与货币支持力度，进而影响人民币汇率与全球制造业周期预期。",
+      "source_name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5"
+    },
+    {
+      "title": "中国股市团体呼吁协同支持，支付账户圣诞前夕遭网络攻击",
+      "summary": "据彭博社报道，中国股市相关团体呼吁采取协同支持措施以稳定市场；另据财新报道，中国部分支付账户在圣诞前夕遭遇网络攻击。两则消息叠加，凸显市场信心与金融基础设施安全同时承压。",
+      "impact": "协同支持呼吁若转化为实际资金或政策安排，短期利好A股风险偏好与券商板块；支付账户攻击事件则可能推升金融科技合规与网络安全投入，并引发对数字支付系统稳定性的审视，影响相关平台估值与监管预期。",
+      "source_name": "Bloomberg / Caixin",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5"
+    },
+    {
+      "title": "油价因特朗普言论与美国库存增加回落",
+      "summary": "《华尔街日报》报道，原油期货在特朗普相关言论及美国原油库存上升的双重压力下走低，市场对供应过剩与需求前景的担忧升温。",
+      "impact": "油价回落将缓解欧洲与亚洲进口国的通胀压力，但削弱能源股盈利预期与产油国财政空间；若库存持续累积，布伦特与WTI价差及炼油利润率可能进一步承压，并影响挪威等北欧能源出口国的经常账户与克朗汇率。",
+      "source_name": "Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5"
     }
   ],
   "global_affairs": [
     {
-      "title": "俄乌停火结束后俄罗斯恢复对乌全境打击",
-      "summary": "据BBC报道，圣诞停火结束后，俄罗斯恢复对乌克兰的军事打击。基辅遭袭造成1人死亡、13人受伤，扎波罗热和敖德萨也报告了攻击。此前双方在停火期间相互指责违约，克里姆林宫拒绝延长停火呼吁。",
-      "impact": "停火破裂意味着地缘风险溢价将重新计入欧洲能源和国防资产价格。乌克兰基础设施若再遭大规模破坏，可能推高欧洲天然气和粮食价格，并强化北约东翼的军备扩张预期，利好国防板块。",
-      "source_name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "title": "以色列空袭击杀真主党最高军事指挥官，黎巴嫩航班一度中断后恢复",
+      "summary": "据BBC报道，真主党最高军事指挥官在以色列空袭中身亡，为以总理Gadi Eisenkot本月上任以来以方对真主党最重大的打击。另据BBC报道，贝鲁特航班在街头抗议导致航空中断后恢复运行，旅客被迫拖行李步行。",
+      "impact": "真主党军事高层被击杀将显著推升黎以边境冲突升级风险，可能引发真主党报复性火箭弹袭击，进而推高布伦特原油地缘溢价与中东航运保险成本；黎巴嫩航空中断凸显该国政治对峙加剧，若局势失控将波及东地中海能源与贸易通道。",
+      "source_name": "BBC News / Euronews",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "美国军舰现身古巴近海，美古紧张局势升级",
-      "summary": "据France 24报道，美国海军舰艇“赫尔谢尔·伍迪·威廉姆斯”号在圣诞节期间被邮轮乘客发现出现在古巴海岸约12公里处。此前特朗普表示将在“未来几周内”决定是否对古巴采取军事行动。古巴已更新防御计划并加强军事准备。",
-      "impact": "美古军事对峙升级将推高加勒比地区地缘风险溢价，可能影响该地区的航运保险成本和旅游收入。若局势进一步恶化，原油市场可能面临短期供应扰动预期，但鉴于古巴非主要产油国，影响相对有限。",
+      "title": "芬兰指控俄罗斯新一轮领空侵犯，波兰亦报告类似事件",
+      "summary": "据BBC报道，芬兰国防部长表示对“疑似领土侵犯”严肃对待，调查已启动，此为芬兰击落疑似导弹数日后的新一轮领空事件。另据半岛电视台报道，波兰与芬兰均报告新的俄罗斯军事领空侵犯。美国使馆对芬兰的应对表示赞赏。",
+      "impact": "芬兰与波兰接连报告领空侵犯将推动北约强化波罗的海与北极方向防空部署，提升欧洲防务开支预期，利好防务板块；同时加剧北欧地缘风险溢价，可能影响芬兰与波罗的海国家的主权债利差及区域投资情绪。",
+      "source_name": "BBC News / Al Jazeera",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "美国驻联合国大使称古巴政权“摇摇欲坠”，军事活动引发关注",
+      "summary": "据BBC报道，美国驻联合国大使Mike Waltz称古巴政权“摇摇欲坠”，此番言论正值外界猜测美国可能考虑对加勒比邻国采取军事行动之际，美军相关活动持续引发关注。",
+      "impact": "美古紧张升级将推升加勒比地区地缘风险，可能影响古巴旅游与侨汇经济，并波及地区航空与航运保险成本；若军事选项被进一步讨论，将强化避险资产需求，并对墨西哥湾能源运输与拉美资产风险溢价形成扰动。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "塞尔维亚举行总统选举，学生运动寻求延续议会胜势",
+      "summary": "据France 24报道，塞尔维亚周日举行总统选举，学生主导的运动试图在10月议会选举历史性击败长期执政的民族主义政党后继续扩大战果。由学生名单运动支持的Radomir Saicic在主要具礼仪性角色中领先，竞选活动被本月弹药厂爆炸（至少20人死亡、数千人无家可归）蒙上阴影。",
+      "impact": "若学生运动候选人胜出，将强化塞尔维亚亲欧转型预期，利好欧盟扩大进程与巴尔干地区投资环境；但弹药厂爆炸暴露的治理与安全问题可能制约新政府施政，并影响欧盟对该国法治与安全标准的评估节奏。",
       "source_name": "France 24",
-      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+      "url": "https://www.france24.com/en/serbia-to-choose-a-president"
     },
     {
-      "title": "刚果（金）埃博拉疫情死亡人数突破7000，创纪录",
-      "summary": "据France 24报道，刚果民主共和国政府数据显示，该国埃博拉疫情死亡人数已超过7000人，为有记录以来最严重的一次爆发。此次疫情于5月15日宣布，由一种尚无获批疫苗或治疗方法的埃博拉病毒变种引起。",
-      "impact": "疫情持续恶化将加剧刚果（金）的人道主义危机，并可能影响该国钴、铜等关键矿产的开采和出口。全球钴供应链若受扰动，将推高电池原材料成本，对新能源汽车产业链构成成本压力。",
+      "title": "厄尔尼诺将持续至2027年，南美极端天气致玻利维亚13人死亡、巴拉圭城镇疏散",
+      "summary": "据France 24报道，厄尔尼诺现象预计将持续至2027年。玻利维亚总统Rodrigo Paz表示南部热浪三天内致13人死亡，并将其与厄尔尼诺关联；巴拉圭当局周六宣布疏散一座7500名居民、面临巴拉圭河水位上涨切断风险的城镇。",
+      "impact": "厄尔尼诺延长将加剧南美农产品产区天气风险，扰动大豆、玉米与糖的产量预期，推升软商品价格波动；巴拉圭河运受阻可能影响内陆国家出口物流，进而抬升区域粮食贸易成本与通胀压力。",
       "source_name": "France 24",
-      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
-    },
-    {
-      "title": "孟加拉国前总理哈西娜计划周一回国，国内紧张局势升温",
-      "summary": "据France 24和BBC报道，孟加拉国前总理谢赫·哈西娜计划于周一返回该国。哈西娜因2024年镇压抗议活动被缺席判处死刑，联合国估计该镇压导致多达1400人死亡。其支持者已上街示威，部分人投掷燃烧瓶，印孟边境紧张局势加剧。",
-      "impact": "哈西娜回国可能引发孟加拉国新一轮政治动荡，影响该国成衣出口产业的稳定性。孟加拉国是全球第二大服装出口国，若局势失控，订单可能转移至越南、印度等国，推高全球服装价格。",
-      "source_name": "France 24, BBC",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
-    },
-    {
-      "title": "美国圣诞风暴导致数千人断电，超2700架次航班延误",
-      "summary": "据BBC报道，美国东北部在圣诞节当天遭受风暴袭击，导致数千人断电，超过2700架次航班延误、400架次取消。交通 disruption 主要集中在东北部走廊。",
-      "impact": "航班大面积延误和取消将短期冲击航空股和旅游板块，并可能影响节后消费数据的表现。若断电持续，可能对东北部工业生产和数据中心运营造成扰动，但预计影响偏短期。",
-      "source_name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰称击落物体“极可能”为俄罗斯巡航导弹，并报告新领空侵犯",
-      "summary": "据路透社报道，芬兰方面表示其击落的物体“极可能”是一枚俄罗斯巡航导弹，并报告了新的领空侵犯事件。芬兰总统此前已定性该事件，但强调芬兰不面临直接军事威胁。北约表示将加强防御。",
-      "impact": "该事件将强化北约在北欧地区的防空部署，可能推动芬兰和瑞典增加国防开支，利好国防工业。同时，波罗的海地区地缘风险溢价上升，可能影响该地区的航空保险成本和能源运输安全。",
-      "source_name": "Reuters, AP, Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+      "title": "芬兰解除导弹坠毁现场封锁，调查人员检查回收电子设备",
+      "summary": "据《赫尔辛基时报》报道，芬兰已解除导弹坠毁现场的封锁，调查人员正在检查回收的电子设备，以厘清事件性质。此前芬兰称击落物体“极可能”为俄罗斯巡航导弹。",
+      "impact": "现场解封与电子设备检查意味着调查进入技术取证阶段，若确认俄制导弹属性，可能推动芬兰与北约进一步强化东部边境防空与情报共享，并提升北欧防务采购预期；短期对芬兰主权债与防务板块情绪形成支撑。",
+      "source_name": "Helsinki Times",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUw5TU0wSWMzLWp3Ui1xWG5hTWtoSExaVnJLeGd6ZjBydXpXLVhkS2lta1N6b1VCSUo4a05qR3ZrTzZTdkJSa21PV0hhWDlVcVh0VVVWLURUc29QRUMzZEhIVGhRMVZ5NUhLNE85MllDbjQzVXRMSHU2ZFZfN3VEWnRya25QRDEzdlpZTnQyTC1obHpKYm1uZzh5UlkyY1JnZDdQbGxzUVdRck5jdTU3aUY5aGxtejg1eEp4M2ZrQ2twLUdyeXJyM0lrMkpRSWw1Rm9MVkhPNXdHMDdlZDF0N0RRUFVlaklaLVVFbWZn?oc=5"
     },
     {
-      "title": "北约在疑似俄导弹事件后加强防御",
-      "summary": "据《卫报》报道，在芬兰击落疑似俄罗斯导弹后，北约承诺加强防御。这一事件被视为对北约东翼和北欧防务的严峻考验，北约正在评估是否需要调整其在波罗的海地区的防空态势。",
-      "impact": "北约防御强化将推动成员国增加军事采购，特别是防空系统和雷达设备。对芬兰而言，可能加速其与北约的军事一体化进程，同时推高北欧地区的国防类股票估值。",
-      "source_name": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5"
+      "title": "芬兰再指俄领空侵犯，美国使馆公开赞赏芬方应对",
+      "summary": "据BBC报道，芬兰指控俄罗斯实施新的领空侵犯，芬国防部长称严肃对待“疑似领土侵犯”并已启动调查。另据Yeni Safak English报道，美国使馆对芬兰在领空侵犯事件中的应对表示赞赏。",
+      "impact": "美方公开肯定芬兰应对将强化芬美安全协作与北约北翼威慑，可能加快芬兰防空体系与边境监控投入；地缘风险溢价上升或压制芬兰旅游与航空业短期情绪，但对防务与网络安全产业形成需求拉动。",
+      "source_name": "BBC News / Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5"
     },
     {
-      "title": "日本批准创纪录的773亿欧元国防预算",
-      "summary": "据Euronews报道，日本批准了创纪录的773亿欧元国防预算，标志着其军事扩张的加速。这一预算将用于远程导弹、战斗机和其他先进装备的采购。",
-      "impact": "日本国防预算创纪录将利好全球国防承包商，特别是美国军工企业。对北欧国家而言，这可能引发区域军备竞赛的担忧，但也为北欧国防工业（如萨博、康斯伯格）提供出口机会。",
-      "source_name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcERGaHZnZExLamhDbEo1ZnpVSFN0aXFhVEZjWlVHNFFBZFVfRXVhSTJOQzNtdDBFMDRkUDNVWEY4cVMxeW9WWXZ5bDdFMjdfeUlpRnRJYlF5WUZlUTh6M3MwWVh0Uk5KTGV1czZKUUpjZU5QNGFkbGh1ZVNqdkVFNWQyYjB5TkNXSmJlQUFWSQ?oc=5"
-    },
-    {
-      "title": "伊比利亚航空遭网络攻击，乘客数据泄露",
-      "summary": "据Euronews报道，伊比利亚航空遭遇网络攻击，导致其丢失行李系统中的乘客数据泄露。该事件凸显了航空业在数字化进程中的网络安全脆弱性。",
-      "impact": "数据泄露可能引发监管罚款和声誉损失，短期对伊比利亚航空的股价构成压力。对北欧航空业而言，该事件可能促使航空公司加大网络安全投入，推高运营成本。",
-      "source_name": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5"
+      "title": "波兰与芬兰同报俄军机领空侵犯，北约北翼警戒升级",
+      "summary": "据半岛电视台报道，波兰与芬兰均报告新的俄罗斯军事领空侵犯事件，发生在芬兰击落疑似导弹后数日，北约北翼与中东欧空域警戒持续升级。",
+      "impact": "波芬同时报告侵犯将推动北约调整波罗的海与苏瓦乌基走廊的空中巡逻密度，提升欧洲防务开支与军工订单能见度；对北欧经济体而言，安全溢价上升可能推高借贷成本，并影响区域保险与航运费率。",
+      "source_name": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUVuNzI5SmhXbnItay1ERUs2UlV2R3Q1di13MjRKb1VPYWNXNDFza3lkYmNWWVJ1X2x4Y3ZuU0tyLVNfM3JvMHV2Z0ktWkRHUVN6dVRUYU9pX3Z6SnZfeUR4MGczdTloVDFYLWQxMTNkcXNHTkk4QUgwZDNldm5CYi05dV9EZWtfQ2F0QTFKdVBZcFNIdFkwSzA0ZzdSek1BSWRNYkNXemxvTVU20gGyAUFVX3lxTE5MTmhoMmlnb3NFaERyMHloTy0xZ04xclg4VVpyeVlrZEtlWV9wZHZxVmppS2Y4U2laNGtkeUlURDB5bWx3MU9PWExXYWtWVlFNQnlJSno1SkJvSzhUQ0F1Q1d1b3ZyWmhlVVRQNElMckFXS0pTSnBZVmJKTkZIa0k1Vm4zTlptbGtaZk9WRzBjVmhyYkJDTDZhVWxmcUVXbXNCVHpaYk1uTzVfTzVjSjRkV1E?oc=5"
     }
   ],
   "quick_bites": [
-    "特朗普表示将签署法案限制中国获取美国AI芯片，但同时对进一步管制表达怀疑，政策信号矛盾。",
-    "乍得军队称博科圣地在尼日尔边境附近发动袭击，造成56名士兵死亡，西非萨赫勒地区安全局势恶化。",
-    "秘鲁东南部泥石流死亡人数升至73人，约60人仍失踪，厄尔尼诺现象加剧自然灾害风险。",
-    "中国机器人实验室利用患者自身肿瘤细胞进行快速抗癌药物测试，有望将临床前测试周期从数周缩短至数天。",
-    "日本防卫大臣承认一名年轻士兵在训练中疑似被殴打致死事件中存在失误，引发日本社会震动。"
+    "泽连斯基警告俄罗斯可能在元旦前发动“大规模”袭击，欧洲安全风险溢价持续发酵（Euronews，A50）。",
+    "日本三井住友金融集团（SMFG）将收购印度Yes Bank，日资金融机构加速布局南亚市场（Nikkei Asia，A22）。",
+    "国泰航空香港飞伦敦CX257因技术问题备降成都，全部乘客与机组安全（SCMP，A29）。",
+    "日本北海道岩内町住宅火灾致3人死亡、多人失踪，5栋建筑被毁（SCMP，A33）。",
+    "巴黎历史悠久的BHV百货在经营170年后于周日永久关闭（France 24，A36）。"
   ],
   "email_sent": true,
   "market_snapshot": [
@@ -145,9 +138,9 @@
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price_str": "88.22",
-      "change_pct": -2.68,
-      "change_str": "-2.68%"
+      "price_str": "87.94",
+      "change_pct": -2.99,
+      "change_str": "-2.99%"
     },
     {
       "name": "OMX Helsinki 25",
@@ -166,40 +159,40 @@
   },
   "prediction_markets": [
     {
+      "title": "美国对古巴发动打击？",
+      "original_title": "US strike on Cuba by...?",
+      "outcome_summary": "是 11%",
+      "change_24h_str": "-5.9%",
+      "change_24h_pct": -5.9,
+      "volume_24h_str": "$894K",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by"
+    },
+    {
       "title": "法国总统大选获胜者",
       "original_title": "French Presidential Election Winner",
-      "outcome_summary": "玛丽娜·勒庞 50% · 大卫·利斯纳尔 29%",
+      "outcome_summary": "玛丽娜·勒庞 50% · 大卫·利斯纳德 29%",
       "change_24h_str": "",
-      "change_24h_pct": 0.1,
-      "volume_24h_str": "$801K",
+      "change_24h_pct": 0.0,
+      "volume_24h_str": "$708K",
       "url": "https://polymarket.com/event/next-french-presidential-election"
+    },
+    {
+      "title": "2028年总统大选获胜者",
+      "original_title": "Presidential Election Winner 2028",
+      "outcome_summary": "乔恩·奥索夫 15% · 马可·鲁比奥 9%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.2,
+      "volume_24h_str": "$665K",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
     },
     {
       "title": "美国会在2026年入侵古巴吗？",
       "original_title": "Will the U.S. invade Cuba in 2026?",
-      "outcome_summary": "是 9%",
-      "change_24h_str": "+6.8%",
-      "change_24h_pct": 6.8,
-      "volume_24h_str": "$721K",
+      "outcome_summary": "是 5%",
+      "change_24h_str": "-4.3%",
+      "change_24h_pct": -4.3,
+      "volume_24h_str": "$557K",
       "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026"
-    },
-    {
-      "title": "美国对古巴的打击将在……之前发生？",
-      "original_title": "US strike on Cuba by...?",
-      "outcome_summary": "是 17%",
-      "change_24h_str": "+8.7%",
-      "change_24h_pct": 8.7,
-      "volume_24h_str": "$689K",
-      "url": "https://polymarket.com/event/us-strike-on-cuba-by"
-    },
-    {
-      "title": "2028年共和党总统候选人",
-      "original_title": "Republican Presidential Nominee 2028",
-      "outcome_summary": "J.D. 万斯 31% · 马可·鲁比奥 21%",
-      "change_24h_str": "",
-      "change_24h_pct": 0.4,
-      "volume_24h_str": "$593K",
-      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     }
   ]
 }
