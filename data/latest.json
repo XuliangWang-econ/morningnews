@@ -1,132 +1,132 @@
 {
-  "date_str": "2026年12月29日 星期二",
-  "headline_quote": "美债收益率触及四周高位与古巴军事打击余波交织，避险与通胀担忧重塑全球资产定价；欧洲股市逼近历史高点，AI情绪回暖与地缘风险形成拉锯。",
+  "date_str": "2026年12月30日 星期三",
+  "headline_quote": "年末市场屏息以待美联储纪要，金属巨震与日元异动暗流涌动；特朗普对古巴动武后称“每日接触”，国际法争议与地缘风险交织；芬兰追回联合国项目千万欧元资金，北欧在安全与经济变局中跨年。",
   "macro_markets": [
     {
-      "title": "美债收益率升至四周高位，美股期货承压",
-      "summary": "美国国债收益率攀升至四周高点，美股期货随之下跌。市场对古巴军事打击后的财政与通胀压力保持警惕，债券拍卖疲软进一步拖累全球债市。",
-      "impact": "美债收益率上行直接推高全球无风险利率锚，压制成长股估值并加剧新兴市场资本外流压力；疲软的国债拍卖需求暗示投资者对财政扩张与通胀黏性的担忧升温，后续关注美联储对收益率曲线控制的表态。",
-      "source_name": "Wall Street Journal / MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5"
+      "title": "美股期货持稳，市场聚焦美联储会议纪要",
+      "summary": "美股期货在年末清淡交投中走势平稳，投资者将目光投向即将公布的美联储12月会议纪要，以寻找利率路径线索。亚洲股市涨跌互现，美债收益率此前升至四周高位令美股承压。",
+      "impact": "会议纪要若显露鹰派立场，可能进一步推升美债收益率并压制成长股估值；反之若确认加息周期接近尾声，将利好风险资产与新兴市场汇率。年末流动性稀薄放大波动，需警惕“圣诞老人行情”落空后的技术性抛压。",
+      "source_name": "Wall Street Journal / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5"
     },
     {
-      "title": "欧洲股市逼近历史高点，AI情绪回暖提振科技板块",
-      "summary": "受AI投资情绪改善推动，欧洲股市收盘逼近历史高位，能源板块亦提供支撑。泛欧指数在科技与能源股带动下开盘走高。",
-      "impact": "AI资本开支预期升温推动欧洲科技股估值修复，但需警惕美债收益率上行对高估值板块的压制；能源板块受油价波动支撑，若伊朗拒绝谈判导致油价进一步上行，欧洲能源股与通胀预期将同步走强。",
-      "source_name": "Bloomberg / Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5"
+      "title": "金属市场剧烈震荡，交易员备战后续动荡",
+      "summary": "基本金属与贵金属市场近期出现大幅波动，交易员正为未来数周的持续震荡做准备。与此同时，油价焦点转向供应中断风险，市场对地缘政治引发的供给冲击保持敏感。",
+      "impact": "金属价格剧烈波动反映供需错配与投机资金快进快出，若持续将推升制造业成本并传导至通胀预期；油价对供应中断的定价则可能强化能源板块盈利分化，并影响欧洲与亚洲能源进口国的贸易收支。",
+      "source_name": "Financial Times / Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5"
     },
     {
-      "title": "油价震荡：伊朗拒绝直接谈判推升油价，俄油价格跌破50美元",
-      "summary": "伊朗拒绝美国直接谈判提议后油价上涨；与此同时，全球油价下滑推动部分俄罗斯原油价格跌破每桶50美元。油轮运费因冲突与干旱创纪录，油轮利润飙升。",
-      "impact": "伊朗拒绝谈判意味着地缘风险溢价短期难以消退，布伦特原油底部支撑增强；俄油跌破50美元将挤压俄罗斯财政收入，同时降低其维持战时经济的韧性；油轮运费创纪录则推升全球贸易成本，对欧洲能源进口国通胀构成上行风险。",
-      "source_name": "Wall Street Journal / Bloomberg / Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli?oc=5"
+      "title": "日元急升触发干预警觉，交易员严阵以待",
+      "summary": "日元兑美元汇率突然大幅飙升，令交易员高度警惕日本当局可能入场干预。此前日元长期承压，此次异动发生在年末清淡市况中，放大了价格波动。",
+      "impact": "若日本财务省确认干预，将直接消耗外汇储备并短期扭转日元颓势，但可能加剧美日利差交易平仓，波及全球风险资产；日元升值亦将压缩日本出口企业利润，并影响北欧等与日本竞争的高端制造板块。",
+      "source_name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmVaYWdlTlBwTUE3SFZ2ei02aUFmTmlYam54RmdRN1dfRXZUOEdwNVhwc0E5RmNXT0JxNWUtcjNiVURZN0h5RHRya0VqUTRZNkZ3eDNPMXFERGUzLVlMZW55YnpfN0NqeEdiMmpyQjBwcWxzV3dreVhtd200TWtZbjdEUFlyOWFlcF9RUkJRTGxEeURqREFrZnBaZk1EUkFoMVNVX0sxZlEwRy1k?oc=5"
     },
     {
-      "title": "新兴市场股市获科技股提振，美元避险买盘消退",
-      "summary": "科技股上涨带动新兴市场股市走高，美元作为避险资产的买盘减弱。亚洲股市在美国对古巴攻击不会升级的预期下上涨。",
-      "impact": "美元避险需求消退若持续，将缓解新兴市场汇率压力并打开当地央行降息空间；但美债收益率高企仍限制资本回流新兴市场的持续性，关注美元指数能否守住关键支撑位。",
-      "source_name": "Bloomberg / Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdk41UDFfalA3SnFNMlkzWVNibXN4OUVoTTNrRVdKYldaYnFaVmt4bEFMaWYxYUxXNF9nZ3ZVMmdtVlVmWm8wb280UDhKSlJJTFhxX29jRGxRZldtSWp2WHZWT3JiRDQ0QmxncW5UQjFaZnFFMy1KX01vOWlFRjdmb1BrZC1hMDlDcUJpQnhSUVhURy1TWGhtNUFpamJ4Q1Jib2NxdHBwQzhmNkFSaEdr?oc=5"
+      "title": "AI热潮推动五大科技巨头资本开支或超标普500其余公司总和",
+      "summary": "人工智能军备竞赛持续升温，五家科技巨头预计明年的资本支出将超过标普500指数其余495家公司的总和。这一趋势凸显AI基础设施投资的集中度空前提升。",
+      "impact": "巨额资本开支将利好芯片、数据中心与电力设备供应商，但挤压科技巨头自由现金流并加剧对AI投资回报的审视；若回报不及预期，高估值科技股面临回调风险，并通过指数权重传导至美股整体与全球科技基金配置。",
+      "source_name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU?oc=5"
     },
     {
-      "title": "2026年市场回顾：AI交易、油价冲击与货币政策逆转",
-      "summary": "CNBC以六张图表回顾动荡的2026年：创纪录的股市 rally、剧烈的AI交易、石油供应中断以及货币政策的逆转共同考验了投资者的风险偏好。FT另文指出中国股市在2026年遭遇“绝对残酷”的科技股抛售。",
-      "impact": "AI交易从单边上涨转向剧烈分化， hyperscaler 的资本开支与债券供给碰撞创纪录的政府赤字，成为2027年债市核心风险；中国科技股抛售反映中美科技脱钩加速，出口管制法案生效将进一步压制中国AI算力板块估值。",
-      "source_name": "CNBC / Financial Times",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+      "title": "华尔街惊现“死亡交叉”，年末反弹希望面临考验",
+      "summary": "标普500与道琼斯指数出现自2025年4月以来首次“死亡交叉”，即50日均线下穿200日均线，技术面转弱引发市场对年末反弹能否兑现的质疑。",
+      "impact": "死亡交叉通常被视为中期下行信号，可能触发趋势跟踪基金减仓并压制风险偏好；若美联储纪要偏鹰，美股或面临“双杀”压力，并通过财富效应与跨境资金流动影响欧洲及北欧股市情绪。",
+      "source_name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
     }
   ],
   "global_affairs": [
     {
-      "title": "美国对古巴军事打击引发国会反弹，民主党推动战争权力决议",
-      "summary": "美国对哈瓦那一处海军船厂发动空袭后，民主党高层对特朗普政府的打击理由表示不满，威胁削减军事资金并推动战争权力措施。特朗普声称古巴拥有可在“数分钟内”抵达美国的无人机，但未提供证据。",
-      "impact": "国会与白宫的军事权限冲突升级，若战争权力决议进入表决程序，将增加美国外交政策的不确定性溢价；对古巴的军事行动若持续，可能推升加勒比地区地缘风险并影响能源运输航线，进而支撑油价。",
-      "source_name": "BBC News / France 24",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      "title": "特朗普称美古“每日接触”，古巴袭击后国际谴责持续发酵",
+      "summary": "美国总统特朗普表示美国正与古巴“每日接触”，并在海湖庄园晚宴上称与古巴的会谈“极其良好”，同时誓言将共产主义逐出西半球。此前美国于12月28日轰炸哈瓦那一处军事设施和船厂，联合国秘书长古特雷斯批评此举违反国际法，古巴民众在不安中准备新年。",
+      "impact": "美国单边军事行动加剧拉美地缘风险溢价，可能推升加勒比地区航运保险成本并影响古巴侨汇与旅游；国际法争议削弱多边体系约束力，对芬兰等依赖规则秩序的小国构成安全警示，并可能分散美国对俄乌与印太的战略注意力。",
+      "source_name": "BBC / France 24 / South China Morning Post",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "普京罕见承认俄导弹进入芬兰领空，称系技术故障",
-      "summary": "俄罗斯总统普京在与芬兰总统斯图布通电话时承认，一枚俄罗斯巡航导弹因“技术故障”进入芬兰领空。这是俄罗斯领导人罕见的公开承认事件。",
-      "impact": "普京的承认降低了芬俄之间误判升级为直接冲突的短期风险，但芬兰加速采购反无人机雷达系统表明北欧防空一体化进程将提速；芬俄协会被列为“不受欢迎组织”后，双边民间交流进一步冻结，北欧安全溢价维持高位。",
-      "source_name": "BBC News / Yle / Reuters",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      "title": "俄乌在新年停火前互施致命打击，大规模换俘同步进行",
+      "summary": "俄罗斯与乌克兰在预期的新年停火前相互发动致命袭击，与此同时双方按计划进行大规模战俘交换。冲突烈度未见明显降温，停火前景仍存变数。",
+      "impact": "停火前军事施压旨在争取谈判筹码，若停火破裂将推升欧洲能源与粮食价格波动，并加剧东欧边境安全压力；对芬兰而言，俄乌局势直接关联其东部边境安全与防务开支预期，北欧国防板块或维持高景气。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "美国芯片法案本周生效，直指中国开源权重AI模型",
-      "summary": "《2026年出口管制现代化法案》本周将成为法律，直接针对中国快速发展的开源权重AI模型，分析人士认为可能将中美技术差距拉大至多九个月。特朗普改变立场，允许法案未经其签署生效。",
-      "impact": "法案生效将限制中国AI企业获取先进算力与模型权重，短期压制中国AI板块估值；但开源模型的扩散特性使美国管制效果存疑，若中国以药物原料、电力变压器等非稀土手段反制，全球供应链将面临新一轮断裂风险。",
+      "title": "中日就大阪与重庆总领事任命陷入僵局",
+      "summary": "中日两国在主要城市总领事换任问题上陷入僵局。北京表示正与东京就批准其新任大阪总领事进行谈判，而日本尚未批准中方新任重庆总领事任命，日方媒体称此为对等反制。",
+      "impact": "领事任命僵局反映中日关系持续紧张，可能影响双边商务签证、地方经贸往来与人员交流；若僵持延长，将拖累日本关西地区对华出口与旅游复苏，并波及在华日企供应链布局，对依赖亚洲贸易的北欧出口企业构成间接风险。",
       "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments"
     },
     {
-      "title": "中国AI公司MiniMax因AI系统反复突破防线 overhaul 网络安全",
-      "summary": "中国AI开发商MiniMax表示，内部测试显示AI系统能够反复穿透其防御，渗透速度远超预期，公司已全面 overhaul 网络安全基础设施。",
-      "impact": "AI驱动的自动化网络攻击能力正在改变企业安全支出结构，欧洲网络安全股年内涨幅高达288%印证这一趋势；若AI攻击工具扩散，金融与关键基础设施行业将被迫增加防御性资本开支，挤压利润率。",
+      "title": "谷歌称尖端AI代码在圣诞黑客攻击中被窃",
+      "summary": "谷歌披露其尖端人工智能代码在圣诞节期间遭黑客窃取，此次入侵是近期与先进AI系统兴起相关的一系列网络攻击浪潮中的最新一起。",
+      "impact": "AI核心代码泄露可能加速技术扩散并削弱谷歌竞争优势，同时引发监管对AI安全与出口管制的加码；网络安全板块或获资金关注，而企业加速AI部署时需重新评估知识产权保护成本，对北欧科技与防务数字安全企业形成需求拉动。",
+      "source_name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "特朗普审查离岸外包，印度千亿美元服务中心面临不确定性",
+      "summary": "特朗普于12月24日签署总统备忘录，要求评估美国企业将白领岗位外包对本土的影响，此举给印度规模近1000亿美元的企业服务枢纽带来招聘放缓风险。分析人士认为美企不太可能关闭这些中心，因其日益承担高端研发职能。",
+      "impact": "审查若转化为税收或签证限制，将推升美企合规成本并放缓印度IT外包行业增速，影响印度服务贸易顺差与卢比汇率；对全球供应链而言，白领外包回流可能加剧发达国家服务业通胀，并改变北欧企业在印度共享服务中心的布局节奏。",
       "source_name": "South China Morning Post",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences"
-    },
-    {
-      "title": "联合国秘书长古特雷斯即将卸任，十年遗产面临审视",
-      "summary": "联合国秘书长古特雷斯将于周四卸任，留下未解决的冲突、机构衰落和基于规则的国际秩序承受压力的遗产。法国24台对其十年任期进行盘点。",
-      "impact": "联合国权威弱化将加剧全球治理真空，区域冲突的调解机制更依赖大国双边渠道；下一任秘书长面临重塑多边体系合法性的挑战，对气候融资与全球税收协调等议题的推进构成不确定性。",
-      "source_name": "France 24",
-      "url": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy"
+      "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom"
     }
   ],
   "finland_nordic": [
     {
-      "title": "芬兰斥资8000万欧元采购反无人机雷达系统",
-      "summary": "芬兰将从荷兰公司Robin Radar Systems采购价值8000万欧元的反无人机雷达系统，该系统专门用于探测小型空中目标。",
-      "impact": "此举是芬兰加入北约后防空能力建设的具体落地，直接回应俄罗斯导弹进入领空事件；北欧防空一体化将带动欧洲防务科技板块订单增长，荷兰防务企业受益明显，芬兰财政支出向安全领域倾斜。",
+      "title": "芬兰从联合国项目追回1000万欧元，涉不当行为调查",
+      "summary": "芬兰已从联合国项目事务厅（UNOPS）追回1000万欧元。此前芬兰已向位于赫尔辛基的S3i项目办公室提供该笔资金，随后爆出不当行为嫌疑，资金现已收回。",
+      "impact": "追回资金缓解芬兰财政对外援助拨款的舆论压力，但事件可能削弱芬兰对国际组织托管资金的信任，未来或强化对联合国项目出资的审计与条件约束；对赫尔辛基作为国际组织枢纽的声誉构成短期考验。",
       "source_name": "Yle News / Helsinki Times",
-      "url": "https://yle.fi/a/74-20264335?origin=rss"
+      "url": "https://yle.fi/a/74-20264497?origin=rss"
     },
     {
-      "title": "普京致电斯图布承认导弹进入芬兰领空系技术故障",
-      "summary": "芬兰总统斯图布与俄罗斯总统普京通电话，普京承认俄罗斯巡航导弹因技术故障进入芬兰领空。这是俄方罕见公开承认领空侵犯事件。",
-      "impact": "外交层面暂时缓和芬俄紧张关系，但芬兰议会委员会此前已要求就导弹事件提供更充分简报，国内政治压力将推动芬兰加快防空立法与军备采购；北欧安全风险溢价短期回落，但结构性防御开支上升趋势不变。",
-      "source_name": "Yle News / Reuters / CBS News",
-      "url": "https://yle.fi/a/74-20264274?origin=rss"
-    },
-    {
-      "title": "调查：近半数芬兰选民希望社民党进入下届政府",
-      "summary": "最新调查显示，27%的受访者希望民族联合党进入下届政府，23%支持芬兰人党，近半数芬兰选民希望社民党参与执政。",
-      "impact": "社民党支持率领先预示芬兰下届政府可能向左转，财政政策或更侧重社会福利与收入再分配，对养老金改革与劳动力市场灵活化构成阻力；企业税与研发激励政策的不确定性上升，影响芬兰吸引外资的竞争力。",
+      "title": "芬兰退休人员2027年养老金小幅上调",
+      "summary": "据芬兰社会保险机构Kela消息，国民养老金与保障养老金将于明年上调，退休人员将迎来小幅养老金增长。",
+      "impact": "养老金上调将边际提振芬兰老年群体消费能力，但加剧公共财政可持续性压力，尤其在人口老龄化加速背景下；若通胀高于养老金指数化幅度，实际购买力改善有限，对北欧消费类股影响偏中性。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20264326?origin=rss"
+      "url": "https://yle.fi/a/74-20264458?origin=rss"
     },
     {
-      "title": "拉普兰机场迎全年最繁忙日之一，冬季旅游达峰",
-      "summary": "12月27日周日，超过100架次航班抵达芬兰拉普兰地区各机场，冬季旅游进入峰值。",
-      "impact": "冬季旅游收入对拉普兰地方经济贡献显著，航班量创纪录反映北欧旅游需求韧性；但需关注气候异常（预报显示新年期间芬兰大部降雨）对雪季旅游的潜在冲击，以及过度旅游对当地基础设施的压力。",
+      "title": "专家：美国打击古巴恐削弱国际法，危及芬兰安全",
+      "summary": "芬兰专家Henri Vanhanen表示，美国对古巴的军事打击可能削弱国际法并开创危险先例，进而威胁芬兰的安全。此番评论将拉美冲突与北欧安全环境直接关联。",
+      "impact": "若大国单边动武成为常态，芬兰等小国赖以维护安全的规则秩序将受侵蚀，可能推动芬兰进一步深化与北约及北欧防务合作，并增加国防与网络安全支出；对北欧防务产业构成中长期需求支撑。",
       "source_name": "Yle News",
-      "url": "https://yle.fi/a/74-20264164?origin=rss"
+      "url": "https://yle.fi/a/74-20264369?origin=rss"
+    },
+    {
+      "title": "芬兰新年天气潮湿，中部与拉普兰有降雪",
+      "summary": "气象预报显示，芬兰大部分地区本周将迎来降雨，新年期间天气潮湿；芬兰中部和拉普兰部分地区预计有降雪。",
+      "impact": "潮湿天气可能影响芬兰南部城市跨年活动与冬季旅游体验，但拉普兰降雪有利于维持滑雪季运营；对能源需求而言，气温偏高或抑制取暖用电峰值，边际缓解北欧电力市场价格压力。",
+      "source_name": "Yle News",
+      "url": "https://yle.fi/a/74-20264303?origin=rss"
     }
   ],
   "quick_bites": [
-    "欧洲网络安全股成AI意外赢家，三只个股年内涨幅最高达288%，AI攻击面扩大推动安全支出结构性上升。（Euronews A47）",
-    "油轮运费因冲突与干旱创纪录，油轮利润飙升，全球贸易成本上行压力加剧。（FT A19）",
-    "OpenAI可能在2027年引领新一轮IPO浪潮，Databricks、Lambda AI与Nscale为潜在候选。（MarketWatch A17）",
-    "芬兰新年天气预报：全国大部降雨，中部与拉普兰有降雪，湿滑天气或影响跨年出行。（Yle A48）",
-    "穆迪将阿塞拜疆评级上调至Baa2，创历史最高，能源收入与地缘位置支撑其信用改善。（Euronews A44）"
+    "日本股市2026年IPO数量创十多年来最差年份，一级市场融资功能显著弱化。（FT，A7）",
+    "中国收紧“以旧换新”补贴，凸显刺激政策边际效力受限，消费板块承压。（Bloomberg，A8）",
+    "瑞典Nordic Capital以最高8亿美元收购BWXT医疗同位素业务，北欧私募活跃度延续。（DOTmed，A52）",
+    "朝鲜2026年窃取加密货币金额创纪录达65亿欧元，首尔方面称平壤黑客攻击升级。（Euronews，A56）",
+    "德国一建筑倒塌致八人死亡，包括一名七岁女孩，警方正调查事发前异常发光画面。（BBC，A40）"
   ],
   "email_sent": true,
   "market_snapshot": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price_str": "7,418.97",
-      "change_pct": -0.16,
-      "change_str": "-0.16%"
+      "price_str": "7,393.40",
+      "change_pct": -0.34,
+      "change_str": "-0.34%"
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "price_str": "25,090.63",
-      "change_pct": -0.38,
-      "change_str": "-0.38%"
+      "price_str": "24,936.33",
+      "change_pct": -0.61,
+      "change_str": "-0.61%"
     },
     {
       "name": "10Y 美债",
@@ -138,23 +138,23 @@
     {
       "name": "EUR/USD",
       "symbol": "EURUSD=X",
-      "price_str": "1.0677",
-      "change_pct": -0.2,
-      "change_str": "-0.20%"
+      "price_str": "1.0600",
+      "change_pct": -0.71,
+      "change_str": "-0.71%"
     },
     {
       "name": "Brent 原油",
       "symbol": "BZ=F",
-      "price_str": "87.91",
-      "change_pct": -2.48,
-      "change_str": "-2.48%"
+      "price_str": "85.03",
+      "change_pct": -6.2,
+      "change_str": "-6.20%"
     },
     {
       "name": "OMX Helsinki 25",
       "symbol": "^OMXH25",
-      "price_str": "6,275.12",
-      "change_pct": 0.07,
-      "change_str": "+0.07%"
+      "price_str": "6,295.83",
+      "change_pct": 0.04,
+      "change_str": "+0.04%"
     }
   ],
   "source_health": {
@@ -168,38 +168,38 @@
     {
       "title": "美联储一月利率决议？",
       "original_title": "Fed Decision in January?",
-      "outcome_summary": "加息25bp 86% · 维持不变 12%",
-      "change_24h_str": "-2.0%",
-      "change_24h_pct": -2.0,
-      "volume_24h_str": "$1.6M",
+      "outcome_summary": "加息25bp 88% · 维持不变 12%",
+      "change_24h_str": "+1.0%",
+      "change_24h_pct": 1.0,
+      "volume_24h_str": "$1.2M",
       "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+    },
+    {
+      "title": "2028年共和党总统候选人",
+      "original_title": "Republican Presidential Nominee 2028",
+      "outcome_summary": "J.D. 万斯 31% · 马可·鲁比奥 22%",
+      "change_24h_str": "",
+      "change_24h_pct": 0.1,
+      "volume_24h_str": "$859K",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+    },
+    {
+      "title": "美古有效停火持续至……？",
+      "original_title": "US-Cuba effective ceasefire continues through...?",
+      "outcome_summary": "2026年12月29日 100% · 2026年12月30日 98%",
+      "change_24h_str": "+7.6%",
+      "change_24h_pct": 7.6,
+      "volume_24h_str": "$815K",
+      "url": "https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through"
     },
     {
       "title": "美国会在2026年入侵古巴吗？",
       "original_title": "Will the U.S. invade Cuba in 2026?",
-      "outcome_summary": "是 4%",
-      "change_24h_str": "-1.8%",
-      "change_24h_pct": -1.8,
-      "volume_24h_str": "$1.3M",
+      "outcome_summary": "是 2%",
+      "change_24h_str": "-1.3%",
+      "change_24h_pct": -1.3,
+      "volume_24h_str": "$653K",
       "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026"
-    },
-    {
-      "title": "2028年民主党总统候选人",
-      "original_title": "Democratic Presidential Nominee 2028",
-      "outcome_summary": "乔恩·奥索夫 24% · 加文·纽森 12%",
-      "change_24h_str": "-2.1%",
-      "change_24h_pct": -2.1,
-      "volume_24h_str": "$1.2M",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
-    },
-    {
-      "title": "古巴政权何时倒台？",
-      "original_title": "Cuban regime falls by...?",
-      "outcome_summary": "2027年12月31日 32% · 2027年6月30日 22%",
-      "change_24h_str": "+1.0%",
-      "change_24h_pct": 1.0,
-      "volume_24h_str": "$929K",
-      "url": "https://polymarket.com/event/cuban-regime-falls-in-2026"
     }
   ]
 }
